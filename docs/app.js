@@ -144,6 +144,14 @@ const i18n = {
     tabPlugins: "Eklenti & Mod",
     tabProfiles: "Profiller",
     tabSettings: "Ayarlar",
+    pageSubPanel: "Canlı telemetri, oyuncular ve konsol",
+    pageSubProps: "server.properties",
+    pageSubAccess: "whitelist.json  •  ops.json  •  banned-players.json",
+    pageSubBackups: "Dünya arşivi & geri yükleme",
+    pageSubPlugins: "plugins\\  •  mods\\",
+    pageSubProfiles: "Çoklu sunucu yapılandırmaları",
+    pageSubSettings: "Görünüm, Java ve otomasyon",
+    railReady: "Hazır",
     
     // Page 1: Dashboard
     cardSettings: "SUNUCU AYARLARI",
@@ -282,7 +290,7 @@ const i18n = {
 
     // Page 7: Settings
     subtabGen: "GENEL",
-    subtabSrv: "SUNUCU & OTOMASYON",
+    subtabSrv: "SUNUCU",
     cardStartup: "BAŞLANGIÇ",
     cardGeneral: "GENEL AYARLAR",
     cardTheme: "TEMA SEÇİMİ",
@@ -422,6 +430,14 @@ const i18n = {
     tabPlugins: "Plugins & Mods",
     tabProfiles: "Profiles",
     tabSettings: "Settings",
+    pageSubPanel: "Live telemetry, players & console",
+    pageSubProps: "server.properties",
+    pageSubAccess: "whitelist.json  •  ops.json  •  banned-players.json",
+    pageSubBackups: "World archives & restore",
+    pageSubPlugins: "plugins\\  •  mods\\",
+    pageSubProfiles: "Multi-server configurations",
+    pageSubSettings: "Appearance, Java & automation",
+    railReady: "Ready",
     
     // Page 1: Dashboard
     cardSettings: "SERVER SETTINGS",
@@ -560,7 +576,7 @@ const i18n = {
 
     // Page 7: Settings
     subtabGen: "GENERAL",
-    subtabSrv: "SERVER & AUTOMATION",
+    subtabSrv: "SERVER",
     cardStartup: "STARTUP",
     cardGeneral: "GENERAL SETTINGS",
     cardTheme: "THEME SELECTION",
@@ -686,8 +702,15 @@ const accessSubtabs = document.getElementById('accessSubtabs');
 const accessSubtabIndicator = document.getElementById('accessSubtabIndicator');
 const winTitleText = document.getElementById('winTitleText');
 const subbarTitle = document.getElementById('subbarTitle');
+const subbarSubtitle = document.getElementById('subbarSubtitle');
+const topbarRuntimePills = document.getElementById('topbarRuntimePills');
 const subbarJava = document.getElementById('subbarJava');
 const subbarMcVer = document.getElementById('subbarMcVer');
+const railCapsuleDot = document.getElementById('railCapsuleDot');
+const railCapsuleStatus = document.getElementById('railCapsuleStatus');
+const railCapsuleLine2 = document.getElementById('railCapsuleLine2');
+const railCapsuleLine3 = document.getElementById('railCapsuleLine3');
+const railCapsuleBar = document.getElementById('railCapsuleBar');
 const consoleBody = document.getElementById('consoleBody');
 const consoleInput = document.getElementById('consoleInput');
 const consoleFindBar = document.getElementById('consoleFindBar');
@@ -777,6 +800,69 @@ function detectConfiguredJavaMajor() {
   return 21;
 }
 
+function updateTopbarSubtitle() {
+  if (!subbarSubtitle) return;
+  const t = i18n[state.lang];
+  if (state.page === 'panel' && inputJar && inputJar.value.trim()) {
+    const raw = inputJar.value.trim();
+    const parts = raw.split(/[\\/]/);
+    subbarSubtitle.textContent = parts[parts.length - 1] || t.pageSubPanel;
+    return;
+  }
+  const subMap = {
+    panel: t.pageSubPanel,
+    props: t.pageSubProps,
+    access: t.pageSubAccess,
+    backups: t.pageSubBackups,
+    plugins: t.pageSubPlugins,
+    profiles: t.pageSubProfiles,
+    settings: t.pageSubSettings
+  };
+  subbarSubtitle.textContent = subMap[state.page] || '';
+}
+
+function updateRailCapsule() {
+  const t = i18n[state.lang];
+  const isLive = state.serverPhase === 'running';
+  const statusCol = state.isRunning
+    ? (isLive ? 'var(--w-green)' : 'var(--w-amber)')
+    : 'var(--w-red)';
+  const statusTxt = state.isRunning
+    ? (isLive ? t.statusOnline : t.statusStarting)
+    : t.statusOffline;
+
+  if (railCapsuleDot) railCapsuleDot.style.backgroundColor = statusCol;
+  if (railCapsuleStatus) {
+    railCapsuleStatus.textContent = statusTxt;
+    railCapsuleStatus.style.color = statusCol;
+  }
+
+  const javaLabel = (subbarJava && subbarJava.textContent) ? subbarJava.textContent : 'Java 21';
+  if (railCapsuleLine2) {
+    if (state.isRunning) {
+      const upTxt = (tileUptime && tileUptime.textContent) ? tileUptime.textContent : '00:00:00';
+      railCapsuleLine2.textContent = `${state.onlinePlayers.length}/${state.maxPlayers}  •  ${upTxt}`;
+    } else {
+      railCapsuleLine2.textContent = javaLabel || t.railReady;
+    }
+  }
+
+  const maxMb = parseRamLimitMb();
+  const ramPct = Math.max(0, Math.min(100, (state.memoryMB / maxMb) * 100));
+  if (railCapsuleLine3) {
+    if (isLive) {
+      railCapsuleLine3.textContent = `MC ${detectMcVerFromJar()}  •  ${javaLabel}`;
+    } else {
+      railCapsuleLine3.textContent = `${Math.round(state.memoryMB)} MB · ${Math.round(ramPct)}%`;
+    }
+  }
+
+  if (railCapsuleBar) {
+    railCapsuleBar.style.width = `${state.isRunning ? Math.max(4, ramPct).toFixed(1) : '0'}%`;
+    railCapsuleBar.style.backgroundColor = state.isRunning ? getTelemetryColor(ramPct, 'ram') : 'var(--w-accent)';
+  }
+}
+
 function updateSubbarRuntime() {
   if (subbarJava) {
     const jp = (state.appSettings.javaPath || '').trim();
@@ -793,10 +879,14 @@ function updateSubbarRuntime() {
     }
   }
   if (subbarMcVer) {
-    subbarMcVer.textContent = (state.serverPhase === 'running')
+    const mcText = (state.serverPhase === 'running')
       ? `Minecraft ${detectMcVerFromJar()}`
       : '';
+    subbarMcVer.textContent = mcText;
+    subbarMcVer.hidden = !mcText;
   }
+  updateTopbarSubtitle();
+  updateRailCapsule();
 }
 
 function syncDashboardControlLocks() {
@@ -876,7 +966,20 @@ function renderSparklineSvg(prefix, hist, color, autoScale = false) {
     return [x, y];
   });
 
-  const lineD = pts.map(([x, y], i) => `${i === 0 ? 'M' : 'L'} ${x.toFixed(1)} ${y.toFixed(1)}`).join(' ');
+  const clampY = (y) => Math.max(padY, Math.min(H - padY, y));
+  let lineD = `M ${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+  const tension = 0.16;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[Math.max(0, i - 1)];
+    const p1 = pts[i];
+    const p2 = pts[i + 1];
+    const p3 = pts[Math.min(pts.length - 1, i + 2)];
+    const cp1x = p1[0] + (p2[0] - p0[0]) * tension;
+    const cp1y = clampY(p1[1] + (p2[1] - p0[1]) * tension);
+    const cp2x = p2[0] - (p3[0] - p1[0]) * tension;
+    const cp2y = clampY(p2[1] - (p3[1] - p1[1]) * tension);
+    lineD += ` C ${cp1x.toFixed(1)} ${cp1y.toFixed(1)}, ${cp2x.toFixed(1)} ${cp2y.toFixed(1)}, ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
+  }
   const last = pts[pts.length - 1];
   const first = pts[0];
   const areaD = `${lineD} L ${last[0].toFixed(1)} ${H} L ${first[0].toFixed(1)} ${H} Z`;
@@ -989,6 +1092,8 @@ function updateTelemetryVisuals(pushSample = false) {
     if (dotTime) dotTime.style.backgroundColor = 'var(--w-muted)';
     if (barTime) barTime.style.width = '0%';
   }
+
+  updateRailCapsule();
 }
 
 function selectListItem(list, item) {
@@ -1185,10 +1290,15 @@ const navAnim = {
   rafId: 0,
   lastTs: 0,
   reducedMotion: reducedMotionMq ? reducedMotionMq.matches : false,
-  tab: { curX: -1, curW: 0, targetX: 0, targetW: 0, active: false },
+  tab: { vertical: true, curPos: -1, curSize: 0, targetPos: 0, targetSize: 0, active: false },
   sub: { curX: -1, curW: 0, targetX: 0, targetW: 0, y: 0, h: 0, active: false },
   accSub: { curX: -1, curW: 0, targetX: 0, targetW: 0, y: 0, h: 0, active: false }
 };
+
+function isRailVertical() {
+  if (!winTabbar || typeof window === 'undefined') return true;
+  return window.getComputedStyle(winTabbar).flexDirection === 'column';
+}
 
 if (reducedMotionMq) {
   const onMotionChange = (e) => {
@@ -1207,9 +1317,16 @@ if (reducedMotionMq) {
 }
 
 function applyTabIndicatorDom() {
-  if (!tabIndicator || navAnim.tab.curX < 0) return;
-  tabIndicator.style.transform = `translate3d(${navAnim.tab.curX.toFixed(2)}px, 0, 0)`;
-  tabIndicator.style.width = `${Math.max(0, navAnim.tab.curW).toFixed(2)}px`;
+  if (!tabIndicator || navAnim.tab.curPos < 0) return;
+  if (navAnim.tab.vertical) {
+    tabIndicator.style.transform = `translate3d(0, ${navAnim.tab.curPos.toFixed(2)}px, 0)`;
+    tabIndicator.style.height = `${Math.max(0, navAnim.tab.curSize).toFixed(2)}px`;
+    tabIndicator.style.width = '';
+  } else {
+    tabIndicator.style.transform = `translate3d(${navAnim.tab.curPos.toFixed(2)}px, 0, 0)`;
+    tabIndicator.style.width = `${Math.max(0, navAnim.tab.curSize).toFixed(2)}px`;
+    tabIndicator.style.height = '';
+  }
 }
 
 function applySubtabIndicatorDom() {
@@ -1229,19 +1346,19 @@ function applyAccessSubtabIndicatorDom() {
 function stepNavAnimations(ts) {
   const dt = navAnim.lastTs ? Math.min(0.05, Math.max(0.001, (ts - navAnim.lastTs) / 1000)) : 0.016;
   navAnim.lastTs = ts;
-  const alpha = 1 - Math.exp(-24 * dt);
+  const alpha = 1 - Math.exp(-26 * dt);
   let keepGoing = false;
 
   if (navAnim.tab.active) {
-    const dx = navAnim.tab.targetX - navAnim.tab.curX;
-    const dw = navAnim.tab.targetW - navAnim.tab.curW;
-    if (Math.abs(dx) < 0.35 && Math.abs(dw) < 0.35) {
-      navAnim.tab.curX = navAnim.tab.targetX;
-      navAnim.tab.curW = navAnim.tab.targetW;
+    const dp = navAnim.tab.targetPos - navAnim.tab.curPos;
+    const ds = navAnim.tab.targetSize - navAnim.tab.curSize;
+    if (Math.abs(dp) < 0.3 && Math.abs(ds) < 0.3) {
+      navAnim.tab.curPos = navAnim.tab.targetPos;
+      navAnim.tab.curSize = navAnim.tab.targetSize;
       navAnim.tab.active = false;
     } else {
-      navAnim.tab.curX += dx * alpha;
-      navAnim.tab.curW += dw * alpha;
+      navAnim.tab.curPos += dp * alpha;
+      navAnim.tab.curSize += ds * alpha;
       keepGoing = true;
     }
     applyTabIndicatorDom();
@@ -1250,7 +1367,7 @@ function stepNavAnimations(ts) {
   if (navAnim.sub.active) {
     const sx = navAnim.sub.targetX - navAnim.sub.curX;
     const sw = navAnim.sub.targetW - navAnim.sub.curW;
-    if (Math.abs(sx) < 0.35 && Math.abs(sw) < 0.35) {
+    if (Math.abs(sx) < 0.3 && Math.abs(sw) < 0.3) {
       navAnim.sub.curX = navAnim.sub.targetX;
       navAnim.sub.curW = navAnim.sub.targetW;
       navAnim.sub.active = false;
@@ -1265,7 +1382,7 @@ function stepNavAnimations(ts) {
   if (navAnim.accSub.active) {
     const ax = navAnim.accSub.targetX - navAnim.accSub.curX;
     const aw = navAnim.accSub.targetW - navAnim.accSub.curW;
-    if (Math.abs(ax) < 0.35 && Math.abs(aw) < 0.35) {
+    if (Math.abs(ax) < 0.3 && Math.abs(aw) < 0.3) {
       navAnim.accSub.curX = navAnim.accSub.targetX;
       navAnim.accSub.curW = navAnim.accSub.targetW;
       navAnim.accSub.active = false;
@@ -1296,16 +1413,20 @@ function syncTabIndicator(animate = true) {
   if (!tabIndicator) return;
   const activeTab = document.querySelector('.win-tab.active');
   if (!activeTab) return;
-  const tx = activeTab.offsetLeft;
-  const tw = activeTab.offsetWidth;
-  if (tw <= 0) return;
+  const vert = isRailVertical();
+  const modeChanged = navAnim.tab.vertical !== vert;
+  navAnim.tab.vertical = vert;
 
-  navAnim.tab.targetX = tx;
-  navAnim.tab.targetW = tw;
+  const tPos = vert ? activeTab.offsetTop : activeTab.offsetLeft;
+  const tSize = vert ? activeTab.offsetHeight : activeTab.offsetWidth;
+  if (tSize <= 0) return;
 
-  if (!animate || navAnim.reducedMotion || navAnim.tab.curX < 0) {
-    navAnim.tab.curX = tx;
-    navAnim.tab.curW = tw;
+  navAnim.tab.targetPos = tPos;
+  navAnim.tab.targetSize = tSize;
+
+  if (!animate || modeChanged || navAnim.reducedMotion || navAnim.tab.curPos < 0) {
+    navAnim.tab.curPos = tPos;
+    navAnim.tab.curSize = tSize;
     navAnim.tab.active = false;
     applyTabIndicatorDom();
   } else {
@@ -1393,10 +1514,17 @@ function setPage(pageName) {
     profiles: t.tabProfiles,
     settings: t.tabSettings
   };
-  subbarTitle.textContent = (tabNames[pageName] || pageName).toUpperCase();
+  subbarTitle.textContent = tabNames[pageName] || pageName;
+  updateTopbarSubtitle();
+
+  const showAccSub = pageName === 'access';
+  const showSetSub = pageName === 'settings';
+  if (accessSubtabs) accessSubtabs.hidden = !showAccSub;
+  if (settingsSubtabs) settingsSubtabs.hidden = !showSetSub;
+  if (topbarRuntimePills) topbarRuntimePills.hidden = showAccSub || showSetSub;
 
   syncTabIndicator(pageChanged);
-  if (pageChanged && winTabbar) {
+  if (pageChanged && winTabbar && !isRailVertical()) {
     const activeTab = document.querySelector('.win-tab.active');
     if (activeTab && typeof winTabbar.scrollTo === 'function') {
       const barRect = winTabbar.getBoundingClientRect();
@@ -1416,17 +1544,20 @@ function setPage(pageName) {
       }
     }
   }
-  if (pageName === 'settings') {
+  if (showSetSub) {
     syncSubtabIndicator(false);
+    requestAnimationFrame(() => syncSubtabIndicator(false));
   } else {
     navAnim.sub.active = false;
   }
-  if (pageName === 'access') {
+  if (showAccSub) {
     syncAccessSubtabIndicator(false);
+    requestAnimationFrame(() => syncAccessSubtabIndicator(false));
   } else {
     navAnim.accSub.active = false;
   }
 }
+window.setPage = setPage;
 
 // Settings Sub-Tabs
 function setSettingsSubTab(subtab) {
@@ -1468,9 +1599,13 @@ window.setAccessSubTab = setAccessSubTab;
 if (typeof ResizeObserver !== 'undefined') {
   const handleNavResize = () => {
     const activeTab = document.querySelector('.win-tab.active');
-    if (activeTab && activeTab.offsetWidth > 0 && !navAnim.tab.active) {
-      if (Math.abs(navAnim.tab.targetX - activeTab.offsetLeft) > 0.5 ||
-          Math.abs(navAnim.tab.targetW - activeTab.offsetWidth) > 0.5) {
+    const vert = isRailVertical();
+    const curPos = activeTab ? (vert ? activeTab.offsetTop : activeTab.offsetLeft) : 0;
+    const curSize = activeTab ? (vert ? activeTab.offsetHeight : activeTab.offsetWidth) : 0;
+    if (activeTab && curSize > 0 && !navAnim.tab.active) {
+      if (navAnim.tab.vertical !== vert ||
+          Math.abs(navAnim.tab.targetPos - curPos) > 0.5 ||
+          Math.abs(navAnim.tab.targetSize - curSize) > 0.5) {
         syncTabIndicator(false);
       }
     }

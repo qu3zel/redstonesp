@@ -43,7 +43,7 @@
         Electron veya hantal arayüzler yok. Tek dosyada derlenen ultra hafif saf Win32 mimarisi, modern sekmeli arayüz, gerçek zamanlı renkli konsol ve otomatik yedekleme sistemi.
       </p>
       <div class="hero-actions">
-        <a href="https://github.com/qu3zel/redstonesp/releases" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="heroBtnDownload">
+        <a href="https://github.com/qu3zel/redstonesp/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="heroBtnDownload">
           ⚡ Windows İçin İndir (.exe)
         </a>
         <a href="https://github.com/qu3zel/redstonesp" target="_blank" rel="noopener noreferrer" class="btn-secondary" data-i18n="heroBtnGithub">
@@ -77,37 +77,156 @@
         <!-- Title Bar -->
         <div class="win-titlebar">
           <div class="win-title">
-            <img src="logo.png" width="16" height="16" alt="ico">
+            <img src="logo.png" width="15" height="15" alt="ico">
             <span id="winTitleText" data-i18n="wndTitle">RedstoneSP</span>
           </div>
-        <div class="win-controls-box">
-          <div class="win-ctl"></div>
-          <div class="win-ctl"></div>
-          <div class="win-ctl"></div>
+          <div class="win-controls-box" aria-hidden="true">
+            <span class="win-ctl-sym">—</span>
+            <span class="win-ctl-sym">□</span>
+            <span class="win-ctl-sym">✕</span>
+          </div>
         </div>
-      </div>
 
-      <!-- Connected Tab Bar -->
-      <div class="win-tabbar" id="winTabbar">
-        <div class="win-tab-indicator" id="tabIndicator" aria-hidden="true"></div>
-        <div class="win-tab active" data-page="panel" data-i18n="tabDashboard">Panel</div>
-        <div class="win-tab" data-page="props" data-i18n="tabProperties">Özellikler</div>
-        <div class="win-tab" data-page="access" data-i18n="tabAccess">Yetkiler</div>
-        <div class="win-tab" data-page="backups" data-i18n="tabBackups">Yedekler</div>
-        <div class="win-tab" data-page="plugins" data-i18n="tabPlugins">Eklenti & Mod</div>
-        <div class="win-tab" data-page="profiles" data-i18n="tabProfiles">Profiller</div>
-        <div class="win-tab" data-page="settings" data-i18n="tabSettings">Ayarlar</div>
-      </div>
+        <!-- v1.4.0 Two-Column App Shell: Left Command Rail + Main Workspace -->
+        <div class="win-shell">
 
-      <!-- Connected Sub-Bar -->
-      <div class="win-subbar">
-        <span class="win-subbar-side" id="subbarJava">Java 21</span>
-        <span id="subbarTitle">PANEL</span>
-        <span class="win-subbar-side right" id="subbarMcVer"></span>
-      </div>
+          <!-- Left Command Rail -->
+          <aside class="win-rail" id="winRail">
+            <div class="rail-brand">
+              <div class="rail-brand-title">Redstone</div>
+              <div class="rail-brand-sub">SERVER PANEL</div>
+            </div>
+            <div class="rail-divider"></div>
 
-      <!-- Window Body Content -->
-      <div class="win-body">
+            <div class="win-tabbar" id="winTabbar" role="tablist">
+              <div class="win-tab-indicator" id="tabIndicator" aria-hidden="true"></div>
+
+              <button type="button" class="win-tab active" data-page="panel" role="tab">
+                <span class="win-tab-icon" aria-hidden="true">
+                  <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2.2" y="2.2" width="5.6" height="5.6" rx="1.4"/>
+                    <rect x="10.2" y="2.2" width="5.6" height="5.6" rx="1.4"/>
+                    <rect x="2.2" y="10.2" width="5.6" height="5.6" rx="1.4"/>
+                    <rect x="10.2" y="10.2" width="5.6" height="5.6" rx="1.4"/>
+                  </svg>
+                </span>
+                <span class="win-tab-label" data-i18n="tabDashboard">Panel</span>
+              </button>
+
+              <button type="button" class="win-tab" data-page="props" role="tab">
+                <span class="win-tab-icon" aria-hidden="true">
+                  <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="2.5" y1="4.5" x2="15.5" y2="4.5"/>
+                    <circle cx="6.2" cy="4.5" r="1.7" fill="var(--w-tabBar)"/>
+                    <line x1="2.5" y1="9" x2="15.5" y2="9"/>
+                    <circle cx="11.8" cy="9" r="1.7" fill="var(--w-tabBar)"/>
+                    <line x1="2.5" y1="13.5" x2="15.5" y2="13.5"/>
+                    <circle cx="7.4" cy="13.5" r="1.7" fill="var(--w-tabBar)"/>
+                  </svg>
+                </span>
+                <span class="win-tab-label" data-i18n="tabProperties">Özellikler</span>
+              </button>
+
+              <button type="button" class="win-tab" data-page="access" role="tab">
+                <span class="win-tab-icon" aria-hidden="true">
+                  <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 2.2 L14.5 4.3 V8.8 C14.5 12.2 12.2 14.7 9 15.8 C5.8 14.7 3.5 12.2 3.5 8.8 V4.3 Z"/>
+                    <path d="M6.6 9.1 L8.3 10.8 L11.7 7.3"/>
+                  </svg>
+                </span>
+                <span class="win-tab-label" data-i18n="tabAccess">Yetkiler</span>
+              </button>
+
+              <button type="button" class="win-tab" data-page="backups" role="tab">
+                <span class="win-tab-icon" aria-hidden="true">
+                  <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2.2" y="3" width="13.6" height="3.2" rx="1"/>
+                    <path d="M3.4 6.2 V13.6 C3.4 14.4 4 15 4.8 15 H13.2 C14 15 14.6 14.4 14.6 13.6 V6.2"/>
+                    <line x1="7.2" y1="9.6" x2="10.8" y2="9.6"/>
+                  </svg>
+                </span>
+                <span class="win-tab-label" data-i18n="tabBackups">Yedekler</span>
+              </button>
+
+              <button type="button" class="win-tab" data-page="plugins" role="tab">
+                <span class="win-tab-icon" aria-hidden="true">
+                  <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="9,2.2 15,5.5 15,12.5 9,15.8 3,12.5 3,5.5"/>
+                    <polyline points="3,5.5 9,8.9 15,5.5"/>
+                    <line x1="9" y1="8.9" x2="9" y2="15.8"/>
+                  </svg>
+                </span>
+                <span class="win-tab-label" data-i18n="tabPlugins">Eklenti & Mod</span>
+              </button>
+
+              <button type="button" class="win-tab" data-page="profiles" role="tab">
+                <span class="win-tab-icon" aria-hidden="true">
+                  <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="9,2.6 15.2,6 9,9.4 2.8,6"/>
+                    <polyline points="2.8,9.3 9,12.7 15.2,9.3"/>
+                    <polyline points="2.8,12.4 9,15.6 15.2,12.4"/>
+                  </svg>
+                </span>
+                <span class="win-tab-label" data-i18n="tabProfiles">Profiller</span>
+              </button>
+
+              <button type="button" class="win-tab" data-page="settings" role="tab">
+                <span class="win-tab-icon" aria-hidden="true">
+                  <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="9" r="2.3"/>
+                    <path d="M14.3 11.1a1.2 1.2 0 0 0 .24 1.32l.04.04a1.45 1.45 0 1 1-2.05 2.05l-.04-.04a1.2 1.2 0 0 0-1.32-.24 1.2 1.2 0 0 0-.73 1.1v.12a1.45 1.45 0 1 1-2.9 0v-.06a1.2 1.2 0 0 0-.78-1.1 1.2 1.2 0 0 0-1.32.24l-.04.04a1.45 1.45 0 1 1-2.05-2.05l.04-.04a1.2 1.2 0 0 0 .24-1.32 1.2 1.2 0 0 0-1.1-.73H2.4a1.45 1.45 0 1 1 0-2.9h.06a1.2 1.2 0 0 0 1.1-.78 1.2 1.2 0 0 0-.24-1.32l-.04-.04a1.45 1.45 0 1 1 2.05-2.05l.04.04a1.2 1.2 0 0 0 1.32.24h.05a1.2 1.2 0 0 0 .73-1.1V2.4a1.45 1.45 0 1 1 2.9 0v.06a1.2 1.2 0 0 0 .73 1.1 1.2 1.2 0 0 0 1.32-.24l.04-.04a1.45 1.45 0 1 1 2.05 2.05l-.04.04a1.2 1.2 0 0 0-.24 1.32v.05a1.2 1.2 0 0 0 1.1.73h.12a1.45 1.45 0 1 1 0 2.9h-.06a1.2 1.2 0 0 0-1.1.73z"/>
+                  </svg>
+                </span>
+                <span class="win-tab-label" data-i18n="tabSettings">Ayarlar</span>
+              </button>
+            </div>
+
+            <!-- Bottom Live Server Telemetry Capsule -->
+            <button type="button" class="rail-capsule" id="railStatusCapsule" onclick="setPage('panel')" title="Panel">
+              <div class="rail-cap-head">
+                <span class="rail-cap-dot" id="railCapsuleDot"></span>
+                <span class="rail-cap-status" id="railCapsuleStatus">KAPALI</span>
+              </div>
+              <div class="rail-cap-line2" id="railCapsuleLine2">Java 21</div>
+              <div class="rail-cap-line3" id="railCapsuleLine3">13 MB · 0%</div>
+              <div class="rail-cap-track"><div class="rail-cap-fill" id="railCapsuleBar" style="width: 0%;"></div></div>
+            </button>
+          </aside>
+
+          <!-- Main Content Column -->
+          <div class="win-main">
+
+            <!-- Unified Top Context Header Bar -->
+            <div class="win-topbar" id="winTopbar">
+              <div class="win-topbar-titles">
+                <div class="win-topbar-title" id="subbarTitle">Panel</div>
+                <div class="win-topbar-sub" id="subbarSubtitle">paper-1.21.4.jar</div>
+              </div>
+
+              <div class="win-topbar-right">
+                <div class="topbar-pills" id="topbarRuntimePills">
+                  <span class="topbar-pill topbar-pill-mc" id="subbarMcVer" hidden></span>
+                  <span class="topbar-pill" id="subbarJava">Java 21</span>
+                </div>
+
+                <!-- Segmented Sub-Tabs for Access (shown only on Access page) -->
+                <div class="settings-subtabs topbar-subtabs" id="accessSubtabs" hidden>
+                  <div class="subtab-indicator" id="accessSubtabIndicator" aria-hidden="true"></div>
+                  <button type="button" class="subtab-btn active" data-acc-subtab="wlop" onclick="setAccessSubTab('wlop')" data-i18n="subtabAccWlOp">WHITELIST &amp; OP</button>
+                  <button type="button" class="subtab-btn" data-acc-subtab="ban" onclick="setAccessSubTab('ban')" data-i18n="subtabAccBan">BANLI OYUNCULAR</button>
+                </div>
+
+                <!-- Segmented Sub-Tabs for Settings (shown only on Settings page) -->
+                <div class="settings-subtabs topbar-subtabs" id="settingsSubtabs" hidden>
+                  <div class="subtab-indicator" id="subtabIndicator" aria-hidden="true"></div>
+                  <button type="button" class="subtab-btn active" data-subtab="gen" onclick="setSettingsSubTab('gen')" data-i18n="subtabGen">GENEL</button>
+                  <button type="button" class="subtab-btn" data-subtab="srv" onclick="setSettingsSubTab('srv')" data-i18n="subtabSrv">SUNUCU</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Window Body Content -->
+            <div class="win-body">
 
         <!-- PAGE 1: DASHBOARD / PANEL -->
         <div class="tab-page active" id="page-panel">
@@ -446,12 +565,6 @@
 
         <!-- PAGE 3: ACCESS -->
         <div class="tab-page" id="page-access">
-          <div class="settings-subtabs" id="accessSubtabs">
-            <div class="subtab-indicator" id="accessSubtabIndicator" aria-hidden="true"></div>
-            <button class="subtab-btn active" data-acc-subtab="wlop" onclick="setAccessSubTab('wlop')" data-i18n="subtabAccWlOp">WHITELIST &amp; OP</button>
-            <button class="subtab-btn" data-acc-subtab="ban" onclick="setAccessSubTab('ban')" data-i18n="subtabAccBan">BANLI OYUNCULAR</button>
-          </div>
-
           <!-- Access Sub-Tab 0: Whitelist & OP -->
           <div class="settings-subpage active" id="subpage-acc-wlop">
             <div class="prop-grid">
@@ -609,13 +722,6 @@
 
         <!-- PAGE 7: SETTINGS (WITH TWO SUB-TABS: GENERAL & SERVER/AUTOMATION) -->
         <div class="tab-page" id="page-settings">
-          <!-- Sub-Tab Header Buttons -->
-          <div class="settings-subtabs" id="settingsSubtabs">
-            <div class="subtab-indicator" id="subtabIndicator" aria-hidden="true"></div>
-            <button class="subtab-btn active" data-subtab="gen" onclick="setSettingsSubTab('gen')" data-i18n="subtabGen">GENEL</button>
-            <button class="subtab-btn" data-subtab="srv" onclick="setSettingsSubTab('srv')" data-i18n="subtabSrv">SUNUCU & OTOMASYON</button>
-          </div>
-
           <!-- Sub-Tab 0: GENERAL -->
           <div class="settings-subpage active" id="subpage-gen">
             <div class="prop-grid">
@@ -759,9 +865,12 @@
           </div>
         </div>
 
-      </div>
+            </div>
 
-      <div class="sim-toast" id="simToast" aria-live="polite"></div>
+          </div> <!-- /.win-main -->
+        </div> <!-- /.win-shell -->
+
+        <div class="sim-toast" id="simToast" aria-live="polite"></div>
 
       </div>
     </section>
@@ -892,7 +1001,7 @@
       <strong>Redstone Server Panel</strong> — <span data-i18n="footerLicensed">Açık kaynaklı</span> <a href="https://github.com/qu3zel/redstonesp/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footerLicenseLink">MIT Lisansı</a> <span data-i18n="footerLicensedEnd">ile korunmaktadır.</span>
     </p>
     <p style="margin-top: 0.5rem; font-size: 0.85rem;">
-      <span data-i18n="footerDev">Geliştirici:</span> <a href="https://github.com/qu3zel" target="_blank" rel="noopener noreferrer">@qu3zel</a> • <a href="https://github.com/qu3zel/redstonesp" target="_blank" rel="noopener noreferrer" data-i18n="footerRepo">GitHub Deposu</a> • <a href="https://github.com/qu3zel/redstonesp/releases" target="_blank" rel="noopener noreferrer" data-i18n="footerDownloadLatest">Son Sürümü İndir</a>
+      <span data-i18n="footerDev">Geliştirici:</span> <a href="https://github.com/qu3zel" target="_blank" rel="noopener noreferrer">@qu3zel</a> • <a href="https://github.com/qu3zel/redstonesp" target="_blank" rel="noopener noreferrer" data-i18n="footerRepo">GitHub Deposu</a> • <a href="https://github.com/qu3zel/redstonesp/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="footerDownloadLatest">Son Sürümü İndir</a>
     </p>
   </footer>
 
