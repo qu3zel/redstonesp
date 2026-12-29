@@ -138,95 +138,95 @@ struct Palette {
 };
 
 static const Palette PAL_DARK = {
-    RGB(15, 20, 29),    // bg (main content surface)
-    RGB(24, 31, 44),    // card
-    RGB(33, 42, 59),    // field
-    RGB(11, 15, 22),    // logBg
-    RGB(48, 59, 82),    // border
-    RGB(230, 236, 246), // text
-    RGB(241, 245, 249), // logText (high-contrast crisp bright silver-white)
-    RGB(148, 163, 184), // muted
-    RGB(56, 189, 248),  // accent (electric cyan #38BDF8 - easily distinguished)
-    RGB(74, 222, 128),  // green (vibrant spring green #4ADE80)
-    RGB(255, 107, 107), // red (vibrant coral red #FF6B6B)
-    RGB(251, 191, 36),  // amber (warm vivid gold #FBBF24)
-    RGB(38, 62, 104),   // sel
-    RGB(48, 58, 80),    // btnDef
-    RGB(62, 74, 100),   // btnDefHov
-    RGB(27, 33, 46),    // btnDis
-    RGB(86, 96, 118),   // btnDisTxt
-    RGB(7, 9, 14),      // tabBar (deep dark top strip, clearly distinct from bg/cards)
-    RGB(13, 17, 25),    // tabIdle
-    RGB(11, 15, 22)     // subBar
+    RGB(14, 15, 19),    // bg (deep obsidian carbon canvas)
+    RGB(21, 23, 29),    // card (elevated machined slate)
+    RGB(28, 31, 39),    // field (recessed graphite input)
+    RGB(10, 11, 15),    // logBg (deep terminal well)
+    RGB(40, 44, 55),    // border (crisp architectural hairline)
+    RGB(238, 241, 246), // text (crisp alabaster white)
+    RGB(234, 239, 246), // logText (high-contrast terminal white)
+    RGB(138, 146, 162), // muted (cool titanium gray)
+    RGB(239, 76, 76),   // accent (signature crafted Redstone coral-crimson)
+    RGB(52, 211, 153),  // green (refined emerald)
+    RGB(244, 92, 92),   // red (signal crimson)
+    RGB(245, 180, 65),  // amber (warm instrument gold)
+    RGB(46, 29, 34),    // sel (subtle tinted crimson-slate selection)
+    RGB(33, 36, 45),    // btnDef
+    RGB(44, 48, 60),    // btnDefHov
+    RGB(22, 24, 30),    // btnDis
+    RGB(84, 90, 104),   // btnDisTxt
+    RGB(9, 10, 13),     // tabBar (deep obsidian command rail)
+    RGB(17, 19, 24),    // tabIdle
+    RGB(14, 15, 19)     // subBar (unified top context header)
 };
 
 static const Palette PAL_LIGHT = {
-    RGB(240, 244, 249), // bg
-    RGB(255, 255, 255), // card
-    RGB(247, 249, 253), // field
-    RGB(243, 246, 251), // logBg
-    RGB(206, 214, 226), // border
-    RGB(15, 23, 42),    // text
-    RGB(30, 41, 59),    // logText
-    RGB(100, 116, 139), // muted
-    RGB(37, 99, 235),   // accent
-    RGB(22, 163, 74),   // green
-    RGB(220, 38, 38),   // red
-    RGB(217, 119, 6),   // amber
-    RGB(219, 234, 254), // sel
-    RGB(226, 232, 240), // btnDef
-    RGB(203, 213, 225), // btnDefHov
-    RGB(238, 242, 246), // btnDis
-    RGB(148, 163, 184), // btnDisTxt
-    RGB(216, 224, 236), // tabBar (distinct cool-gray top strip)
-    RGB(226, 233, 243), // tabIdle
-    RGB(231, 237, 246)  // subBar
+    RGB(243, 244, 247), // bg (warm architectural alabaster)
+    RGB(255, 255, 255), // card (pure porcelain surface)
+    RGB(247, 248, 251), // field (soft paper inset)
+    RGB(249, 250, 252), // logBg (clean light terminal)
+    RGB(217, 221, 229), // border (crisp subtle hairline)
+    RGB(19, 23, 32),    // text (deep graphite ink)
+    RGB(28, 34, 46),    // logText
+    RGB(102, 111, 126), // muted
+    RGB(217, 56, 67),   // accent (refined crimson signal)
+    RGB(20, 156, 90),   // green
+    RGB(214, 46, 58),   // red
+    RGB(208, 126, 14),  // amber
+    RGB(252, 234, 236), // sel (soft rose selection)
+    RGB(236, 239, 245), // btnDef
+    RGB(223, 228, 236), // btnDefHov
+    RGB(241, 243, 247), // btnDis
+    RGB(152, 160, 174), // btnDisTxt
+    RGB(235, 237, 242), // tabBar (soft stone command rail)
+    RGB(241, 243, 247), // tabIdle
+    RGB(248, 249, 251)  // subBar (clean top header)
 };
 
 static const Palette PAL_REDSTONE = {
-    RGB(20, 11, 14),    // bg (deep netherite obsidian surface)
-    RGB(30, 17, 22),    // card (crimson slate card)
-    RGB(42, 24, 31),    // field (dark nether brick field)
-    RGB(13, 7, 9),      // logBg (deep obsidian console)
-    RGB(78, 32, 42),    // border (crimson border)
-    RGB(248, 235, 238), // text (bright quartz/bone white)
-    RGB(248, 235, 238), // logText (high-contrast crisp white)
-    RGB(172, 130, 138), // muted (soft dusted rose)
-    RGB(255, 68, 68),   // accent (glowing redstone red #FF4444)
-    RGB(74, 222, 128),  // green (vibrant emerald green)
-    RGB(255, 68, 68),   // red (redstone pulse)
-    RGB(251, 191, 36),  // amber (blaze powder gold)
-    RGB(76, 22, 30),    // sel (crimson selection)
-    RGB(50, 26, 34),    // btnDef
-    RGB(70, 36, 48),    // btnDefHov
-    RGB(25, 14, 18),    // btnDis
+    RGB(17, 10, 12),    // bg (deep volcanic netherite)
+    RGB(27, 16, 20),    // card (obsidian garnet surface)
+    RGB(37, 22, 28),    // field (dark nether brick field)
+    RGB(11, 6, 8),      // logBg (deep basalt console)
+    RGB(66, 30, 39),    // border (forged crimson hairline)
+    RGB(248, 238, 240), // text (bright quartz white)
+    RGB(246, 236, 238), // logText
+    RGB(168, 128, 136), // muted (dusted rose)
+    RGB(255, 72, 72),   // accent (glowing redstone pulse)
+    RGB(62, 214, 146),  // green
+    RGB(255, 72, 72),   // red
+    RGB(248, 184, 56),  // amber
+    RGB(68, 24, 33),    // sel
+    RGB(44, 24, 31),    // btnDef
+    RGB(60, 32, 42),    // btnDefHov
+    RGB(22, 13, 16),    // btnDis
     RGB(108, 76, 84),   // btnDisTxt
-    RGB(11, 6, 8),      // tabBar (deep obsidian top strip)
-    RGB(20, 11, 14),    // tabIdle
-    RGB(15, 8, 11)      // subBar
+    RGB(10, 5, 7),      // tabBar (deep nether rail)
+    RGB(19, 11, 14),    // tabIdle
+    RGB(15, 9, 11)      // subBar
 };
 
 static const Palette PAL_MINECRAFT = {
-    RGB(24, 26, 28),    // bg (deepslate / bedrock slate)
-    RGB(34, 38, 42),    // card (smooth deepslate card)
-    RGB(46, 52, 58),    // field (chiseled stone field)
-    RGB(15, 17, 19),    // logBg (dark bedrock console)
-    RGB(64, 72, 78),    // border (stone edge border)
-    RGB(240, 244, 248), // text (crisp iron/silver white)
-    RGB(240, 244, 248), // logText (high-contrast crisp white)
-    RGB(148, 158, 166), // muted (soft stone gray)
-    RGB(74, 222, 128),  // accent (signature Minecraft grass green #4ADE80)
-    RGB(74, 222, 128),  // green (grass block green)
-    RGB(248, 113, 113), // red (redstone torch red)
-    RGB(250, 204, 21),  // amber (gold ingot gold)
-    RGB(38, 64, 46),    // sel (mossy cobblestone selection)
-    RGB(48, 54, 60),    // btnDef
-    RGB(64, 72, 80),    // btnDefHov
-    RGB(26, 29, 32),    // btnDis
-    RGB(92, 102, 110),  // btnDisTxt
-    RGB(13, 14, 16),    // tabBar (deep bedrock top strip)
-    RGB(22, 24, 26),    // tabIdle
-    RGB(17, 19, 21)     // subBar
+    RGB(17, 20, 19),    // bg (deep chiseled deepslate)
+    RGB(25, 30, 28),    // card (polished deepslate surface)
+    RGB(34, 41, 38),    // field (mossy stone inset)
+    RGB(11, 13, 13),    // logBg (bedrock terminal well)
+    RGB(49, 60, 55),    // border (stone hairline)
+    RGB(238, 244, 241), // text (crisp iron white)
+    RGB(236, 243, 239), // logText
+    RGB(138, 152, 145), // muted (soft weathered stone)
+    RGB(56, 211, 128),  // accent (crafted emerald green)
+    RGB(56, 211, 128),  // green
+    RGB(244, 98, 98),   // red
+    RGB(246, 194, 56),  // amber
+    RGB(29, 54, 40),    // sel
+    RGB(37, 45, 42),    // btnDef
+    RGB(49, 60, 56),    // btnDefHov
+    RGB(21, 25, 24),    // btnDis
+    RGB(88, 100, 94),   // btnDisTxt
+    RGB(11, 13, 13),    // tabBar (deep bedrock rail)
+    RGB(18, 22, 21),    // tabIdle
+    RGB(15, 18, 17)     // subBar
 };
 
 static Palette P = PAL_DARK;
@@ -550,9 +550,19 @@ static HWND g_hJar, g_hIp, g_hPort, g_hRam, g_hUnban, g_hCmd, g_hLog, g_hList;
 static HWND g_hBtnBrowse, g_hBtnStart, g_hBtnStop, g_hBtnKick, g_hBtnBan, g_hBtnUnban, g_hBtnSend;
 static HWND g_hHover = NULL;
 
-static HFONT g_fUI, g_fSemi, g_fCap, g_fVal, g_fMono;
+static HFONT g_fUI, g_fSemi, g_fCap, g_fVal, g_fMono, g_fTitle, g_fBrand, g_fMicro;
 static HBRUSH g_bBg = NULL, g_bField = NULL, g_bLog = NULL;
 static int g_textH = 16;
+static std::wstring g_uiFontFace = L"Segoe UI";
+static std::wstring g_monoFontFace = L"Consolas";
+
+// Persistent offscreen backbuffers (avoid per-frame bitmap alloc/free & full page re-rasterization)
+static HDC     g_backDc = NULL, g_animPageDc = NULL, g_btnBufDc = NULL;
+static HBITMAP g_backBm = NULL, g_animPageBm = NULL, g_btnBufBm = NULL;
+static HGDIOBJ g_backOld = NULL, g_animPageOld = NULL, g_btnBufOld = NULL;
+static int     g_backW = 0, g_backH = 0, g_animPageW = 0, g_animPageH = 0, g_btnBufW = 0, g_btnBufH = 0;
+static bool    g_animPageValid = false;
+static HMONITOR g_lastMonitor = NULL;
 
 static WNDPROC g_oldEdit = NULL, g_oldBtn = NULL, g_oldList = NULL;
 
@@ -633,23 +643,30 @@ static HWND g_hBtnConSave = NULL, g_hBtnConClear = NULL;
 static HWND g_hEditJavaPath = NULL, g_hBtnJavaBrowse = NULL, g_hBtnJavaAuto = NULL, g_hBtnJavaSave = NULL;
 static HWND g_hEditBkKeep = NULL, g_hChkMinTray = NULL, g_hChkSplash = NULL, g_hBtnAppExit = NULL;
 
-// Window / page navigation (tab bar + title bar + sub-tabs + card pages)
+// Window / page navigation (left command rail + top context bar + segmented sub-tabs)
 enum { PG_PANEL, PG_PROPS, PG_ACCESS, PG_BACKUPS, PG_PLUGINS, PG_PROFILES, PG_SETTINGS, PG_COUNT };
 struct TxtBlock { RECT rc; int id; };
 static int g_page = PG_PANEL, g_subTab = 0, g_accSubTab = 0;
 static bool PageHasSubTabs(int pg) { return pg == PG_SETTINGS || pg == PG_ACCESS; }
 static int& CurSubTab() { return g_page == PG_ACCESS ? g_accSubTab : g_subTab; }
-static RECT g_rcTab[PG_COUNT], g_rcSub[2];
-static float g_tabCurX = -1.0f, g_tabCurW = -1.0f;
-static float g_tabTargetX = 0.0f, g_tabTargetW = 0.0f;
+static RECT g_rcTab[PG_COUNT], g_rcSub[2], g_rcSubTrack = {}, g_rcRailStatus = {};
+static float g_tabCurY = -1.0f, g_tabTargetY = 0.0f;
+static float g_tabHoverAnim[PG_COUNT] = {};
 static bool  g_animatingTab = false;
 static float g_subCurX = -1.0f, g_subTargetX = 0.0f;
 static bool  g_animatingSubTab = false;
 static bool  g_animatingPage = false;
 static float g_pageAnimT = 1.0f;
+static int   g_pageAnimDir = 1; // +1 slide up, -1 slide down
 static int   g_pageAnimTop = 0;
 static int   g_tabHover = -1;
 static int   g_subTabHover = -1;
+static bool  g_railStatusHover = false;
+static float g_pulsePhase = 0.0f;
+static std::map<HWND, float> g_btnHoverAnim;
+static std::map<HWND, float> g_toggleAnim;
+static HWND  g_listHoverWnd = NULL;
+static int   g_listHoverIdx = -1;
 static bool  g_logThemeDirty = false;
 static LARGE_INTEGER g_animPerfFreq = {};
 static LARGE_INTEGER g_animLastTime = {};
@@ -663,6 +680,7 @@ static void  ApplyPageControlVisibility();
 static void  FinishPageAnimation(HWND hwnd);
 static void  ShowPage();
 static void  NavigateTo(int pg);
+static void  StartUiAnimation();
 static std::vector<TxtBlock> g_scards, g_txts;       // active page cards (title id) and description blocks
 static bool g_autoStartCache = false;
 static HWND g_hJvm, g_hBtnJvmSave, g_hChkAutoStart, g_hChkAutoRestart;
@@ -728,8 +746,20 @@ static std::vector<ServerProfile> g_profiles;   // parallel to g_hListProf items
 static HWND g_hEditProfName, g_hBtnProfSave, g_hListProf, g_hBtnProfLoad, g_hBtnProfDel;
 
 static int S(int v) { return MulDiv(v, g_dpi, 96); }
-static int HeaderH() { return S(46) + S(38) + 1; }
+static int RailW()   { return S(204); }
+static int HeaderH() { return S(54); }
 static const wchar_t* Tx(const wchar_t* tr, const wchar_t* en) { return g_lang == Lang::TR ? tr : en; }
+static const wchar_t* PageSubtitle(int pg) {
+    switch (pg) {
+        case PG_PANEL:    return Tx(L"Canlı telemetri, oyuncular ve konsol", L"Live telemetry, players & console");
+        case PG_PROPS:    return L"server.properties";
+        case PG_ACCESS:   return L"whitelist.json  •  ops.json  •  banned-players.json";
+        case PG_BACKUPS:  return Tx(L"Dünya arşivi & geri yükleme", L"World archives & restore");
+        case PG_PLUGINS:  return L"plugins\\  •  mods\\";
+        case PG_PROFILES: return Tx(L"Çoklu sunucu yapılandırmaları", L"Multi-server configurations");
+        default:          return Tx(L"Görünüm, Java ve otomasyon", L"Appearance, Java & automation");
+    }
+}
 static const wchar_t* PageName(int pg) {
     switch (pg) {
         case PG_PANEL:    return Tx(L"Panel", L"Dashboard");
@@ -4328,6 +4358,8 @@ static void ApplyScrollTheme(HWND h) {
     }
 }
 
+static COLORREF BlendCol(COLORREF a, COLORREF b, float t);
+
 static void ApplyTitleBarTheme(HWND hwnd) {
     static HMODULE dwm = LoadLibraryW(L"dwmapi.dll");
     if (!dwm) return;
@@ -4335,13 +4367,19 @@ static void ApplyTitleBarTheme(HWND hwnd) {
     static PFN f = reinterpret_cast<PFN>(reinterpret_cast<void*>(GetProcAddress(dwm, "DwmSetWindowAttribute")));
     if (!f) return;
     BOOL dark = (g_theme != Theme::Light) ? TRUE : FALSE;
-    COLORREF cap = P.bg;
+    COLORREF cap = P.tabBar;
+    COLORREF bdr = BlendCol(P.border, P.accent, g_theme == Theme::Light ? 0.14f : 0.24f);
+    COLORREF txt = P.text;
+    DWORD corner = 2; // DWMWCP_ROUND
     if (FAILED(f(hwnd, 20, &dark, sizeof(dark)))) f(hwnd, 19, &dark, sizeof(dark));
+    f(hwnd, 33, &corner, sizeof(corner));
     f(hwnd, 35, &cap, sizeof(cap));
-    f(hwnd, 34, &cap, sizeof(cap));
+    f(hwnd, 34, &bdr, sizeof(bdr));
+    f(hwnd, 36, &txt, sizeof(txt));
 }
 
 static void ApplyTheme() {
+    g_animPageValid = false;
     switch (g_theme) {
         case Theme::Light:     P = PAL_LIGHT; break;
         case Theme::Redstone:  P = PAL_REDSTONE; break;
@@ -4383,6 +4421,7 @@ static void ApplyTheme() {
 
 static void ApplyLanguage() {
     if (!g_hwnd) return;
+    g_animPageValid = false;
     SetWindowTextW(g_hwnd, L().wndTitle);
     SetWindowTextW(g_hBtnBrowse, L().btnBrowse);
     SetWindowTextW(g_hBtnStart,  (g_state == SrvState::Running) ? L().btnRestart : L().btnStart);
@@ -5565,11 +5604,17 @@ static LRESULT CALLBACK BtnProc(HWND h, UINT m, WPARAM w, LPARAM l) {
                 g_hHover = h;
                 TRACKMOUSEEVENT t = { sizeof(t), TME_LEAVE, h, 0 };
                 TrackMouseEvent(&t);
+                if (g_btnHoverAnim.find(h) == g_btnHoverAnim.end()) g_btnHoverAnim[h] = 0.0f;
+                StartUiAnimation();
                 InvalidateRect(h, NULL, FALSE);
             }
             break;
         case WM_MOUSELEAVE:
-            if (g_hHover == h) { g_hHover = NULL; InvalidateRect(h, NULL, FALSE); }
+            if (g_hHover == h) {
+                g_hHover = NULL;
+                StartUiAnimation();
+                InvalidateRect(h, NULL, FALSE);
+            }
             break;
         case WM_SETCURSOR:
             if (IsWindowEnabled(h)) { SetCursor(LoadCursor(NULL, IDC_HAND)); return TRUE; }
@@ -5591,58 +5636,8 @@ static LRESULT CALLBACK BtnProc(HWND h, UINT m, WPARAM w, LPARAM l) {
 }
 
 // ----------------------------------------------------------------------------
-//  Custom GDI Painting
+//  Custom Anti-Aliased GDI+ Painting Primitives
 // ----------------------------------------------------------------------------
-static void FillRound(HDC dc, const RECT& r, COLORREF fill, COLORREF border, int rad) {
-    HBRUSH b = CreateSolidBrush(fill); HPEN p = CreatePen(PS_SOLID, 1, border);
-    if (b && p) {
-        HGDIOBJ ob = SelectObject(dc, b), op = SelectObject(dc, p);
-        RoundRect(dc, r.left, r.top, r.right, r.bottom, rad, rad);
-        SelectObject(dc, ob); SelectObject(dc, op);
-    }
-    if (b) DeleteObject(b);
-    if (p) DeleteObject(p);
-}
-static void DrawTxt(HDC dc, const std::wstring& t, RECT r, HFONT f, COLORREF c, UINT fmt) {
-    HGDIOBJ of = SelectObject(dc, f);
-    SetTextColor(dc, c); SetBkMode(dc, TRANSPARENT);
-    DrawTextW(dc, t.c_str(), -1, &r, fmt | DT_NOPREFIX | DT_END_ELLIPSIS);
-    SelectObject(dc, of);
-}
-
-static const wchar_t* EmptyListPlaceholder(HWND h) {
-    if (h == g_hList)        return g_state == SrvState::Running ? L().noPlayersOnline : L().serverOffline;
-    if (h == g_hListWl)      return Tx(L"Whitelist boş", L"Whitelist is empty");
-    if (h == g_hListOp)      return Tx(L"Kayıtlı OP oyuncu yok", L"No operators registered");
-    if (h == g_hListBan)     return Tx(L"Banlı oyuncu yok", L"No banned players");
-    if (h == g_hListBk)      return Tx(L"Henüz alınmış yedek yok", L"No backups found yet");
-    if (h == g_hListProf)    return Tx(L"Kayıtlı profil yok", L"No saved profiles");
-    if (h == g_hListPlugins) return Tx(L"plugins\\ klasöründe eklenti yok", L"No plugins found in plugins\\");
-    if (h == g_hListMods)    return Tx(L"mods\\ klasöründe mod yok", L"No mods found in mods\\");
-    return NULL;
-}
-
-static LRESULT CALLBACK ListBoxProc(HWND h, UINT m, WPARAM w, LPARAM l) {
-    if ((m == WM_ERASEBKGND || m == WM_PAINT) && SendMessageW(h, LB_GETCOUNT, 0, 0) == 0) {
-        if (m == WM_ERASEBKGND) return 1;
-        PAINTSTRUCT ps;
-        HDC dc = BeginPaint(h, &ps);
-        RECT rc;
-        GetClientRect(h, &rc);
-        if (g_bLog) FillRect(dc, &rc, g_bLog);
-        const wchar_t* txt = EmptyListPlaceholder(h);
-        if (txt && *txt) DrawTxt(dc, txt, rc, g_fCap, P.muted, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
-        EndPaint(h, &ps);
-        return 0;
-    }
-    return CallWindowProcW(g_oldList, h, m, w, l);
-}
-
-static void FillRc(HDC dc, const RECT& r, COLORREF c) {
-    HBRUSH b = CreateSolidBrush(c);
-    if (b) { FillRect(dc, &r, b); DeleteObject(b); }
-}
-
 static inline Gdiplus::Color GpCol(COLORREF c, BYTE a = 255) {
     return Gdiplus::Color(a, GetRValue(c), GetGValue(c), GetBValue(c));
 }
@@ -5668,6 +5663,253 @@ static void AddRoundPath(Gdiplus::GraphicsPath& path, float x, float y, float w,
     path.AddArc(x + w - d, y + h - d, d, d, 0.0f, 90.0f);
     path.AddArc(x, y + h - d, d, d, 90.0f, 90.0f);
     path.CloseFigure();
+}
+
+static void EnsureOffscreenBuf(HDC refDc, HDC& dc, HBITMAP& bm, HGDIOBJ& oldObj, int& curW, int& curH, int w, int h) {
+    if (w <= 0 || h <= 0) return;
+    if (dc && bm && curW == w && curH == h) return;
+    if (dc) {
+        if (oldObj) SelectObject(dc, oldObj);
+        DeleteDC(dc);
+        dc = NULL; oldObj = NULL;
+    }
+    if (bm) { DeleteObject(bm); bm = NULL; }
+    dc = CreateCompatibleDC(refDc);
+    if (!dc) { curW = curH = 0; return; }
+    bm = CreateCompatibleBitmap(refDc, w, h);
+    if (!bm) { DeleteDC(dc); dc = NULL; curW = curH = 0; return; }
+    oldObj = SelectObject(dc, bm);
+    curW = w; curH = h;
+}
+
+static void DestroyOffscreenBufs() {
+    auto kill = [](HDC& dc, HBITMAP& bm, HGDIOBJ& oldObj, int& w, int& h) {
+        if (dc) { if (oldObj) SelectObject(dc, oldObj); DeleteDC(dc); dc = NULL; oldObj = NULL; }
+        if (bm) { DeleteObject(bm); bm = NULL; }
+        w = h = 0;
+    };
+    kill(g_backDc, g_backBm, g_backOld, g_backW, g_backH);
+    kill(g_animPageDc, g_animPageBm, g_animPageOld, g_animPageW, g_animPageH);
+    kill(g_btnBufDc, g_btnBufBm, g_btnBufOld, g_btnBufW, g_btnBufH);
+    g_animPageValid = false;
+}
+
+static void FillRoundGp(Gdiplus::Graphics& g, const RECT& r, COLORREF fill, COLORREF border, float radius) {
+    float x = (float)r.left + 0.5f;
+    float y = (float)r.top + 0.5f;
+    float w = (float)(r.right - r.left) - 1.0f;
+    float h = (float)(r.bottom - r.top) - 1.0f;
+    if (w <= 0.0f || h <= 0.0f) return;
+    float rad = std::min(radius, std::min(w, h) * 0.5f);
+    Gdiplus::GraphicsPath path;
+    AddRoundPath(path, x, y, w, h, rad);
+    Gdiplus::SolidBrush br(GpCol(fill));
+    g.FillPath(&br, &path);
+    if (border != fill) {
+        Gdiplus::Pen pen(GpCol(border), 1.0f);
+        g.DrawPath(&pen, &path);
+    }
+}
+
+static void FillRound(HDC dc, const RECT& r, COLORREF fill, COLORREF border, int rad) {
+    if (r.right <= r.left || r.bottom <= r.top) return;
+    Gdiplus::Graphics g(dc);
+    g.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias);
+    g.SetPixelOffsetMode(Gdiplus::PixelOffsetModeHalf);
+    FillRoundGp(g, r, fill, border, (float)rad * 0.58f);
+}
+
+static void FillCardSurfaceGp(Gdiplus::Graphics& g, const RECT& r, int rad = 10) {
+    if (r.right <= r.left || r.bottom <= r.top) return;
+    FillRoundGp(g, r, P.card, P.border, (float)S(rad));
+}
+
+static void DrawFocusFieldGp(Gdiplus::Graphics& g, const RECT& r, bool focused) {
+    if (r.right <= r.left || r.bottom <= r.top) return;
+    float x = (float)r.left + 0.5f;
+    float y = (float)r.top + 0.5f;
+    float w = (float)(r.right - r.left) - 1.0f;
+    float h = (float)(r.bottom - r.top) - 1.0f;
+    float radius = std::min((float)S(8), std::min(w, h) * 0.5f);
+
+    if (focused) {
+        Gdiplus::GraphicsPath glowPath;
+        AddRoundPath(glowPath, x - 1.2f, y - 1.2f, w + 2.4f, h + 2.4f, radius + 1.2f);
+        Gdiplus::Pen glowPen(GpCol(P.accent, g_theme == Theme::Light ? 42 : 56), 2.0f);
+        g.DrawPath(&glowPen, &glowPath);
+    }
+    FillRoundGp(g, r, P.field, focused ? P.accent : P.border, radius);
+}
+
+static void DrawNavIcon(Gdiplus::Graphics& g, int pg, float cx, float cy, float sz, COLORREF col) {
+    Gdiplus::Pen pen(GpCol(col, 245), std::max(1.35f, sz * 0.115f));
+    pen.SetStartCap(Gdiplus::LineCapRound);
+    pen.SetEndCap(Gdiplus::LineCapRound);
+    pen.SetLineJoin(Gdiplus::LineJoinRound);
+    float r = sz * 0.5f;
+    float x0 = cx - r, y0 = cy - r;
+
+    switch (pg) {
+        case PG_PANEL: { // Bento 4-tile telemetry grid
+            float gap = sz * 0.16f;
+            float cell = (sz - gap) * 0.5f;
+            Gdiplus::GraphicsPath p1, p2, p3, p4;
+            AddRoundPath(p1, x0, y0, cell, cell * 1.18f, sz * 0.12f);
+            AddRoundPath(p2, x0 + cell + gap, y0, cell, cell * 0.72f, sz * 0.12f);
+            AddRoundPath(p3, x0, y0 + cell * 1.18f + gap, cell, sz - cell * 1.18f - gap, sz * 0.12f);
+            AddRoundPath(p4, x0 + cell + gap, y0 + cell * 0.72f + gap, cell, sz - cell * 0.72f - gap, sz * 0.12f);
+            g.DrawPath(&pen, &p1); g.DrawPath(&pen, &p2); g.DrawPath(&pen, &p3); g.DrawPath(&pen, &p4);
+            break;
+        }
+        case PG_PROPS: { // 3 precision sliders
+            float ys[3] = { cy - sz * 0.30f, cy, cy + sz * 0.30f };
+            float ks[3] = { cx - sz * 0.16f, cx + sz * 0.20f, cx - sz * 0.05f };
+            float kr = sz * 0.12f;
+            for (int i = 0; i < 3; i++) {
+                g.DrawLine(&pen, x0, ys[i], ks[i] - kr, ys[i]);
+                g.DrawLine(&pen, ks[i] + kr, ys[i], x0 + sz, ys[i]);
+                g.DrawEllipse(&pen, ks[i] - kr, ys[i] - kr, kr * 2.0f, kr * 2.0f);
+            }
+            break;
+        }
+        case PG_ACCESS: { // Shield icon
+            Gdiplus::PointF pts[5] = {
+                { cx, y0 },
+                { x0 + sz * 0.90f, y0 + sz * 0.20f },
+                { x0 + sz * 0.86f, cy + sz * 0.14f },
+                { cx, y0 + sz },
+                { x0 + sz * 0.14f, cy + sz * 0.14f }
+            };
+            Gdiplus::GraphicsPath sp;
+            sp.AddLine(pts[0], pts[1]);
+            sp.AddLine(pts[1], pts[2]);
+            sp.AddLine(pts[2], pts[3]);
+            sp.AddLine(pts[3], pts[4]);
+            sp.AddLine(pts[4], Gdiplus::PointF(x0 + sz * 0.10f, y0 + sz * 0.20f));
+            sp.CloseFigure();
+            g.DrawPath(&pen, &sp);
+            g.DrawLine(&pen, cx - sz * 0.16f, cy + sz * 0.02f, cx - sz * 0.03f, cy + sz * 0.15f);
+            g.DrawLine(&pen, cx - sz * 0.03f, cy + sz * 0.15f, cx + sz * 0.20f, cy - sz * 0.10f);
+            break;
+        }
+        case PG_BACKUPS: { // Archive box + rewind clock
+            Gdiplus::GraphicsPath bp;
+            AddRoundPath(bp, x0 + sz * 0.06f, y0 + sz * 0.10f, sz * 0.88f, sz * 0.26f, sz * 0.08f);
+            g.DrawPath(&pen, &bp);
+            Gdiplus::GraphicsPath body;
+            AddRoundPath(body, x0 + sz * 0.14f, y0 + sz * 0.36f, sz * 0.72f, sz * 0.54f, sz * 0.08f);
+            g.DrawPath(&pen, &body);
+            g.DrawLine(&pen, cx - sz * 0.14f, cy + sz * 0.12f, cx + sz * 0.14f, cy + sz * 0.12f);
+            break;
+        }
+        case PG_PLUGINS: { // Isometric cube (plugins & mods)
+            Gdiplus::PointF top(cx, y0 + sz * 0.04f);
+            Gdiplus::PointF rt(x0 + sz * 0.90f, y0 + sz * 0.28f);
+            Gdiplus::PointF rb(x0 + sz * 0.90f, y0 + sz * 0.72f);
+            Gdiplus::PointF bot(cx, y0 + sz * 0.96f);
+            Gdiplus::PointF lb(x0 + sz * 0.10f, y0 + sz * 0.72f);
+            Gdiplus::PointF lt(x0 + sz * 0.10f, y0 + sz * 0.28f);
+            Gdiplus::PointF mid(cx, cy + sz * 0.02f);
+            Gdiplus::PointF hex[6] = { top, rt, rb, bot, lb, lt };
+            g.DrawPolygon(&pen, hex, 6);
+            g.DrawLine(&pen, lt, mid);
+            g.DrawLine(&pen, rt, mid);
+            g.DrawLine(&pen, mid, bot);
+            break;
+        }
+        case PG_PROFILES: { // Layered stack
+            Gdiplus::PointF l1[4] = { {cx, y0 + sz * 0.08f}, {x0 + sz * 0.94f, y0 + sz * 0.32f}, {cx, y0 + sz * 0.56f}, {x0 + sz * 0.06f, y0 + sz * 0.32f} };
+            g.DrawPolygon(&pen, l1, 4);
+            g.DrawLine(&pen, x0 + sz * 0.08f, y0 + sz * 0.55f, cx, y0 + sz * 0.77f);
+            g.DrawLine(&pen, cx, y0 + sz * 0.77f, x0 + sz * 0.92f, y0 + sz * 0.55f);
+            g.DrawLine(&pen, x0 + sz * 0.08f, y0 + sz * 0.74f, cx, y0 + sz * 0.95f);
+            g.DrawLine(&pen, cx, y0 + sz * 0.95f, x0 + sz * 0.92f, y0 + sz * 0.74f);
+            break;
+        }
+        default: { // Precision gear
+            float ir = sz * 0.19f, orr = sz * 0.36f, tr = sz * 0.48f;
+            g.DrawEllipse(&pen, cx - ir, cy - ir, ir * 2.0f, ir * 2.0f);
+            g.DrawEllipse(&pen, cx - orr, cy - orr, orr * 2.0f, orr * 2.0f);
+            for (int i = 0; i < 6; i++) {
+                float ang = (float)i * 1.0471975f;
+                g.DrawLine(&pen, cx + cosf(ang) * orr, cy + sinf(ang) * orr,
+                                 cx + cosf(ang) * tr,  cy + sinf(ang) * tr);
+            }
+            break;
+        }
+    }
+}
+
+static void DrawTxt(HDC dc, const std::wstring& t, RECT r, HFONT f, COLORREF c, UINT fmt) {
+    HGDIOBJ of = SelectObject(dc, f);
+    SetTextColor(dc, c); SetBkMode(dc, TRANSPARENT);
+    DrawTextW(dc, t.c_str(), -1, &r, fmt | DT_NOPREFIX | DT_END_ELLIPSIS);
+    SelectObject(dc, of);
+}
+
+static const wchar_t* EmptyListPlaceholder(HWND h) {
+    if (h == g_hList)        return g_state == SrvState::Running ? L().noPlayersOnline : L().serverOffline;
+    if (h == g_hListWl)      return Tx(L"Whitelist boş", L"Whitelist is empty");
+    if (h == g_hListOp)      return Tx(L"Kayıtlı OP oyuncu yok", L"No operators registered");
+    if (h == g_hListBan)     return Tx(L"Banlı oyuncu yok", L"No banned players");
+    if (h == g_hListBk)      return Tx(L"Henüz alınmış yedek yok", L"No backups found yet");
+    if (h == g_hListProf)    return Tx(L"Kayıtlı profil yok", L"No saved profiles");
+    if (h == g_hListPlugins) return Tx(L"plugins\\ klasöründe eklenti yok", L"No plugins found in plugins\\");
+    if (h == g_hListMods)    return Tx(L"mods\\ klasöründe mod yok", L"No mods found in mods\\");
+    return NULL;
+}
+
+static LRESULT CALLBACK ListBoxProc(HWND h, UINT m, WPARAM w, LPARAM l) {
+    if (m == WM_MOUSEMOVE) {
+        LRESULT hit = SendMessageW(h, LB_ITEMFROMPOINT, 0, l);
+        int newIdx = (HIWORD(hit) == 0) ? (int)LOWORD(hit) : -1;
+        if (g_listHoverWnd != h || g_listHoverIdx != newIdx) {
+            HWND oldWnd = g_listHoverWnd;
+            int oldIdx = g_listHoverIdx;
+            g_listHoverWnd = h;
+            g_listHoverIdx = newIdx;
+            if (oldWnd && oldIdx >= 0) {
+                RECT r = {};
+                if (SendMessageW(oldWnd, LB_GETITEMRECT, (WPARAM)oldIdx, (LPARAM)&r) != LB_ERR)
+                    InvalidateRect(oldWnd, &r, FALSE);
+            }
+            if (newIdx >= 0) {
+                RECT r = {};
+                if (SendMessageW(h, LB_GETITEMRECT, (WPARAM)newIdx, (LPARAM)&r) != LB_ERR)
+                    InvalidateRect(h, &r, FALSE);
+            }
+            TRACKMOUSEEVENT tme = { sizeof(tme), TME_LEAVE, h, 0 };
+            TrackMouseEvent(&tme);
+        }
+    } else if (m == WM_MOUSELEAVE) {
+        if (g_listHoverWnd == h) {
+            int oldIdx = g_listHoverIdx;
+            g_listHoverWnd = NULL;
+            g_listHoverIdx = -1;
+            if (oldIdx >= 0) {
+                RECT r = {};
+                if (SendMessageW(h, LB_GETITEMRECT, (WPARAM)oldIdx, (LPARAM)&r) != LB_ERR)
+                    InvalidateRect(h, &r, FALSE);
+            }
+        }
+    } else if ((m == WM_ERASEBKGND || m == WM_PAINT) && SendMessageW(h, LB_GETCOUNT, 0, 0) == 0) {
+        if (m == WM_ERASEBKGND) return 1;
+        PAINTSTRUCT ps;
+        HDC dc = BeginPaint(h, &ps);
+        RECT rc;
+        GetClientRect(h, &rc);
+        if (g_bLog) FillRect(dc, &rc, g_bLog);
+        const wchar_t* txt = EmptyListPlaceholder(h);
+        if (txt && *txt) DrawTxt(dc, txt, rc, g_fCap, P.muted, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
+        EndPaint(h, &ps);
+        return 0;
+    }
+    return CallWindowProcW(g_oldList, h, m, w, l);
+}
+
+static void FillRc(HDC dc, const RECT& r, COLORREF c) {
+    HBRUSH b = CreateSolidBrush(c);
+    if (b) { FillRect(dc, &r, b); DeleteObject(b); }
 }
 
 static void DrawTelemetryBar(Gdiplus::Graphics& g, float x, float y, float w, float h, float pct, COLORREF trackCol, COLORREF fillCol) {
@@ -5700,19 +5942,20 @@ static void DrawTelemetryDot(Gdiplus::Graphics& g, float cx, float cy, float r, 
 static void DrawSparklineCard(HDC mem, const RECT& rc, const wchar_t* title, const std::wstring& valStr,
                               const std::vector<float>& hist, float curPct, COLORREF col, bool autoScale = false) {
     if (rc.right <= rc.left || rc.bottom <= rc.top) return;
-    FillRound(mem, rc, P.card, P.border, S(12));
-
-    RECT plotRc = { rc.left + S(12), rc.top + S(29), rc.right - S(12), rc.bottom - S(13) };
-    if (plotRc.right > plotRc.left + 8 && plotRc.bottom > plotRc.top + 8) {
-        FillRound(mem, plotRc, P.logBg, P.border, S(8));
-    }
+    RECT plotRc = { rc.left + S(12), rc.top + S(31), rc.right - S(12), rc.bottom - S(14) };
 
     float yMaxRendered = 100.0f;
     {
         Gdiplus::Graphics g(mem);
         g.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias);
+        g.SetPixelOffsetMode(Gdiplus::PixelOffsetModeHalf);
 
-        DrawTelemetryDot(g, (float)rc.left + S(16), (float)rc.top + S(17), (float)S(32) / 10.0f, col, true);
+        FillCardSurfaceGp(g, rc, 10);
+        if (plotRc.right > plotRc.left + 8 && plotRc.bottom > plotRc.top + 8) {
+            FillRoundGp(g, plotRc, P.logBg, BlendCol(P.logBg, P.border, 0.72f), (float)S(6));
+        }
+
+        DrawTelemetryDot(g, (float)rc.left + S(16), (float)rc.top + S(18), (float)S(30) / 10.0f, col, true);
 
         if (plotRc.right > plotRc.left + 8 && plotRc.bottom > plotRc.top + 8) {
             float px = (float)plotRc.left + 2.0f;
@@ -5721,11 +5964,11 @@ static void DrawSparklineCard(HDC mem, const RECT& rc, const wchar_t* title, con
             float ph = (float)(plotRc.bottom - plotRc.top) - 4.0f;
 
             Gdiplus::GraphicsPath clipPath;
-            AddRoundPath(clipPath, px, py, pw, ph, (float)S(6));
+            AddRoundPath(clipPath, px, py, pw, ph, (float)S(5));
             g.SetClip(&clipPath);
 
-            Gdiplus::Pen gridPen(GpCol(P.border, g_theme == Theme::Light ? 115 : 80), 1.0f);
-            gridPen.SetDashStyle(Gdiplus::DashStyleDash);
+            Gdiplus::Pen gridPen(GpCol(P.border, g_theme == Theme::Light ? 95 : 58), 1.0f);
+            gridPen.SetDashStyle(Gdiplus::DashStyleDot);
             g.DrawLine(&gridPen, px, py + ph * 0.33f, px + pw, py + ph * 0.33f);
             g.DrawLine(&gridPen, px, py + ph * 0.66f, px + pw, py + ph * 0.66f);
 
@@ -5738,48 +5981,45 @@ static void DrawSparklineCard(HDC mem, const RECT& rc, const wchar_t* title, con
                     yMax = std::min(100.0f, std::max(15.0f, peak * 1.3f));
                 }
                 yMaxRendered = yMax;
-                float padY = (float)S(3);
+                float padY = (float)S(4);
                 float usableH = std::max(4.0f, ph - 2.0f * padY);
                 float baseBottom = py + ph - padY;
 
                 std::vector<Gdiplus::PointF> pts(n);
-                std::vector<Gdiplus::PointF> poly(n + 2);
                 for (int i = 0; i < n; i++) {
                     float v = std::max(0.0f, std::min(yMax, hist[i]));
                     float x = px + ((float)i / (float)(n - 1)) * pw;
                     float y = baseBottom - (v / yMax) * usableH;
                     pts[i] = Gdiplus::PointF(x, y);
-                    poly[i] = pts[i];
                 }
-                poly[n]     = Gdiplus::PointF(px + pw, py + ph);
-                poly[n + 1] = Gdiplus::PointF(px, py + ph);
 
-                Gdiplus::LinearGradientBrush grad(
-                    Gdiplus::PointF(px, py),
-                    Gdiplus::PointF(px, py + ph),
-                    GpCol(col, g_theme == Theme::Light ? 72 : 90),
-                    GpCol(col, 6));
-                grad.SetWrapMode(Gdiplus::WrapModeTileFlipXY);
-                g.FillPolygon(&grad, poly.data(), n + 2);
+                Gdiplus::GraphicsPath areaPath;
+                areaPath.AddCurve(pts.data(), n, 0.16f);
+                areaPath.AddLine(pts.back(), Gdiplus::PointF(px + pw, py + ph));
+                areaPath.AddLine(Gdiplus::PointF(px + pw, py + ph), Gdiplus::PointF(px, py + ph));
+                areaPath.CloseFigure();
 
-                Gdiplus::Pen linePen(GpCol(col, 240), std::max(1.5f, (float)S(18) / 10.0f));
+                Gdiplus::SolidBrush areaBr(GpCol(col, g_theme == Theme::Light ? 34 : 42));
+                g.FillPath(&areaBr, &areaPath);
+
+                Gdiplus::Pen linePen(GpCol(col, 245), std::max(1.6f, (float)S(19) / 10.0f));
                 linePen.SetLineJoin(Gdiplus::LineJoinRound);
-                g.DrawLines(&linePen, pts.data(), n);
+                g.DrawCurve(&linePen, pts.data(), n, 0.16f);
 
-                DrawTelemetryDot(g, pts.back().X, pts.back().Y, (float)S(23) / 10.0f, col, true);
+                DrawTelemetryDot(g, pts.back().X, pts.back().Y, (float)S(24) / 10.0f, col, true);
             }
             g.ResetClip();
         }
 
-        COLORREF trackCol = BlendCol(P.card, P.border, 0.58f);
+        COLORREF trackCol = BlendCol(P.card, P.border, 0.52f);
         DrawTelemetryBar(g, (float)rc.left + S(12), (float)rc.bottom - S(8),
-                         (float)(rc.right - rc.left - S(24)), (float)S(4), curPct, trackCol, col);
+                         (float)(rc.right - rc.left - S(24)), (float)S(3), curPct, trackCol, col);
     }
 
     if (autoScale && plotRc.right > plotRc.left + S(60)) {
-        RECT rtScale = { plotRc.left + S(6), plotRc.top + S(2), plotRc.right - S(6), plotRc.top + S(16) };
+        RECT rtScale = { plotRc.left + S(6), plotRc.top + S(2), plotRc.right - S(6), plotRc.top + S(15) };
         std::wstring scaleTxt = L"0-" + std::to_wstring((int)(yMaxRendered + 0.5f)) + L"%";
-        DrawTxt(mem, scaleTxt, rtScale, g_fCap, BlendCol(P.logBg, P.muted, 0.65f), DT_LEFT | DT_TOP | DT_SINGLELINE);
+        DrawTxt(mem, scaleTxt, rtScale, g_fMicro, BlendCol(P.logBg, P.muted, 0.68f), DT_LEFT | DT_TOP | DT_SINGLELINE);
     }
 
     RECT calcVal = { 0, 0, S(260), S(20) };
@@ -5790,8 +6030,8 @@ static void DrawSparklineCard(HDC mem, const RECT& rc, const wchar_t* title, con
     }
     int valW = std::min<int>((int)(calcVal.right - calcVal.left) + S(4), std::max<int>(S(60), (int)(rc.right - rc.left) - S(90)));
     int valLeft = std::max<int>((int)rc.left + S(70), (int)rc.right - S(12) - valW);
-    RECT rtTitle = { rc.left + S(25), rc.top + S(8), std::max<LONG>(rc.left + S(40), valLeft - S(6)), rc.top + S(26) };
-    RECT rtVal   = { valLeft, rc.top + S(7), rc.right - S(12), rc.top + S(26) };
+    RECT rtTitle = { rc.left + S(26), rc.top + S(9), std::max<LONG>(rc.left + S(40), valLeft - S(6)), rc.top + S(27) };
+    RECT rtVal   = { valLeft, rc.top + S(8), rc.right - S(12), rc.top + S(27) };
     DrawTxt(mem, title, rtTitle, g_fCap, P.muted, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
     DrawTxt(mem, valStr, rtVal, g_fSemi, P.text, DT_RIGHT | DT_VCENTER | DT_SINGLELINE);
 }
@@ -5836,134 +6076,292 @@ static void InitHighResTimer() {
     }
 }
 
-static void ComputeChrome() {
-    int m = S(16), tabH = S(46), tw = S(124);
+static void ComputeChrome(int W, int H) {
+    int rw = RailW();
+    int pad = S(12);
+    int navTop = S(78);
+    int itemH = S(38);
+    int gap = S(4);
     for (int i = 0; i < PG_COUNT; i++) {
-        int x = m + i * (tw + S(6));
-        g_rcTab[i] = { x, S(8), x + tw, tabH };
+        int y = navTop + i * (itemH + gap);
+        g_rcTab[i] = { pad, y, rw - pad, y + itemH };
     }
-    if (g_rcTab[g_page].right > g_rcTab[g_page].left) {
-        g_tabTargetX = (float)g_rcTab[g_page].left;
-        g_tabTargetW = (float)(g_rcTab[g_page].right - g_rcTab[g_page].left);
-        if (g_tabCurX < 0 || !g_animatingTab) {
-            g_tabCurX = g_tabTargetX;
-            g_tabCurW = g_tabTargetW;
+    if (g_rcTab[g_page].bottom > g_rcTab[g_page].top) {
+        g_tabTargetY = (float)g_rcTab[g_page].top;
+        if (g_tabCurY < 0.0f || !g_animatingTab) {
+            g_tabCurY = g_tabTargetY;
         }
+    }
+
+    int capH = S(92);
+    int capTop = std::max<int>((int)g_rcTab[PG_COUNT - 1].bottom + S(14), H - capH - S(14));
+    g_rcRailStatus = { pad, capTop, rw - pad, std::min(H - S(12), capTop + capH) };
+
+    if (PageHasSubTabs(g_page)) {
+        int hh = HeaderH();
+        int subW = (g_page == PG_ACCESS) ? S(138) : S(108);
+        int subH = S(28);
+        int trackPad = S(3);
+        int trackW = subW * 2 + trackPad * 2 + S(2);
+        int trackRight = W - S(18);
+        int trackLeft = std::max(rw + S(210), trackRight - trackW);
+        int trackTop = (hh - (subH + trackPad * 2)) / 2;
+        g_rcSubTrack = { trackLeft, trackTop, trackLeft + trackW, trackTop + subH + trackPad * 2 };
+        g_rcSub[0] = { trackLeft + trackPad, trackTop + trackPad, trackLeft + trackPad + subW, trackTop + trackPad + subH };
+        g_rcSub[1] = { g_rcSub[0].right + S(2), trackTop + trackPad, g_rcSub[0].right + S(2) + subW, trackTop + trackPad + subH };
+        int curSub = CurSubTab();
+        g_subTargetX = (float)g_rcSub[curSub].left;
+        if (g_subCurX < 0.0f || !g_animatingSubTab) g_subCurX = g_subTargetX;
+    } else {
+        g_rcSubTrack = {};
+        g_rcSub[0] = {};
+        g_rcSub[1] = {};
     }
 }
 
 static bool OverChrome(POINT pt) {
     for (int i = 0; i < PG_COUNT; i++) if (PtInRect(&g_rcTab[i], pt)) return true;
     if (PageHasSubTabs(g_page)) for (int i = 0; i < 2; i++) if (PtInRect(&g_rcSub[i], pt)) return true;
+    if (g_page != PG_PANEL && PtInRect(&g_rcRailStatus, pt)) return true;
     return false;
 }
 
-// Tab bar (pages) + sub-header bar (page title, clearly separated from main content)
-static void PaintHeader(HDC mem, int W) {
-    int tabH = S(46), navH = S(38);
-    RECT bar = { 0, 0, W, tabH };
-    FillRc(mem, bar, P.tabBar);
+static COLORREF ContrastText(COLORREF bg);
 
-    if (g_tabCurX < 0 && g_rcTab[g_page].right > g_rcTab[g_page].left) {
-        g_tabCurX = (float)g_rcTab[g_page].left;
-        g_tabCurW = (float)(g_rcTab[g_page].right - g_rcTab[g_page].left);
-        g_tabTargetX = g_tabCurX;
-        g_tabTargetW = g_tabCurW;
+// Left Command Rail (single GDI+ pass, flat modern matte surfaces, wordmark without icon)
+static void PaintRail(HDC mem, int H) {
+    int rw = RailW();
+    RECT railRc = { 0, 0, rw, H };
+    FillRc(mem, railRc, P.tabBar);
+    RECT railSep = { rw - 1, 0, rw, H };
+    FillRc(mem, railSep, P.border);
+
+    // Brand Wordmark + Micro Tag (text-only, clean left alignment)
+    RECT rcBrand = { S(18), S(16), rw - S(14), S(36) };
+    DrawTxt(mem, L"Redstone", rcBrand, g_fBrand, P.text, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
+    RECT rcVer = { S(18), S(35), rw - S(14), S(50) };
+    DrawTxt(mem, L"SERVER PANEL", rcVer, g_fMicro, P.muted, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
+
+    // Subtle divider under brand
+    RECT brandDiv = { S(16), S(62), rw - S(16), S(63) };
+    FillRc(mem, brandDiv, BlendCol(P.tabBar, P.border, 0.65f));
+
+    if (g_tabCurY < 0.0f && g_rcTab[g_page].bottom > g_rcTab[g_page].top) {
+        g_tabCurY = (float)g_rcTab[g_page].top;
+        g_tabTargetY = g_tabCurY;
     }
 
-    int ax = -1, aw = 0;
-    if (g_tabCurX >= 0) {
-        ax = (int)(g_tabCurX + 0.5f);
-        aw = (int)(g_tabCurW + 0.5f);
-    }
+    int ay = (int)(g_tabCurY + 0.5f);
+    int itemW = g_rcTab[0].right - g_rcTab[0].left;
+    int itemH = g_rcTab[0].bottom - g_rcTab[0].top;
 
-    // 1. Bottom border along tab strip, split around the active tab (no bottom line cutting through active tab)
-    if (ax > 0) {
-        RECT lLine = { 0, tabH - 1, ax, tabH };
-        FillRc(mem, lLine, P.border);
-    }
-    if (ax >= 0 && (ax + aw) < W) {
-        RECT rLine = { ax + aw, tabH - 1, W, tabH };
-        FillRc(mem, rLine, P.border);
-    } else if (ax < 0) {
-        RECT fullLine = { 0, tabH - 1, W, tabH };
-        FillRc(mem, fullLine, P.border);
-    }
+    // Single Gdiplus::Graphics for ALL rail items, active pill, icons & status capsule
+    {
+        Gdiplus::Graphics g(mem);
+        g.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias);
+        g.SetPixelOffsetMode(Gdiplus::PixelOffsetModeHalf);
 
-    // 2. Inactive tabs: clean flat titles, soft subtle hover pill (no corner box drawings between tabs)
-    for (int i = 0; i < PG_COUNT; i++) {
-        if (i == g_page) continue;
-        if (i == g_tabHover) {
+        // Hover pills for inactive items
+        for (int i = 0; i < PG_COUNT; i++) {
+            float ha = g_tabHoverAnim[i];
+            if (ha <= 0.01f) continue;
             RECT t = g_rcTab[i];
-            RECT hovR = { t.left + S(4), t.top + S(6), t.right - S(4), tabH - S(4) };
-            COLORREF hovBg = (g_theme == Theme::Light) ? RGB(232, 238, 246) :
-                             (g_theme == Theme::Redstone) ? RGB(32, 18, 24) :
-                             (g_theme == Theme::Minecraft) ? RGB(28, 32, 36) : RGB(20, 27, 39);
-            FillRound(mem, hovR, hovBg, hovBg, S(6));
+            COLORREF hCol = BlendCol(P.tabBar, P.card, ha * 0.85f);
+            FillRoundGp(g, t, hCol, hCol, (float)S(8));
+        }
+
+        // Sliding Active Rail Pill (clean flat modern matte + crisp 3px vertical accent bar)
+        if (itemW > 0 && itemH > 0) {
+            RECT actRc = { g_rcTab[0].left, ay, g_rcTab[0].right, ay + itemH };
+            COLORREF pillFill = BlendCol(P.card, P.accent, g_theme == Theme::Light ? 0.08f : 0.11f);
+            COLORREF pillBdr  = BlendCol(P.border, P.accent, 0.34f);
+            FillRoundGp(g, actRc, pillFill, pillBdr, (float)S(8));
+
+            float barW = (float)std::max(3, S(3));
+            float barH = (float)itemH * 0.48f;
+            float barX = (float)actRc.left + (float)S(5);
+            float barY = (float)ay + ((float)itemH - barH) * 0.5f;
+            Gdiplus::GraphicsPath barPath;
+            AddRoundPath(barPath, barX, barY, barW, barH, barW * 0.5f);
+            Gdiplus::SolidBrush barBr(GpCol(P.accent));
+            g.FillPath(&barBr, &barPath);
+        }
+
+        // Vector icons for every rail tab
+        for (int i = 0; i < PG_COUNT; i++) {
+            RECT t = g_rcTab[i];
+            float overlap = 0.0f;
+            if (itemH > 0) {
+                int oy1 = std::max((int)t.top, ay);
+                int oy2 = std::min((int)t.bottom, ay + itemH);
+                if (oy2 > oy1) overlap = (float)(oy2 - oy1) / (float)itemH;
+            }
+            COLORREF idleIcon = BlendCol(P.muted, P.text, g_tabHoverAnim[i] * 0.65f);
+            COLORREF iconCol = BlendCol(idleIcon, P.accent, overlap);
+            float icx = (float)t.left + (float)S(23);
+            float icy = (float)(t.top + t.bottom) * 0.5f;
+            DrawNavIcon(g, i, icx, icy, (float)S(15), iconCol);
+        }
+
+        // Bottom Live Server Telemetry Capsule inside Left Rail
+        if (g_rcRailStatus.bottom > g_rcRailStatus.top + S(40)) {
+            COLORREF capFill = g_railStatusHover ? BlendCol(P.card, P.field, 0.45f) : P.card;
+            COLORREF capBdr  = g_railStatusHover ? BlendCol(P.border, P.accent, 0.45f) : P.border;
+            FillRoundGp(g, g_rcRailStatus, capFill, capBdr, (float)S(10));
+
+            COLORREF stCol = StateColor();
+            float pulse = (g_state != SrvState::Stopped) ? (0.5f + 0.5f * sinf(g_pulsePhase)) : 0.0f;
+            float dx = (float)g_rcRailStatus.left + (float)S(15);
+            float dy = (float)g_rcRailStatus.top + (float)S(18);
+            float dr = (float)S(35) / 10.0f;
+            if (g_state != SrvState::Stopped) {
+                float hr = dr * (1.9f + pulse * 0.6f);
+                Gdiplus::SolidBrush hb(GpCol(stCol, (BYTE)(32 + (int)(pulse * 50.0f))));
+                g.FillEllipse(&hb, dx - hr, dy - hr, hr * 2.0f, hr * 2.0f);
+            }
+            Gdiplus::SolidBrush db(GpCol(stCol));
+            g.FillEllipse(&db, dx - dr, dy - dr, dr * 2.0f, dr * 2.0f);
+
+            COLORREF trackCol = BlendCol(P.card, P.border, 0.55f);
+            float ramFill = (g_state != SrvState::Stopped) ? g_ramPct : 0.0f;
+            DrawTelemetryBar(g, (float)g_rcRailStatus.left + S(12), (float)g_rcRailStatus.bottom - S(11),
+                             (float)(g_rcRailStatus.right - g_rcRailStatus.left - S(24)), (float)S(3),
+                             ramFill, trackCol, stCol);
         }
     }
 
-    // 3. Connected active tab: rounded top corners, open bottom merging directly into the subBar
-    if (ax >= 0 && aw > 0) {
-        int tabTop = S(8);
-        int rad = S(8);
-
-        // Fill active tab surface with P.subBar so it seamlessly connects down to the sub-header
-        RECT at = { ax, tabTop, ax + aw, tabH + rad };
-        FillRound(mem, at, P.subBar, P.subBar, rad);
-        RECT sq = { ax, tabTop + rad, ax + aw, tabH };
-        FillRc(mem, sq, P.subBar);
-
-        // Accent outline on top-left, top, and top-right (bottom is open into the sub-header)
-        HPEN pAccent = CreatePen(PS_SOLID, 1, P.accent);
-        if (pAccent) {
-            HGDIOBJ op = SelectObject(mem, pAccent);
-            HGDIOBJ ob = SelectObject(mem, GetStockObject(NULL_BRUSH));
-
-            // Drawing RoundRect with bottom below tabH ensures bottom border is hidden under subBar
-            RoundRect(mem, ax, tabTop, ax + aw, tabH + rad + 2, rad * 2, rad * 2);
-
-            SelectObject(mem, op);
-            SelectObject(mem, ob);
-            DeleteObject(pAccent);
-        }
-    }
-
-    // 4. Tab text labels (smoothly blended across sliding active pill)
+    // Rail tab text labels
     for (int i = 0; i < PG_COUNT; i++) {
         RECT t = g_rcTab[i];
         float overlap = 0.0f;
-        if (ax >= 0 && aw > 0 && t.right > t.left) {
-            int ox1 = std::max((int)t.left, ax);
-            int ox2 = std::min((int)t.right, ax + aw);
-            if (ox2 > ox1) overlap = (float)(ox2 - ox1) / (float)(t.right - t.left);
-        } else if (i == g_page) {
-            overlap = 1.0f;
+        if (itemH > 0) {
+            int oy1 = std::max((int)t.top, ay);
+            int oy2 = std::min((int)t.bottom, ay + itemH);
+            if (oy2 > oy1) overlap = (float)(oy2 - oy1) / (float)itemH;
         }
-        COLORREF idleCol = (i == g_tabHover) ? P.text : P.muted;
-        COLORREF actCol  = (g_theme != Theme::Light) ? RGB(255, 255, 255) : P.accent;
-        COLORREF txtCol  = BlendCol(idleCol, actCol, overlap);
-        DrawTxt(mem, PageName(i), t, g_fSemi, txtCol, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
+        COLORREF idleTxt = BlendCol(P.muted, P.text, g_tabHoverAnim[i] * 0.7f);
+        COLORREF txtCol = BlendCol(idleTxt, P.text, overlap);
+        RECT lr = { t.left + S(40), t.top, t.right - S(8), t.bottom };
+        DrawTxt(mem, PageName(i), lr, overlap > 0.5f ? g_fSemi : g_fUI, txtCol, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
     }
 
-    // 5. Sub-header bar (seamlessly connects with active tab)
-    RECT nav = { 0, tabH, W, tabH + navH };
-    FillRc(mem, nav, P.subBar);
-    RECT ln = { 0, tabH + navH, W, tabH + navH + 1 };
-    FillRc(mem, ln, P.border);
+    // Rail capsule text
+    if (g_rcRailStatus.bottom > g_rcRailStatus.top + S(40)) {
+        RECT rSt = { g_rcRailStatus.left + S(26), g_rcRailStatus.top + S(8), g_rcRailStatus.right - S(10), g_rcRailStatus.top + S(28) };
+        DrawTxt(mem, StateText(), rSt, g_fCap, StateColor(), DT_LEFT | DT_VCENTER | DT_SINGLELINE);
 
-    std::wstring up = PageName(g_page);
-    for (wchar_t& c : up) c = (wchar_t)towupper(c);
-    RECT title = { S(40), tabH, W - S(40), tabH + navH };
-    DrawTxt(mem, up, title, g_fCap, P.text, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
+        std::wstring line2;
+        if (g_state != SrvState::Stopped) {
+            line2 = std::to_wstring(PlayerCount()) + L"/" + std::to_wstring(std::max(1, g_maxPlayersProp)) +
+                    L"  •  " + g_upText;
+        } else {
+            line2 = !g_detectedJavaLabel.empty() ? g_detectedJavaLabel : Tx(L"Hazır", L"Ready");
+        }
+        RECT rL2 = { g_rcRailStatus.left + S(12), g_rcRailStatus.top + S(32), g_rcRailStatus.right - S(10), g_rcRailStatus.top + S(50) };
+        DrawTxt(mem, line2, rL2, g_fCap, P.text, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
 
-    if (!g_detectedJavaLabel.empty()) {
-        RECT jl = { S(16), tabH, S(240), tabH + navH };
-        DrawTxt(mem, g_detectedJavaLabel, jl, g_fCap, P.muted, DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS);
+        std::wstring line3;
+        if (g_state != SrvState::Stopped && !g_mcVersion.empty()) {
+            line3 = L"MC " + g_mcVersion + (g_detectedJavaLabel.empty() ? L"" : (L"  •  " + g_detectedJavaLabel));
+        } else {
+            line3 = g_ramDetailText;
+        }
+        RECT rL3 = { g_rcRailStatus.left + S(12), g_rcRailStatus.top + S(51), g_rcRailStatus.right - S(10), g_rcRailStatus.top + S(68) };
+        DrawTxt(mem, line3, rL3, g_fMicro, P.muted, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
     }
-    if (g_state != SrvState::Stopped && !g_mcVersion.empty()) {
-        RECT mr = { W - S(240), tabH, W - S(16), tabH + navH };
-        DrawTxt(mem, L"Minecraft " + g_mcVersion, mr, g_fCap, P.accent, DT_RIGHT | DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS);
+}
+
+// Top Context Header Bar (single GDI+ pass, right of command rail)
+static void PaintTopBar(HDC mem, int W) {
+    int rw = RailW();
+    int hh = HeaderH();
+    RECT topRc = { rw, 0, W, hh };
+    FillRc(mem, topRc, P.subBar);
+    RECT topLine = { rw, hh - 1, W, hh };
+    FillRc(mem, topLine, P.border);
+
+    int titleRight = PageHasSubTabs(g_page) ? (g_rcSubTrack.left - S(14)) : (W - S(220));
+    RECT rTitle = { rw + S(20), S(7), std::max<LONG>(rw + S(140), titleRight), S(31) };
+    DrawTxt(mem, PageName(g_page), rTitle, g_fTitle, P.text, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
+
+    std::wstring subStr = PageSubtitle(g_page);
+    if (g_page == PG_PANEL && g_hJar) {
+        std::wstring jp = GetJarPath();
+        if (!jp.empty()) {
+            size_t sl = jp.find_last_of(L"\\/");
+            subStr = (sl == std::wstring::npos) ? jp : jp.substr(sl + 1);
+        }
+    }
+    RECT rSub = { rw + S(20), S(30), std::max<LONG>(rw + S(140), titleRight), S(47) };
+    DrawTxt(mem, subStr, rSub, g_fMicro, P.muted, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
+
+    if (PageHasSubTabs(g_page) && g_rcSubTrack.right > g_rcSubTrack.left) {
+        static const wchar_t* setTr[2] = { L"GENEL", L"SUNUCU" };
+        static const wchar_t* setEn[2] = { L"GENERAL", L"SERVER" };
+        static const wchar_t* accTr[2] = { L"WHITELIST & OP", L"BANLI OYUNCULAR" };
+        static const wchar_t* accEn[2] = { L"WHITELIST & OP", L"BANNED PLAYERS" };
+        const wchar_t* const* labels = (g_page == PG_ACCESS)
+            ? (g_lang == Lang::TR ? accTr : accEn)
+            : (g_lang == Lang::TR ? setTr : setEn);
+        int curSub = CurSubTab();
+        if (g_subCurX < 0.0f && g_rcSub[curSub].right > g_rcSub[curSub].left) {
+            g_subCurX = (float)g_rcSub[curSub].left;
+            g_subTargetX = g_subCurX;
+        }
+        int subW = g_rcSub[0].right - g_rcSub[0].left;
+        int sx = (g_subCurX >= 0.0f) ? (int)(g_subCurX + 0.5f) : g_rcSub[curSub].left;
+        {
+            Gdiplus::Graphics g(mem);
+            g.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias);
+            g.SetPixelOffsetMode(Gdiplus::PixelOffsetModeHalf);
+            FillRoundGp(g, g_rcSubTrack, P.logBg, P.border, (float)S(14));
+            if (subW > 0) {
+                RECT actPill = { sx, g_rcSub[0].top, sx + subW, g_rcSub[0].bottom };
+                FillRoundGp(g, actPill, P.accent, P.accent, (float)S(12));
+            }
+        }
+        COLORREF actTxt = ContrastText(P.accent);
+        for (int i = 0; i < 2; i++) {
+            float overlap = 0.0f;
+            if (subW > 0 && g_rcSub[i].right > g_rcSub[i].left) {
+                int ox1 = std::max((int)g_rcSub[i].left, sx);
+                int ox2 = std::min((int)g_rcSub[i].right, sx + subW);
+                if (ox2 > ox1) overlap = (float)(ox2 - ox1) / (float)(g_rcSub[i].right - g_rcSub[i].left);
+            } else if (i == curSub) {
+                overlap = 1.0f;
+            }
+            COLORREF baseTxt = (i == g_subTabHover) ? P.text : P.muted;
+            COLORREF txt = BlendCol(baseTxt, actTxt, overlap);
+            DrawTxt(mem, labels[i], g_rcSub[i], g_fCap, txt, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
+        }
+    } else {
+        int rxEnd = W - S(18);
+        int pillH = S(24);
+        int pillY = (hh - pillH) / 2;
+        Gdiplus::Graphics g(mem);
+        g.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias);
+        g.SetPixelOffsetMode(Gdiplus::PixelOffsetModeHalf);
+        auto drawHeaderPill = [&](const std::wstring& txt, COLORREF txtCol, COLORREF tintCol) {
+            if (txt.empty()) return;
+            RECT calc = { 0, 0, S(220), pillH };
+            HGDIOBJ of = SelectObject(mem, g_fCap);
+            DrawTextW(mem, txt.c_str(), -1, &calc, DT_CALCRECT | DT_SINGLELINE | DT_NOPREFIX);
+            SelectObject(mem, of);
+            int pw = (int)(calc.right - calc.left) + S(18);
+            if (rxEnd - pw < rw + S(200)) return;
+            RECT pr = { rxEnd - pw, pillY, rxEnd, pillY + pillH };
+            COLORREF bg = BlendCol(P.card, tintCol, g_theme == Theme::Light ? 0.10f : 0.14f);
+            COLORREF bdr = BlendCol(P.border, tintCol, 0.35f);
+            FillRoundGp(g, pr, bg, bdr, (float)S(11));
+            DrawTxt(mem, txt, pr, g_fCap, txtCol, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
+            rxEnd -= pw + S(8);
+        };
+        if (g_state != SrvState::Stopped && !g_mcVersion.empty()) {
+            drawHeaderPill(L"Minecraft " + g_mcVersion, P.accent, P.accent);
+        }
+        if (!g_detectedJavaLabel.empty()) {
+            drawHeaderPill(g_detectedJavaLabel, P.muted, P.border);
+        }
     }
 }
 
@@ -6169,6 +6567,7 @@ static void PaintPageChildControls(HDC mem) {
 static void FinishPageAnimation(HWND hwnd) {
     bool wasAnimating = g_animatingPage;
     g_animatingPage = false;
+    g_animPageValid = false;
     g_pageAnimT = 1.0f;
     if (!hwnd) return;
     bool wasVisible = (IsWindowVisible(hwnd) != 0);
@@ -6193,99 +6592,70 @@ static void FinishPageAnimation(HWND hwnd) {
         if (wasAnimating && !IsIconic(hwnd)) {
             RECT cr; GetClientRect(hwnd, &cr);
             int animTop = (g_pageAnimTop > HeaderH()) ? g_pageAnimTop : HeaderH();
-            RECT rBody = { 0, animTop, cr.right, cr.bottom };
+            RECT rBody = { RailW(), animTop, cr.right, cr.bottom };
             RedrawWindow(hwnd, &rBody, NULL, RDW_INVALIDATE | RDW_NOERASE | RDW_ALLCHILDREN | RDW_UPDATENOW);
         }
     }
 }
 
-// Card pages (Properties & Settings): subTabMode 0=all, 1=sub-tab pills only, 2=cards/fields/descriptions only
-static void PaintCardPage(HDC mem, int subTabMode = 0) {
+// Card pages (Properties, Access, Backups, Plugins, Profiles, Settings) - single batched GDI+ pass
+static void PaintCardPage(HDC mem) {
     int p = S(16);
-    if (PageHasSubTabs(g_page) && subTabMode != 2) {
-        static const wchar_t* setTr[2] = { L"GENEL", L"SUNUCU" };
-        static const wchar_t* setEn[2] = { L"GENERAL", L"SERVER" };
-        static const wchar_t* accTr[2] = { L"WHITELIST & OP", L"BANLI OYUNCULAR" };
-        static const wchar_t* accEn[2] = { L"WHITELIST & OP", L"BANNED PLAYERS" };
-        const wchar_t* const* labels = (g_page == PG_ACCESS)
-            ? (g_lang == Lang::TR ? accTr : accEn)
-            : (g_lang == Lang::TR ? setTr : setEn);
-        int curSub = CurSubTab();
-        if (g_subCurX < 0 && g_rcSub[curSub].right > g_rcSub[curSub].left) {
-            g_subCurX = (float)g_rcSub[curSub].left;
-            g_subTargetX = g_subCurX;
-        }
-        for (int i = 0; i < 2; i++) {
-            bool hov = (i == g_subTabHover && i != curSub);
-            COLORREF bg = hov ? P.field : P.card;
-            COLORREF bdr = hov ? P.accent : P.border;
-            FillRound(mem, g_rcSub[i], bg, bdr, S(30));
-        }
-        int subW = g_rcSub[0].right - g_rcSub[0].left;
-        int sx = (g_subCurX >= 0) ? (int)(g_subCurX + 0.5f) : g_rcSub[curSub].left;
-        if (subW > 0) {
-            RECT actPill = { sx, g_rcSub[0].top, sx + subW, g_rcSub[0].bottom };
-            FillRound(mem, actPill, P.accent, P.accent, S(30));
-        }
-        COLORREF actTxt = ContrastText(P.accent);
-        for (int i = 0; i < 2; i++) {
-            float overlap = 0.0f;
-            if (subW > 0 && g_rcSub[i].right > g_rcSub[i].left) {
-                int ox1 = std::max((int)g_rcSub[i].left, sx);
-                int ox2 = std::min((int)g_rcSub[i].right, sx + subW);
-                if (ox2 > ox1) overlap = (float)(ox2 - ox1) / (float)(g_rcSub[i].right - g_rcSub[i].left);
-            } else if (i == curSub) {
-                overlap = 1.0f;
+    HWND focus = GetFocus();
+    {
+        Gdiplus::Graphics g(mem);
+        g.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias);
+        g.SetPixelOffsetMode(Gdiplus::PixelOffsetModeHalf);
+        for (const TxtBlock& c : g_scards) FillCardSurfaceGp(g, c.rc, 10);
+        if (g_page == PG_ACCESS) {
+            if (g_accSubTab == 0) {
+                FillRoundGp(g, g_rcWlBg, P.logBg, P.border, (float)S(8));
+                FillRoundGp(g, g_rcOpBg, P.logBg, P.border, (float)S(8));
+            } else {
+                FillRoundGp(g, g_rcBanBg, P.logBg, P.border, (float)S(8));
             }
-            COLORREF baseTxt = (i == g_subTabHover) ? P.text : P.muted;
-            COLORREF txt = BlendCol(baseTxt, actTxt, overlap);
-            DrawTxt(mem, labels[i], g_rcSub[i], g_fCap, txt, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
+        } else if (g_page == PG_BACKUPS) {
+            FillRoundGp(g, g_rcBkBg, P.logBg, P.border, (float)S(8));
+        } else if (g_page == PG_PROFILES) {
+            FillRoundGp(g, g_rcProfBg, P.logBg, P.border, (float)S(8));
+        } else if (g_page == PG_PLUGINS) {
+            FillRoundGp(g, g_rcPlugBg, P.logBg, P.border, (float)S(8));
+            FillRoundGp(g, g_rcModBg, P.logBg, P.border, (float)S(8));
         }
-        if (subTabMode == 1) return;
-    } else if (subTabMode == 1) {
-        return;
+        for (int i = F_JVM; i < F_COUNT; i++) {
+            if (!g_f[i].h || !IsFieldActiveOnCurrentPage(i)) continue;
+            DrawFocusFieldGp(g, g_f[i].rc, focus == g_f[i].h);
+        }
     }
+
     for (const TxtBlock& c : g_scards) {
-        FillRound(mem, c.rc, P.card, P.border, S(14));
-        RECT r = { c.rc.left + p, c.rc.top + S(14), c.rc.right - p, c.rc.top + S(34) };
+        RECT r = { c.rc.left + p, c.rc.top + S(13), c.rc.right - p, c.rc.top + S(33) };
         DrawTxt(mem, CardTitle(c.id), r, g_fCap, P.accent, DT_LEFT | DT_SINGLELINE);
     }
     if (g_page == PG_ACCESS) {
         if (g_accSubTab == 0) {
-            FillRound(mem, g_rcWlBg, P.logBg, P.border, S(10));
-            FillRound(mem, g_rcOpBg, P.logBg, P.border, S(10));
             if (g_hListWl && SendMessageW(g_hListWl, LB_GETCOUNT, 0, 0) == 0)
                 DrawTxt(mem, Tx(L"Whitelist boş", L"Whitelist is empty"), g_rcWlBg, g_fCap, P.muted, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
             if (g_hListOp && SendMessageW(g_hListOp, LB_GETCOUNT, 0, 0) == 0)
                 DrawTxt(mem, Tx(L"Kayıtlı OP oyuncu yok", L"No operators registered"), g_rcOpBg, g_fCap, P.muted, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
         } else {
-            FillRound(mem, g_rcBanBg, P.logBg, P.border, S(10));
             if (g_hListBan && SendMessageW(g_hListBan, LB_GETCOUNT, 0, 0) == 0)
                 DrawTxt(mem, Tx(L"Banlı oyuncu yok", L"No banned players"), g_rcBanBg, g_fCap, P.muted, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
         }
-    }
-    if (g_page == PG_BACKUPS) {
-        FillRound(mem, g_rcBkBg, P.logBg, P.border, S(10));
+    } else if (g_page == PG_BACKUPS) {
         if (g_hListBk && SendMessageW(g_hListBk, LB_GETCOUNT, 0, 0) == 0)
             DrawTxt(mem, Tx(L"Henüz alınmış yedek yok", L"No backups found yet"), g_rcBkBg, g_fCap, P.muted, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
-    }
-    if (g_page == PG_PROFILES) {
-        FillRound(mem, g_rcProfBg, P.logBg, P.border, S(10));
+    } else if (g_page == PG_PROFILES) {
         if (g_hListProf && SendMessageW(g_hListProf, LB_GETCOUNT, 0, 0) == 0)
             DrawTxt(mem, Tx(L"Kayıtlı profil yok", L"No saved profiles"), g_rcProfBg, g_fCap, P.muted, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
-    }
-    if (g_page == PG_PLUGINS) {
-        FillRound(mem, g_rcPlugBg, P.logBg, P.border, S(10));
-        FillRound(mem, g_rcModBg, P.logBg, P.border, S(10));
+    } else if (g_page == PG_PLUGINS) {
         if (g_hListPlugins && SendMessageW(g_hListPlugins, LB_GETCOUNT, 0, 0) == 0)
             DrawTxt(mem, Tx(L"plugins\\ klasöründe eklenti yok", L"No plugins found in plugins\\"), g_rcPlugBg, g_fCap, P.muted, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
         if (g_hListMods && SendMessageW(g_hListMods, LB_GETCOUNT, 0, 0) == 0)
             DrawTxt(mem, Tx(L"mods\\ klasöründe mod yok", L"No mods found in mods\\"), g_rcModBg, g_fCap, P.muted, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
     }
-    HWND focus = GetFocus();
     for (int i = F_JVM; i < F_COUNT; i++) {
         if (!g_f[i].h || !IsFieldActiveOnCurrentPage(i)) continue;
-        FillRound(mem, g_f[i].rc, P.field, focus == g_f[i].h ? P.accent : P.border, S(10));
         if (g_f[i].caption) {
             RECT r = { g_f[i].rc.left + S(2), g_f[i].rc.top - S(19), g_f[i].rc.right, g_f[i].rc.top - S(3) };
             DrawTxt(mem, g_f[i].caption, r, g_fCap, P.muted, DT_LEFT | DT_SINGLELINE);
@@ -6301,47 +6671,10 @@ static void PaintCardPage(HDC mem, int subTabMode = 0) {
 }
 
 static void PaintPanelPage(HDC mem) {
-    int rad = S(14), p = S(16);
-    const RECT* cards[3] = { &g_rcSet, &g_rcPl, &g_rcCon };
-    for (const RECT* c : cards) FillRound(mem, *c, P.card, P.border, rad);
-
-    auto title = [&](const RECT& c, const std::wstring& t) {
-        RECT r = { c.left + p, c.top + S(14), c.right - p, c.top + S(34) };
-        DrawTxt(mem, t, r, g_fCap, P.accent, DT_LEFT | DT_SINGLELINE);
-    };
-    title(g_rcSet, L().cardSettings);
-    title(g_rcPl, std::wstring(L().cardPlayers) + L"  •  " + std::to_wstring(PlayerCount()));
-    title(g_rcCon, L().cardConsole);
-
-    // Input field backgrounds + captions
+    int p = S(16);
     HWND focus = GetFocus();
-    for (int i = 0; i < F_JVM; i++) {
-        if (!g_f[i].h || !IsFieldActiveOnCurrentPage(i)) continue;
-        bool foc = (focus == g_f[i].h);
-        FillRound(mem, g_f[i].rc, P.field, foc ? P.accent : P.border, S(10));
-        if (g_f[i].caption) {
-            RECT r = { g_f[i].rc.left + S(2), g_f[i].rc.top - S(19), g_f[i].rc.right, g_f[i].rc.top - S(3) };
-            DrawTxt(mem, g_f[i].caption, r, g_fCap, P.muted, DT_LEFT | DT_SINGLELINE);
-        }
-    }
-    FillRound(mem, g_rcListBg, P.logBg, P.border, S(10));
-    FillRound(mem, g_rcLogBg, P.logBg, P.border, S(10));
-    if (g_conFindOpen && g_hEditConFind) {
-        std::wstring q = GetText(g_hEditConFind);
-        std::wstring statTxt = q.empty() ? Tx(L"Ara…", L"Find…")
-            : (g_conFindTotal > 0 ? (std::to_wstring(g_conFindIdx + 1) + L" / " + std::to_wstring(g_conFindTotal))
-                                  : L"0 / 0");
-        COLORREF statCol = (!q.empty() && g_conFindTotal == 0) ? P.red : P.muted;
-        DrawTxt(mem, statTxt, g_rcConFindStat, g_fCap, statCol, DT_RIGHT | DT_VCENTER | DT_SINGLELINE);
-    }
 
-    if (PlayerCount() == 0) {
-        RECT r = g_rcListBg;
-        DrawTxt(mem, g_state == SrvState::Running ? L().noPlayersOnline : L().serverOffline, r, g_fCap, P.muted,
-                DT_CENTER | DT_VCENTER | DT_SINGLELINE);
-    }
-
-    // Row 1: 4 Bento KPI Tiles (Status, Uptime, Players, World Time)
+    // Row 1 telemetry calculations
     int pl = PlayerCount();
     int maxPl = std::max(1, g_maxPlayersProp);
     float plPct = std::min(100.0f, ((float)pl / (float)maxPl) * 100.0f);
@@ -6352,9 +6685,80 @@ static void PaintPanelPage(HDC mem) {
     int wtH = 0, wtM = 0;
     if (swscanf(g_igTime.c_str(), L"%d:%d", &wtH, &wtM) == 2 && wtH >= 0 && wtH <= 23 && wtM >= 0 && wtM <= 59) {
         bool isDay = (wtH >= 6 && wtH < 18);
-        if (isDay) timeCol = (g_theme == Theme::Light) ? RGB(217, 119, 6) : RGB(251, 191, 36);
+        if (isDay) timeCol = (g_theme == Theme::Light) ? RGB(208, 126, 14) : RGB(245, 180, 65);
         else       timeCol = (g_theme == Theme::Light) ? RGB(79, 70, 229) : RGB(129, 140, 248);
         timePct = ((float)(wtH * 60 + wtM) / 1440.0f) * 100.0f;
+    }
+
+    COLORREF dotCols[4] = {
+        StateColor(),
+        (g_state != SrvState::Stopped) ? P.accent : P.muted,
+        (pl > 0) ? plCol : P.muted,
+        timeCol
+    };
+    COLORREF barCols[4] = { StateColor(), P.accent, plCol, timeCol };
+    float barPcts[4] = {
+        (g_state == SrvState::Running) ? 100.0f : ((g_state == SrvState::Stopped) ? 32.0f : 65.0f),
+        (g_state != SrvState::Stopped) ? 100.0f : 0.0f,
+        plPct,
+        timePct
+    };
+    COLORREF trackCol = BlendCol(P.card, P.border, 0.52f);
+
+    // Single batched GDI+ pass for all Panel cards, fields, list wells & KPI tiles
+    {
+        Gdiplus::Graphics g(mem);
+        g.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias);
+        g.SetPixelOffsetMode(Gdiplus::PixelOffsetModeHalf);
+
+        FillCardSurfaceGp(g, g_rcSet, 10);
+        FillCardSurfaceGp(g, g_rcPl,  10);
+        FillCardSurfaceGp(g, g_rcCon, 10);
+        for (int i = 0; i < F_JVM; i++) {
+            if (!g_f[i].h || !IsFieldActiveOnCurrentPage(i)) continue;
+            DrawFocusFieldGp(g, g_f[i].rc, focus == g_f[i].h);
+        }
+        FillRoundGp(g, g_rcListBg, P.logBg, P.border, (float)S(8));
+        FillRoundGp(g, g_rcLogBg,  P.logBg, P.border, (float)S(8));
+
+        for (int i = 0; i < 4; i++) {
+            FillCardSurfaceGp(g, g_rcTile[i], 10);
+            DrawTelemetryDot(g, (float)g_rcTile[i].left + S(16), (float)g_rcTile[i].top + S(18),
+                             (float)S(31) / 10.0f, dotCols[i], i == 0 && g_state != SrvState::Stopped);
+            DrawTelemetryBar(g, (float)g_rcTile[i].left + S(14), (float)g_rcTile[i].bottom - S(9),
+                             (float)(g_rcTile[i].right - g_rcTile[i].left - S(28)), (float)S(3),
+                             barPcts[i], trackCol, barCols[i]);
+        }
+    }
+
+    auto title = [&](const RECT& c, const std::wstring& t) {
+        RECT r = { c.left + p, c.top + S(13), c.right - p, c.top + S(33) };
+        DrawTxt(mem, t, r, g_fCap, P.accent, DT_LEFT | DT_SINGLELINE);
+    };
+    title(g_rcSet, L().cardSettings);
+    title(g_rcPl, std::wstring(L().cardPlayers) + L"  •  " + std::to_wstring(pl));
+    title(g_rcCon, L().cardConsole);
+
+    for (int i = 0; i < F_JVM; i++) {
+        if (!g_f[i].h || !IsFieldActiveOnCurrentPage(i)) continue;
+        if (g_f[i].caption) {
+            RECT r = { g_f[i].rc.left + S(2), g_f[i].rc.top - S(19), g_f[i].rc.right, g_f[i].rc.top - S(3) };
+            DrawTxt(mem, g_f[i].caption, r, g_fCap, P.muted, DT_LEFT | DT_SINGLELINE);
+        }
+    }
+    if (g_conFindOpen && g_hEditConFind) {
+        std::wstring q = GetText(g_hEditConFind);
+        std::wstring statTxt = q.empty() ? Tx(L"Ara…", L"Find…")
+            : (g_conFindTotal > 0 ? (std::to_wstring(g_conFindIdx + 1) + L" / " + std::to_wstring(g_conFindTotal))
+                                  : L"0 / 0");
+        COLORREF statCol = (!q.empty() && g_conFindTotal == 0) ? P.red : P.muted;
+        DrawTxt(mem, statTxt, g_rcConFindStat, g_fCap, statCol, DT_RIGHT | DT_VCENTER | DT_SINGLELINE);
+    }
+
+    if (pl == 0) {
+        RECT r = g_rcListBg;
+        DrawTxt(mem, g_state == SrvState::Running ? L().noPlayersOnline : L().serverOffline, r, g_fCap, P.muted,
+                DT_CENTER | DT_VCENTER | DT_SINGLELINE);
     }
 
     const wchar_t* caps[4] = { L().stStatus, L().stUptime, L().stPlayers, L().stWorldTime };
@@ -6364,41 +6768,16 @@ static void PaintPanelPage(HDC mem) {
         std::to_wstring(pl) + L" / " + std::to_wstring(maxPl),
         g_igTime
     };
-    COLORREF dotCols[4] = {
-        StateColor(),
-        (g_state != SrvState::Stopped) ? P.accent : P.muted,
-        (pl > 0) ? plCol : P.muted,
-        timeCol
-    };
-    COLORREF barCols[4] = { StateColor(), P.accent, plCol, timeCol };
-    float barPcts[4] = {
-        (g_state == SrvState::Running) ? 100.0f : ((g_state == SrvState::Stopped) ? 35.0f : 65.0f),
-        (g_state != SrvState::Stopped) ? 100.0f : 0.0f,
-        plPct,
-        timePct
-    };
-    COLORREF trackCol = BlendCol(P.card, P.border, 0.58f);
-
     for (int i = 0; i < 4; i++) {
-        FillRound(mem, g_rcTile[i], P.card, P.border, S(12));
-        {
-            Gdiplus::Graphics g(mem);
-            g.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias);
-            DrawTelemetryDot(g, (float)g_rcTile[i].left + S(16), (float)g_rcTile[i].top + S(18),
-                             (float)S(32) / 10.0f, dotCols[i], i == 0 && g_state != SrvState::Stopped);
-            DrawTelemetryBar(g, (float)g_rcTile[i].left + S(14), (float)g_rcTile[i].bottom - S(9),
-                             (float)(g_rcTile[i].right - g_rcTile[i].left - S(28)), (float)S(4),
-                             barPcts[i], trackCol, barCols[i]);
-        }
-        RECT r1 = { g_rcTile[i].left + S(24), g_rcTile[i].top + S(10), g_rcTile[i].right - S(10), g_rcTile[i].top + S(26) };
+        RECT r1 = { g_rcTile[i].left + S(25), g_rcTile[i].top + S(10), g_rcTile[i].right - S(10), g_rcTile[i].top + S(26) };
         RECT r2 = { g_rcTile[i].left + S(14), g_rcTile[i].top + S(28), g_rcTile[i].right - S(10), g_rcTile[i].top + S(53) };
-        DrawTxt(mem, caps[i], r1, g_fCap, P.muted, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
+        DrawTxt(mem, caps[i], r1, g_fMicro, P.muted, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
         DrawTxt(mem, vals[i], r2, g_fVal, i == 0 ? StateColor() : P.text, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
     }
 
     // Row 2: 2 Live Sparkline Chart Cards (Memory RAM + CPU Load)
     COLORREF ramCol = (g_ramPct >= 90.0f) ? P.red : (g_ramPct >= 75.0f ? P.amber
-        : ((g_theme == Theme::Light) ? RGB(2, 132, 199) : RGB(56, 189, 248)));
+        : ((g_theme == Theme::Light) ? RGB(37, 99, 235) : RGB(96, 165, 250)));
     COLORREF cpuCol = (g_cpuPct >= 90.0f) ? P.red : (g_cpuPct >= 75.0f ? P.amber : P.green);
 
     const wchar_t* cpuTitle = (g_state != SrvState::Stopped && g_hProc)
@@ -6414,126 +6793,174 @@ static void PaintMain(HWND hwnd) {
     int W = rc.right, H = rc.bottom;
     if (W <= 0 || H <= 0) { EndPaint(hwnd, &ps); return; }
 
-    HDC mem = CreateCompatibleDC(dc);
+    EnsureOffscreenBuf(dc, g_backDc, g_backBm, g_backOld, g_backW, g_backH, W, H);
+    HDC mem = g_backDc;
     if (!mem) { EndPaint(hwnd, &ps); return; }
-    HBITMAP bm = CreateCompatibleBitmap(dc, W, H);
-    if (!bm) { DeleteDC(mem); EndPaint(hwnd, &ps); return; }
-    HGDIOBJ ob = SelectObject(mem, bm);
-    FillRect(mem, &rc, g_bBg);
 
-    PaintHeader(mem, W);
+    int rw = RailW();
+    int hh = HeaderH();
+    const RECT& dirty = ps.rcPaint;
+    bool needRail = (dirty.left < rw);
+    bool needTop  = (dirty.right > rw && dirty.top < hh);
+    bool needBody = (dirty.right > rw && dirty.bottom > hh);
 
-    if (g_animatingPage) {
-        if (g_page != PG_PANEL && g_pageAnimTop > HeaderH()) {
-            PaintCardPage(mem, 1);
-        }
-        int animTop = (g_pageAnimTop > HeaderH()) ? g_pageAnimTop : HeaderH();
-        float t = std::max(0.0f, std::min(1.0f, g_pageAnimT));
-        float inv = 1.0f - t;
-        float ease = 1.0f - inv * inv * inv;
-        BYTE alphaByte = (BYTE)std::max(0, std::min(255, (int)(ease * 255.0f + 0.5f)));
-        int dy = (int)((1.0f - ease) * (float)S(7) + 0.5f);
+    if (needRail) PaintRail(mem, H);
+    if (needTop)  PaintTopBar(mem, W);
 
-        HDC memPage = CreateCompatibleDC(dc);
-        HBITMAP bmPage = memPage ? CreateCompatibleBitmap(dc, W, H) : NULL;
-        if (memPage && bmPage) {
-            HGDIOBJ obPage = SelectObject(memPage, bmPage);
-            RECT rcPage = { 0, animTop, W, H };
-            FillRect(memPage, &rcPage, g_bBg);
-            if (g_page != PG_PANEL) {
-                PaintCardPage(memPage, (g_pageAnimTop > HeaderH()) ? 2 : 0);
-            } else {
-                PaintPanelPage(memPage);
+    if (needBody) {
+        RECT wsRc = { rw, hh, W, H };
+        FillRect(mem, &wsRc, g_bBg);
+
+        if (g_animatingPage) {
+            int animTop = (g_pageAnimTop > hh) ? g_pageAnimTop : hh;
+            int wsW = W - rw;
+            int wsH = H - animTop;
+            if (wsW > 0 && wsH > 0) {
+                EnsureOffscreenBuf(dc, g_animPageDc, g_animPageBm, g_animPageOld, g_animPageW, g_animPageH, W, H);
+                if (g_animPageDc && !g_animPageValid) {
+                    RECT rcPage = { rw, animTop, W, H };
+                    FillRect(g_animPageDc, &rcPage, g_bBg);
+                    if (g_page != PG_PANEL) PaintCardPage(g_animPageDc);
+                    else PaintPanelPage(g_animPageDc);
+                    PaintPageChildControls(g_animPageDc);
+                    g_animPageValid = true;
+                }
+                if (g_animPageDc && g_animPageValid) {
+                    float t = std::max(0.0f, std::min(1.0f, g_pageAnimT));
+                    float inv = 1.0f - t;
+                    float ease = 1.0f - inv * inv * inv;
+                    BYTE alphaByte = (BYTE)std::max(0, std::min(255, (int)(ease * 255.0f + 0.5f)));
+                    int dy = (int)((1.0f - ease) * (float)S(9) + 0.5f) * (g_pageAnimDir >= 0 ? 1 : -1);
+                    int dstY = animTop + std::max(0, dy);
+                    int srcY = animTop + std::max(0, -dy);
+                    int copyH = H - std::max(dstY, srcY);
+                    if (copyH > 0 && alphaByte > 0) {
+                        BLENDFUNCTION bf = { AC_SRC_OVER, 0, alphaByte, 0 };
+                        GdiAlphaBlend(mem, rw, dstY, wsW, copyH, g_animPageDc, rw, srcY, wsW, copyH, bf);
+                    }
+                } else {
+                    if (g_page != PG_PANEL) PaintCardPage(mem);
+                    else PaintPanelPage(mem);
+                }
             }
-            PaintPageChildControls(memPage);
-
-            int srcH = H - animTop - dy;
-            if (srcH > 0 && alphaByte > 0) {
-                BLENDFUNCTION bf = { AC_SRC_OVER, 0, alphaByte, 0 };
-                GdiAlphaBlend(mem, 0, animTop + dy, W, srcH, memPage, 0, animTop, W, srcH, bf);
-            }
-            SelectObject(memPage, obPage);
-            DeleteObject(bmPage);
-            DeleteDC(memPage);
         } else {
-            if (bmPage) DeleteObject(bmPage);
-            if (memPage) DeleteDC(memPage);
-            if (g_page != PG_PANEL) PaintCardPage(mem, 0);
+            if (g_page != PG_PANEL) PaintCardPage(mem);
             else PaintPanelPage(mem);
         }
-        BitBlt(dc, ps.rcPaint.left, ps.rcPaint.top, ps.rcPaint.right - ps.rcPaint.left, ps.rcPaint.bottom - ps.rcPaint.top,
-               mem, ps.rcPaint.left, ps.rcPaint.top, SRCCOPY);
-        SelectObject(mem, ob); DeleteObject(bm); DeleteDC(mem);
-        EndPaint(hwnd, &ps);
-        return;
     }
 
-    if (g_page != PG_PANEL) PaintCardPage(mem, 0);
-    else PaintPanelPage(mem);
-
-    BitBlt(dc, ps.rcPaint.left, ps.rcPaint.top, ps.rcPaint.right - ps.rcPaint.left, ps.rcPaint.bottom - ps.rcPaint.top,
-           mem, ps.rcPaint.left, ps.rcPaint.top, SRCCOPY);
-    SelectObject(mem, ob); DeleteObject(bm); DeleteDC(mem);
+    BitBlt(dc, dirty.left, dirty.top, dirty.right - dirty.left, dirty.bottom - dirty.top,
+           mem, dirty.left, dirty.top, SRCCOPY);
     EndPaint(hwnd, &ps);
 }
 
+static bool IsToggleControlId(int id) {
+    return id == ID_CHK_AUTOSTART || id == ID_CHK_SPLASH || id == ID_MENU_AUTORESTART || id == ID_CHK_MIN_TRAY ||
+           id == ID_CHK_ONLINE || id == ID_CHK_PVP || id == ID_CHK_WHITELIST || id == ID_CHK_FLIGHT || id == ID_CHK_CMDBLOCK ||
+           id == ID_CHK_HARDCORE || id == ID_CHK_FORCEGM || id == ID_CHK_SECUREPROF || id == ID_CHK_HIDEPL ||
+           id == ID_CHK_NETHER || id == ID_CHK_MONSTERS || id == ID_CHK_ANIMALS || id == ID_CHK_NPCS ||
+           id == ID_CHK_SCHED_BK || id == ID_CHK_SCHED_RESTART;
+}
+
+static bool GetToggleState(int id) {
+    switch (id) {
+        case ID_CHK_AUTOSTART:     return g_autoStartCache;
+        case ID_CHK_SPLASH:        return g_splashEnabled;
+        case ID_MENU_AUTORESTART:  return g_autoRestart;
+        case ID_CHK_MIN_TRAY:      return g_minimizeToTray;
+        case ID_CHK_ONLINE:        return g_propOnline;
+        case ID_CHK_PVP:           return g_propPvp;
+        case ID_CHK_WHITELIST:     return g_propWhitelist;
+        case ID_CHK_FLIGHT:        return g_propFlight;
+        case ID_CHK_CMDBLOCK:      return g_propCmdBlock;
+        case ID_CHK_HARDCORE:      return g_propHardcore;
+        case ID_CHK_FORCEGM:       return g_propForceGm;
+        case ID_CHK_SECUREPROF:    return g_propSecureProf;
+        case ID_CHK_HIDEPL:        return g_propHidePlayers;
+        case ID_CHK_NETHER:        return g_propNether;
+        case ID_CHK_MONSTERS:      return g_propMonsters;
+        case ID_CHK_ANIMALS:       return g_propAnimals;
+        case ID_CHK_NPCS:          return g_propNpcs;
+        case ID_CHK_SCHED_BK:      return g_schedBkEnabled;
+        case ID_CHK_SCHED_RESTART: return g_schedRestartEnabled;
+        default:                   return false;
+    }
+}
+
 static void DrawButton(const DRAWITEMSTRUCT* di) {
-    HDC dc = di->hDC; RECT r = di->rcItem;
+    HDC targetDc = di->hDC; RECT origR = di->rcItem;
+    int bw = origR.right - origR.left, bh = origR.bottom - origR.top;
+    if (bw <= 0 || bh <= 0) return;
+
+    // Double-buffer live WM_DRAWITEM paints to guarantee zero flicker at 144Hz/240Hz
+    bool useBuf = (origR.left == 0 && origR.top == 0);
+    HDC dc = targetDc;
+    RECT r = origR;
+    if (useBuf) {
+        EnsureOffscreenBuf(targetDc, g_btnBufDc, g_btnBufBm, g_btnBufOld, g_btnBufW, g_btnBufH,
+                           std::max(bw, g_btnBufW), std::max(bh, g_btnBufH));
+        if (g_btnBufDc) {
+            dc = g_btnBufDc;
+            r = { 0, 0, bw, bh };
+        }
+    }
+
     int id = (int)di->CtlID;
     bool dis = (di->itemState & ODS_DISABLED) != 0;
     bool press = (di->itemState & ODS_SELECTED) != 0;
     bool hover = (g_hHover == di->hwndItem);
     bool focus = (di->itemState & ODS_FOCUS) && !(di->itemState & ODS_NOFOCUSRECT);
+    float hovT = dis ? 0.0f : (g_btnHoverAnim.count(di->hwndItem) ? g_btnHoverAnim[di->hwndItem] : (hover ? 1.0f : 0.0f));
 
-    // Checkbox-style toggles on the settings / properties pages
-    if (id == ID_CHK_AUTOSTART || id == ID_CHK_SPLASH || id == ID_MENU_AUTORESTART || id == ID_CHK_MIN_TRAY ||
-        id == ID_CHK_ONLINE || id == ID_CHK_PVP || id == ID_CHK_WHITELIST || id == ID_CHK_FLIGHT || id == ID_CHK_CMDBLOCK ||
-        id == ID_CHK_HARDCORE || id == ID_CHK_FORCEGM || id == ID_CHK_SECUREPROF || id == ID_CHK_HIDEPL ||
-        id == ID_CHK_NETHER || id == ID_CHK_MONSTERS || id == ID_CHK_ANIMALS || id == ID_CHK_NPCS ||
-        id == ID_CHK_SCHED_BK || id == ID_CHK_SCHED_RESTART) {
-        bool on = false;
-        switch (id) {
-            case ID_CHK_AUTOSTART:     on = g_autoStartCache; break;
-            case ID_CHK_SPLASH:        on = g_splashEnabled; break;
-            case ID_MENU_AUTORESTART:  on = g_autoRestart; break;
-            case ID_CHK_MIN_TRAY:      on = g_minimizeToTray; break;
-            case ID_CHK_ONLINE:        on = g_propOnline; break;
-            case ID_CHK_PVP:           on = g_propPvp; break;
-            case ID_CHK_WHITELIST:     on = g_propWhitelist; break;
-            case ID_CHK_FLIGHT:        on = g_propFlight; break;
-            case ID_CHK_CMDBLOCK:      on = g_propCmdBlock; break;
-            case ID_CHK_HARDCORE:      on = g_propHardcore; break;
-            case ID_CHK_FORCEGM:       on = g_propForceGm; break;
-            case ID_CHK_SECUREPROF:    on = g_propSecureProf; break;
-            case ID_CHK_HIDEPL:        on = g_propHidePlayers; break;
-            case ID_CHK_NETHER:        on = g_propNether; break;
-            case ID_CHK_MONSTERS:      on = g_propMonsters; break;
-            case ID_CHK_ANIMALS:       on = g_propAnimals; break;
-            case ID_CHK_NPCS:          on = g_propNpcs; break;
-            case ID_CHK_SCHED_BK:      on = g_schedBkEnabled; break;
-            case ID_CHK_SCHED_RESTART: on = g_schedRestartEnabled; break;
-        }
+    // Modern flat animated pill toggle switches
+    if (IsToggleControlId(id)) {
+        bool on = GetToggleState(id);
+        auto tit = g_toggleAnim.find(di->hwndItem);
+        float animT = (tit != g_toggleAnim.end()) ? tit->second : (on ? 1.0f : 0.0f);
+        if (tit == g_toggleAnim.end()) g_toggleAnim[di->hwndItem] = animT;
+
         FillRc(dc, r, P.card);
-        int bs = S(18);
-        RECT box = { r.left, (r.top + r.bottom - bs) / 2, r.left + bs, (r.top + r.bottom - bs) / 2 + bs };
-        FillRound(dc, box, on ? P.accent : P.field, on ? P.accent : ((hover || focus) ? P.accent : P.border), S(6));
-        if (on) {
-            HPEN pen = CreatePen(PS_SOLID, std::max(2, S(2)), ContrastText(P.accent));
-            if (pen) {
-                HGDIOBJ op = SelectObject(dc, pen);
-                MoveToEx(dc, box.left + S(4), box.top + bs / 2, NULL);
-                LineTo(dc, box.left + S(7), box.bottom - S(5));
-                LineTo(dc, box.right - S(4), box.top + S(5));
-                SelectObject(dc, op); DeleteObject(pen);
+        {
+            Gdiplus::Graphics g(dc);
+            g.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias);
+            g.SetPixelOffsetMode(Gdiplus::PixelOffsetModeHalf);
+
+            if (hovT > 0.01f) {
+                COLORREF rowBg = BlendCol(P.card, P.field, hovT * 0.55f);
+                FillRoundGp(g, r, rowBg, rowBg, (float)S(6));
             }
+
+            float tw = (float)S(34), th = (float)S(18);
+            float tx = (float)r.left + (float)S(2);
+            float ty = (float)(r.top + r.bottom) * 0.5f - th * 0.5f;
+            COLORREF offTrack = BlendCol(P.field, P.border, 0.35f);
+            COLORREF trackFill = BlendCol(offTrack, P.accent, animT);
+            COLORREF trackBdr  = BlendCol((focus || hovT > 0.3f) ? P.accent : P.border, P.accent, animT);
+
+            Gdiplus::GraphicsPath trackPath;
+            AddRoundPath(trackPath, tx, ty, tw, th, th * 0.5f);
+            Gdiplus::SolidBrush trBr(GpCol(trackFill));
+            g.FillPath(&trBr, &trackPath);
+            Gdiplus::Pen trPen(GpCol(trackBdr), 1.0f);
+            g.DrawPath(&trPen, &trackPath);
+
+            float pad = (float)S(26) / 10.0f;
+            float knobD = th - pad * 2.0f;
+            float knobX = tx + pad + animT * (tw - th);
+            float knobY = ty + pad;
+            COLORREF knobCol = BlendCol(BlendCol(P.muted, RGB(255, 255, 255), g_theme == Theme::Light ? 0.85f : 0.55f),
+                                        RGB(255, 255, 255), animT);
+            Gdiplus::SolidBrush knBr(GpCol(knobCol));
+            g.FillEllipse(&knBr, knobX, knobY, knobD, knobD);
         }
         wchar_t ctxt[128] = {}; GetWindowTextW(di->hwndItem, ctxt, 128);
-        RECT tr = { box.right + S(10), r.top, r.right, r.bottom };
+        RECT tr = { r.left + S(44), r.top, r.right - S(4), r.bottom };
         DrawTxt(dc, ctxt, tr, g_fUI, P.text, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
+        if (useBuf && dc == g_btnBufDc) BitBlt(targetDc, 0, 0, bw, bh, dc, 0, 0, SRCCOPY);
         return;
     }
 
-    // Selector buttons (language, theme, gamemode, difficulty, level-type, console filter pills) highlight active choice
+    // Selector buttons (language, theme, gamemode, difficulty, level-type, console filter pills)
     bool isFilt = (id == ID_BTN_FILT_ALL || id == ID_BTN_FILT_WARN || id == ID_BTN_FILT_CHAT);
     bool isFindNav = (id == ID_BTN_CON_PREV || id == ID_BTN_CON_NEXT || id == ID_BTN_CON_FIND_CLOSE);
     bool isCompact = (id == ID_BTN_OPEN_SRVDIR || id == ID_BTN_CON_SAVE || id == ID_BTN_CON_CLEAR || id == ID_BTN_CON_FIND || isFindNav || isFilt);
@@ -6554,11 +6981,13 @@ static void DrawButton(const DRAWITEMSTRUCT* di) {
                      (id >= ID_BTN_DF_PEACE && id <= ID_BTN_DF_HARD && (id - ID_BTN_DF_PEACE) == g_propDf) ||
                      (g_propLvlType >= 0 && id >= ID_BTN_LVL_NORM && id <= ID_BTN_LVL_AMP && (id - ID_BTN_LVL_NORM) == g_propLvlType);
 
+    bool isPrimary = false;
     COLORREF base, hov, txtCol = RGB(255, 255, 255);
     switch (id) {
         case ID_BTN_START:
-            if (g_state == SrvState::Running) { base = RGB(196, 140, 34); hov = RGB(220, 160, 48); }
-            else { base = RGB(34, 150, 90); hov = RGB(46, 176, 108); }
+            isPrimary = true;
+            if (g_state == SrvState::Running) { base = RGB(204, 140, 26); hov = RGB(220, 156, 42); }
+            else { base = RGB(24, 148, 90); hov = RGB(32, 168, 105); }
             break;
         case ID_BTN_PROPSAVE:
         case ID_BTN_WL_ADD:
@@ -6569,7 +6998,10 @@ static void DrawButton(const DRAWITEMSTRUCT* di) {
         case ID_BTN_MOD_ADD:
         case ID_BTN_JAVA_SAVE:
         case ID_BTN_SCHED_BK_SAVE:
-        case ID_BTN_SCHED_RESTART_SAVE: base = RGB(34, 150, 90);  hov = RGB(46, 176, 108); break;
+        case ID_BTN_SCHED_RESTART_SAVE:
+            isPrimary = true;
+            base = RGB(24, 148, 90); hov = RGB(32, 168, 105);
+            break;
         case ID_BTN_STOP:
         case ID_BTN_BAN:
         case ID_BTN_BAN_ADD:
@@ -6579,43 +7011,83 @@ static void DrawButton(const DRAWITEMSTRUCT* di) {
         case ID_BTN_PROF_DEL:
         case ID_BTN_PLUG_DEL:
         case ID_BTN_MOD_DEL:
-        case ID_BTN_APP_EXIT: base = RGB(190, 62, 74);  hov = RGB(216, 78, 92);  break;
+        case ID_BTN_APP_EXIT:
+            isPrimary = true;
+            base = RGB(196, 54, 66); hov = RGB(216, 68, 80);
+            break;
         case ID_BTN_KICK:
         case ID_BTN_BAN_REM:
-        case ID_BTN_BK_RESTORE: base = RGB(196, 140, 34); hov = RGB(220, 160, 48); break;
+        case ID_BTN_BK_RESTORE:
+            isPrimary = true;
+            base = RGB(204, 140, 26); hov = RGB(220, 156, 42);
+            break;
         case ID_BTN_SEND:
         case ID_BTN_PROF_LOAD:
         case ID_BTN_PLUG_TOGGLE:
-        case ID_BTN_MOD_TOGGLE: base = RGB(46, 110, 200); hov = RGB(64, 130, 224); break;
+        case ID_BTN_MOD_TOGGLE:
+            isPrimary = true;
+            base = P.accent;
+            hov = BlendCol(P.accent, RGB(255, 255, 255), 0.12f);
+            txtCol = ContrastText(base);
+            break;
         default:
-            base = P.btnDef; hov = P.btnDefHov;
+            base = (isSel && selActive) ? BlendCol(P.card, P.accent, g_theme == Theme::Light ? 0.12f : 0.16f) : P.btnDef;
+            hov  = (isSel && selActive) ? BlendCol(P.card, P.accent, g_theme == Theme::Light ? 0.18f : 0.24f) : P.btnDefHov;
             txtCol = (isSel && selActive) ? P.accent : P.text;
             break;
     }
-    COLORREF fill = dis ? P.btnDis : press ? RGB(GetRValue(base) * 4 / 5, GetGValue(base) * 4 / 5, GetBValue(base) * 4 / 5)
-                                           : hover ? hov : base;
-    HBRUSH bg = CreateSolidBrush(P.card); FillRect(dc, &r, bg); DeleteObject(bg);
-    RECT rr = r; InflateRect(&rr, -1, -1);
-    FillRound(dc, rr, fill, focus && !dis ? P.accent : ((isSel && selActive) ? P.accent : ((id == ID_BTN_BROWSE || id == ID_BTN_UNBAN || id == ID_BTN_JAVA_BROWSE || id == ID_BTN_JAVA_AUTO || isCompact || isSel) ? P.border : fill)), isCompact ? S(7) : S(10));
+
+    // Crisp flat modern matte surface (zero satin gradient, zero glossy bevel, zero inset shift)
+    COLORREF fill = dis ? P.btnDis
+                        : (press ? BlendCol(base, RGB(0, 0, 0), 0.14f) : BlendCol(base, hov, hovT));
+    COLORREF border = dis ? P.border
+                          : (focus ? P.accent
+                                   : ((isSel && selActive) ? P.accent
+                                                           : (isPrimary ? fill
+                                                                        : BlendCol(P.border, P.accent, hovT * 0.38f))));
+
+    FillRc(dc, r, P.card);
+    {
+        Gdiplus::Graphics g(dc);
+        g.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias);
+        g.SetPixelOffsetMode(Gdiplus::PixelOffsetModeHalf);
+        RECT rr = r;
+        InflateRect(&rr, -1, -1);
+        FillRoundGp(g, rr, fill, border, (float)(isCompact ? S(6) : S(8)));
+    }
 
     wchar_t txt[128] = {}; GetWindowTextW(di->hwndItem, txt, 128);
-    if (press && !dis) OffsetRect(&r, 0, 1);
-    DrawTxt(dc, txt, r, isCompact ? g_fCap : g_fSemi, dis ? P.btnDisTxt : txtCol, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
+    HFONT btnFont = isCompact ? g_fCap : g_fSemi;
+    if (!isCompact && txt[0]) {
+        RECT calc = { 0, 0, S(400), S(32) };
+        HGDIOBJ of = SelectObject(dc, g_fSemi);
+        DrawTextW(dc, txt, -1, &calc, DT_CALCRECT | DT_SINGLELINE | DT_NOPREFIX);
+        SelectObject(dc, of);
+        if ((calc.right - calc.left) > (r.right - r.left) - S(14)) btnFont = g_fCap;
+    }
+    RECT tr = r; InflateRect(&tr, -S(4), 0);
+    DrawTxt(dc, txt, tr, btnFont, dis ? P.btnDisTxt : txtCol, DT_CENTER | DT_VCENTER | DT_SINGLELINE);
+    if (useBuf && dc == g_btnBufDc) BitBlt(targetDc, 0, 0, bw, bh, dc, 0, 0, SRCCOPY);
 }
 
 static void DrawPlayer(const DRAWITEMSTRUCT* di) {
     if ((int)di->itemID < 0) return;
     HDC dc = di->hDC; RECT r = di->rcItem;
-    HBRUSH bg = CreateSolidBrush(P.logBg); FillRect(dc, &r, bg); DeleteObject(bg);
+    FillRc(dc, r, P.logBg);
     std::wstring name = ListTextFrom(di->hwndItem, (int)di->itemID);
     bool sel = (di->itemState & ODS_SELECTED) != 0;
+    bool hov = (g_listHoverWnd == di->hwndItem && g_listHoverIdx == (int)di->itemID && !sel);
     RECT row = r; InflateRect(&row, -S(4), -S(2));
-    if (sel) FillRound(dc, row, P.sel, P.accent, S(8));
+    if (sel) {
+        FillRound(dc, row, P.sel, BlendCol(P.border, P.accent, 0.72f), S(12));
+    } else if (hov) {
+        FillRound(dc, row, BlendCol(P.logBg, P.card, 0.85f), BlendCol(P.logBg, P.border, 0.65f), S(12));
+    }
 
     // Backup and profile listbox rows do not draw a player skinhead
     if (di->hwndItem == g_hListBk || di->hwndItem == g_hListProf) {
         RECT tr = { row.left + S(10), row.top, row.right - S(8), row.bottom };
-        DrawTxt(dc, name, tr, g_fUI, P.text, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
+        DrawTxt(dc, name, tr, g_fUI, sel ? P.text : BlendCol(P.text, P.muted, 0.08f), DT_LEFT | DT_VCENTER | DT_SINGLELINE);
         return;
     }
 
@@ -6624,14 +7096,23 @@ static void DrawPlayer(const DRAWITEMSTRUCT* di) {
         const auto& list = isPlug ? g_pluginsList : g_modsList;
         if ((size_t)di->itemID < list.size()) {
             const ModItem& item = list[di->itemID];
-            int pillW = S(58), pillH = S(20);
+            int pillW = S(62), pillH = S(20);
             int pillX = row.left + S(8);
             int pillY = row.top + (row.bottom - row.top - pillH) / 2;
             RECT pill = { pillX, pillY, pillX + pillW, pillY + pillH };
 
-            COLORREF pillBg = item.enabled ? RGB(34, 150, 90) : RGB(90, 95, 105);
-            FillRound(dc, pill, pillBg, pillBg, S(6));
-            DrawTxt(dc, item.enabled ? Tx(L"AKTİF", L"ACTIVE") : Tx(L"PASİF", L"OFF"), pill, g_fCap, RGB(255, 255, 255),
+            COLORREF badgeTone = item.enabled ? P.green : P.muted;
+            COLORREF pillBg  = BlendCol(P.logBg, badgeTone, g_theme == Theme::Light ? 0.16f : 0.18f);
+            COLORREF pillBdr = BlendCol(P.logBg, badgeTone, 0.48f);
+            FillRound(dc, pill, pillBg, pillBdr, S(12));
+            {
+                Gdiplus::Graphics g(dc);
+                g.SetSmoothingMode(Gdiplus::SmoothingModeHighQuality);
+                DrawTelemetryDot(g, (float)pill.left + S(9), (float)(pill.top + pill.bottom) * 0.5f,
+                                 (float)S(26) / 10.0f, badgeTone, false);
+            }
+            RECT pt = { pill.left + S(15), pill.top, pill.right - S(4), pill.bottom };
+            DrawTxt(dc, item.enabled ? Tx(L"AKTİF", L"ON") : Tx(L"PASİF", L"OFF"), pt, g_fMicro, badgeTone,
                     DT_CENTER | DT_VCENTER | DT_SINGLELINE);
 
             int nameX = pillX + pillW + S(10);
@@ -6649,7 +7130,7 @@ static void DrawPlayer(const DRAWITEMSTRUCT* di) {
     int ax = row.left + S(8);
     int ay = row.top + (row.bottom - row.top - d) / 2;
 
-    // Draw player's Minecraft Skinhead (32x32 bitmap scaled crisply to d x d)
+    // Draw player's Minecraft Skinhead (32x32 bitmap scaled crisply inside a rounded frame)
     HBITMAP hSkin = GetPlayerSkinBitmap(name);
     if (hSkin) {
         HDC mdc = CreateCompatibleDC(dc);
@@ -6662,13 +7143,12 @@ static void DrawPlayer(const DRAWITEMSTRUCT* di) {
             DeleteDC(mdc);
         }
 
-        // Subtle crisp border around the Minecraft head
-        RECT br = { ax - 1, ay - 1, ax + d + 1, ay + d + 1 };
-        HBRUSH frameBr = CreateSolidBrush(P.border);
-        if (frameBr) {
-            FrameRect(dc, &br, frameBr);
-            DeleteObject(frameBr);
-        }
+        Gdiplus::Graphics g(dc);
+        g.SetSmoothingMode(Gdiplus::SmoothingModeHighQuality);
+        Gdiplus::GraphicsPath fp;
+        AddRoundPath(fp, (float)ax - 0.5f, (float)ay - 0.5f, (float)d + 1.0f, (float)d + 1.0f, (float)S(4));
+        Gdiplus::Pen fpen(GpCol(sel ? P.accent : P.border), 1.0f);
+        g.DrawPath(&fpen, &fp);
     }
 
     if (di->hwndItem == g_hListBan) {
@@ -6699,8 +7179,10 @@ static void LayoutProfiles(int W, int H, int m, int g, int p, int fh);
 
 static void Layout(int W, int H) {
     if (!g_hCmd) return;
-    ComputeChrome();
-    int m = S(16), g = S(12), p = S(16), lw = S(330), fh = S(34), oy = HeaderH();
+    ComputeChrome(W, H);
+    int ox = RailW(), oy = HeaderH();
+    int m = S(16), g = S(12), p = S(16), lw = S(320), fh = S(34);
+    int wsW = std::max(S(500), W - ox);
     HDWP dw = BeginDeferWindowPos(48);
     auto put = [&](HWND h, int x, int y, int w, int hh) {
         if (dw && h) dw = DeferWindowPos(dw, h, NULL, x, y, std::max(w, 1), std::max(hh, 1), SWP_NOZORDER | SWP_NOACTIVATE);
@@ -6711,7 +7193,7 @@ static void Layout(int W, int H) {
     };
 
     // --- Settings Card
-    g_rcSet = { m, oy + m, m + lw, oy + m + S(302) };
+    g_rcSet = { ox + m, oy + m, ox + m + lw, oy + m + S(302) };
     int x = g_rcSet.left + p, iw = lw - 2 * p, y0 = g_rcSet.top;
     put(g_hBtnOpenSrvDir, g_rcSet.right - p - S(68), y0 + S(11), S(68), S(22));
     fieldRect(F_JAR, x, y0 + S(64), iw - S(78));
@@ -6725,7 +7207,7 @@ static void Layout(int W, int H) {
     put(g_hBtnStop, x + bw + S(10), y0 + S(246), iw - bw - S(10), S(40));
 
     // --- Players Card
-    g_rcPl = { m, g_rcSet.bottom + g, m + lw, std::max((int)(g_rcSet.bottom + g + S(200)), H - m) };
+    g_rcPl = { ox + m, g_rcSet.bottom + g, ox + m + lw, std::max((int)(g_rcSet.bottom + g + S(200)), H - m) };
     int unbanTop = g_rcPl.bottom - p - fh;
     int kickTop = unbanTop - S(26) - fh;
     g_rcListBg = { x, g_rcPl.top + S(40), x + iw, kickTop - S(10) };
@@ -6737,8 +7219,8 @@ static void Layout(int W, int H) {
     put(g_hBtnUnban, x + iw - S(94), unbanTop, S(94), fh);
 
     // --- Top-Right: Bento Telemetry (Row 1: 4 KPI Tiles, Row 2: 2 Live Sparkline Charts)
-    int rx = m + lw + g, tg = S(10), kpiH = S(66), chartH = S(92);
-    int statsRight = W - m;
+    int rx = ox + m + lw + g, tg = S(10), kpiH = S(66), chartH = S(94);
+    int statsRight = ox + wsW - m;
     int rw = statsRight - rx;
     int tw = (rw - 3 * tg) / 4;
     for (int i = 0; i < 4; i++) {
@@ -6752,11 +7234,11 @@ static void Layout(int W, int H) {
     g_rcStats = { rx, oy + m, statsRight, row2Top + chartH };
 
     // --- Console Card
-    g_rcCon = { rx, g_rcStats.bottom + g, W - m, H - m };
+    g_rcCon = { rx, g_rcStats.bottom + g, statsRight, H - m };
     int cx = g_rcCon.left + p, ciw = g_rcCon.right - g_rcCon.left - 2 * p;
     {
         int hy = g_rcCon.top + S(10), hh = S(22), gap = S(4);
-        int clrW = S(64), svW = S(58), fnW = S(48), chW = S(58), wnW = S(56), alW = S(52);
+        int clrW = S(62), svW = S(56), fnW = S(46), chW = S(56), wnW = S(54), alW = S(50);
         int rxEnd = g_rcCon.right - p;
         put(g_hBtnConClear, rxEnd - clrW, hy, clrW, hh);
         rxEnd -= clrW + gap;
@@ -6811,8 +7293,9 @@ static void Layout(int W, int H) {
 // Plugins & Mods page: left card for plugins (plugins\), right card for mods (mods\)
 static void LayoutPlugins(int W, int H, int m, int g, int p, int fh) {
     g_scards.clear(); g_txts.clear();
-    int oy = HeaderH(), top = oy + m;
-    int colW = (W - 2 * m - g) / 2, lx = m, rxc = m + colW + g;
+    int ox = RailW(), oy = HeaderH(), top = oy + m;
+    int wsW = std::max(S(500), W - ox);
+    int colW = (wsW - 2 * m - g) / 2, lx = ox + m, rxc = ox + m + colW + g;
     int iw = colW - 2 * p;
     int cardH = std::max(S(340), H - top - m);
 
@@ -6857,8 +7340,9 @@ static void LayoutPlugins(int W, int H, int m, int g, int p, int fh) {
 // Profiles page: left card for saving current settings as a profile, right card for listing/loading/deleting profiles
 static void LayoutProfiles(int W, int H, int m, int g, int p, int fh) {
     g_scards.clear(); g_txts.clear();
-    int oy = HeaderH(), top = oy + m;
-    int colW = (W - 2 * m - g) / 2, lx = m, rxc = m + colW + g;
+    int ox = RailW(), oy = HeaderH(), top = oy + m;
+    int wsW = std::max(S(500), W - ox);
+    int colW = (wsW - 2 * m - g) / 2, lx = ox + m, rxc = ox + m + colW + g;
     int iw = colW - 2 * p;
     int cardH = std::max(S(320), H - top - m);
 
@@ -6894,8 +7378,9 @@ static void LayoutProfiles(int W, int H, int m, int g, int p, int fh) {
 // Backups page: left card for creating backups, right card for listing/restoring/deleting
 static void LayoutBackups(int W, int H, int m, int g, int p, int fh) {
     g_scards.clear(); g_txts.clear();
-    int oy = HeaderH(), top = oy + m;
-    int colW = (W - 2 * m - g) / 2, lx = m, rxc = m + colW + g;
+    int ox = RailW(), oy = HeaderH(), top = oy + m;
+    int wsW = std::max(S(500), W - ox);
+    int colW = (wsW - 2 * m - g) / 2, lx = ox + m, rxc = ox + m + colW + g;
     int iw = colW - 2 * p;
     int cardH = std::max(S(320), H - top - m);
 
@@ -6930,18 +7415,14 @@ static void LayoutBackups(int W, int H, int m, int g, int p, int fh) {
     mv(g_hBtnBkReload,  cList.left + p + 2 * (w3 + S(8)), btnRowY, iw - 2 * (w3 + S(8)), fh);
 }
 
-// Access page: sub-tab 0 = Whitelist & Operators, sub-tab 1 = Banned Players
+// Access page: sub-tab 0 = Whitelist & Operators, sub-tab 1 = Banned Players (sub-tabs integrated in Top Context Bar)
 static void LayoutAccess(int W, int H, int m, int g, int p, int fh) {
     g_scards.clear(); g_txts.clear();
-    int oy = HeaderH(), subW = S(156), subH = S(30), cx = W / 2;
-    g_rcSub[0] = { cx - subW - S(4), oy + m, cx - S(4), oy + m + subH };
-    g_rcSub[1] = { cx + S(4), oy + m, cx + S(4) + subW, oy + m + subH };
-    g_subTargetX = (float)g_rcSub[g_accSubTab].left;
-    if (g_subCurX < 0 || !g_animatingSubTab) g_subCurX = g_subTargetX;
-    int top = oy + m + subH + g;
-    int colW = (W - 2 * m - g) / 2, lx = m, rxc = m + colW + g;
+    int ox = RailW(), oy = HeaderH(), top = oy + m;
+    int wsW = std::max(S(500), W - ox);
+    int colW = (wsW - 2 * m - g) / 2, lx = ox + m, rxc = ox + m + colW + g;
     int iw = colW - 2 * p;
-    int cardH = std::max(S(300), H - top - m);
+    int cardH = std::max(S(320), H - top - m);
 
     auto cardW = [&](int x, int y, int w, int h, int titleId) -> RECT {
         RECT r = { x, y, x + w, y + h };
@@ -6978,7 +7459,7 @@ static void LayoutAccess(int W, int H, int m, int g, int p, int fh) {
         mv(g_hBtnOpRem,    cOp.left + p,             btnRowY, bw, fh);
         mv(g_hBtnOpReload, cOp.left + p + bw + S(10), btnRowY, iw - bw - S(10), fh);
     } else {
-        int fullW = W - 2 * m, fiw = fullW - 2 * p;
+        int fullW = wsW - 2 * m, fiw = fullW - 2 * p;
         RECT cBan = cardW(lx, top, fullW, cardH, 22);
         int btnRowY = cBan.bottom - p - fh;
         int editRowY = btnRowY - S(12) - fh;
@@ -6996,8 +7477,9 @@ static void LayoutAccess(int W, int H, int m, int g, int p, int fh) {
 // Properties page: two-column card layout for server.properties
 static void LayoutProps(int W, int m, int g, int p, int fh) {
     g_scards.clear(); g_txts.clear();
-    int oy = HeaderH(), top = oy + m;
-    int colW = (W - 2 * m - g) / 2, lx = m, rxc = m + colW + g;
+    int ox = RailW(), oy = HeaderH(), top = oy + m;
+    int wsW = std::max(S(500), W - ox);
+    int colW = (wsW - 2 * m - g) / 2, lx = ox + m, rxc = ox + m + colW + g;
     int iw = colW - 2 * p;
 
     auto card = [&](int x, int y, int h, int titleId) -> RECT {
@@ -7042,14 +7524,14 @@ static void LayoutProps(int W, int m, int g, int p, int fh) {
         int w  = (i == 3) ? (cGm.left + p + iw - bx) : gbw;
         mv(g_hBtnDf[i], bx, cGm.top + S(132), w, fh);
     }
-    mv(g_hChkHardcore, cGm.left + p, cGm.top + S(184), iw, S(26));
-    mv(g_hChkForceGm,  cGm.left + p, cGm.top + S(218), iw, S(26));
+    mv(g_hChkHardcore, cGm.left + p, cGm.top + S(184), iw, S(28));
+    mv(g_hChkForceGm,  cGm.left + p, cGm.top + S(218), iw, S(28));
 
     // Right Column Card 1: Rules & Security
     RECT cRules = card(rxc, top, S(282), 8);
     HWND chks[7] = { g_hChkOnline, g_hChkPvp, g_hChkWhitelist, g_hChkFlight, g_hChkCmdBlock, g_hChkSecureProf, g_hChkHidePlayers };
     for (int i = 0; i < 7; i++) {
-        mv(chks[i], cRules.left + p, cRules.top + S(46) + i * S(32), iw, S(26));
+        mv(chks[i], cRules.left + p, cRules.top + S(44) + i * S(32), iw, S(28));
     }
 
     // Right Column Card 2: World & Entities
@@ -7064,20 +7546,16 @@ static void LayoutProps(int W, int m, int g, int p, int fh) {
     }
     HWND wchks[4] = { g_hChkNether, g_hChkMonsters, g_hChkAnimals, g_hChkNpcs };
     for (int i = 0; i < 4; i++) {
-        mv(wchks[i], cWorld.left + p, cWorld.top + S(178) + i * S(32), iw, S(26));
+        mv(wchks[i], cWorld.left + p, cWorld.top + S(178) + i * S(32), iw, S(28));
     }
 }
 
-// Settings page: two-column card layout (General / Server sub-tabs)
+// Settings page: two-column card layout (General / Server sub-tabs integrated in Top Context Bar)
 static void LayoutSettings(int W, int m, int g, int p, int fh) {
     g_scards.clear(); g_txts.clear();
-    int oy = HeaderH(), subW = S(110), subH = S(30), cx = W / 2;
-    g_rcSub[0] = { cx - subW - S(4), oy + m, cx - S(4), oy + m + subH };
-    g_rcSub[1] = { cx + S(4), oy + m, cx + S(4) + subW, oy + m + subH };
-    g_subTargetX = (float)g_rcSub[g_subTab].left;
-    if (g_subCurX < 0 || !g_animatingSubTab) g_subCurX = g_subTargetX;
-    int top = oy + m + subH + g;
-    int colW = (W - 2 * m - g) / 2, lx = m, rxc = m + colW + g;
+    int ox = RailW(), oy = HeaderH(), top = oy + m;
+    int wsW = std::max(S(500), W - ox);
+    int colW = (wsW - 2 * m - g) / 2, lx = ox + m, rxc = ox + m + colW + g;
     int iw = colW - 2 * p;
 
     auto card = [&](int x, int y, int h, int titleId) -> RECT {
@@ -7089,9 +7567,9 @@ static void LayoutSettings(int W, int m, int g, int p, int fh) {
     auto desc = [&](int x, int y, int w, int h, int id) { RECT r = { x, y, x + w, y + h }; g_txts.push_back({ r, id }); };
 
     if (g_subTab == 0) {
-        RECT a = card(lx, top, S(118), 0);
-        mv(g_hChkAutoStart, a.left + p, a.top + S(44), iw, S(24));
-        mv(g_hChkSplash,    a.left + p, a.top + S(74), iw, S(24));
+        RECT a = card(lx, top, S(124), 0);
+        mv(g_hChkAutoStart, a.left + p, a.top + S(44), iw, S(28));
+        mv(g_hChkSplash,    a.left + p, a.top + S(78), iw, S(28));
         RECT b = card(lx, a.bottom + g, S(106), 1);
         int bw = (iw - S(10)) / 2;
         mv(g_hBtnLangTR, b.left + p, b.top + S(52), bw, fh);
@@ -7106,19 +7584,19 @@ static void LayoutSettings(int W, int m, int g, int p, int fh) {
         mv(g_hBtnThRedstone, c.left + p,               r2y, tbw, fh);
         mv(g_hBtnThMc,       c.left + p + tbw + S(10), r2y, iw - tbw - S(10), fh);
 
-        RECT cTray = card(rxc, c.bottom + g, S(164), 21);
-        mv(g_hChkMinTray, cTray.left + p, cTray.top + S(44), iw, S(24));
-        desc(cTray.left + p, cTray.top + S(72), iw, S(34), 14);
-        mv(g_hBtnAppExit, cTray.left + p, cTray.top + S(114), iw, fh);
+        RECT cTray = card(rxc, c.bottom + g, S(168), 21);
+        mv(g_hChkMinTray, cTray.left + p, cTray.top + S(44), iw, S(28));
+        desc(cTray.left + p, cTray.top + S(76), iw, S(34), 14);
+        mv(g_hBtnAppExit, cTray.left + p, cTray.top + S(118), iw, fh);
     } else {
-        RECT d = card(lx, top, S(134), 3);
-        mv(g_hChkAutoRestart, d.left + p, d.top + S(46), iw, S(24));
-        desc(d.left + p, d.top + S(78), iw, S(44), 0);
+        RECT d = card(lx, top, S(138), 3);
+        mv(g_hChkAutoRestart, d.left + p, d.top + S(44), iw, S(28));
+        desc(d.left + p, d.top + S(80), iw, S(44), 0);
 
-        RECT cDaily = card(lx, d.bottom + g, S(174), 16);
-        mv(g_hChkSchedRestart, cDaily.left + p, cDaily.top + S(44), iw, S(24));
-        desc(cDaily.left + p, cDaily.top + S(72), iw, S(30), 9);
-        int ry = cDaily.top + S(126);
+        RECT cDaily = card(lx, d.bottom + g, S(178), 16);
+        mv(g_hChkSchedRestart, cDaily.left + p, cDaily.top + S(44), iw, S(28));
+        desc(cDaily.left + p, cDaily.top + S(76), iw, S(30), 9);
+        int ry = cDaily.top + S(130);
         g_f[F_RESTART_TIME].rc = { cDaily.left + p, ry, cDaily.left + p + iw - S(90), ry + fh };
         mv(g_hEditRestartTime, cDaily.left + p + S(10), ry + (fh - g_textH) / 2, iw - S(110), g_textH);
         mv(g_hBtnSchedRestartSave, cDaily.left + p + iw - S(80), ry, S(80), fh);
@@ -7145,10 +7623,10 @@ static void LayoutSettings(int W, int m, int g, int p, int fh) {
         mv(g_hBtnJavaAuto,   cJava.left + p + jbw + S(8),     jbY, jbw, fh);
         mv(g_hBtnJavaSave,   cJava.left + p + 2 * (jbw + S(8)), jbY, iw - 2 * (jbw + S(8)), fh);
 
-        RECT cAutoBk = card(rxc, cJava.bottom + g, S(174), 15);
-        mv(g_hChkSchedBk, cAutoBk.left + p, cAutoBk.top + S(44), iw, S(24));
-        desc(cAutoBk.left + p, cAutoBk.top + S(72), iw, S(30), 8);
-        int by = cAutoBk.top + S(126);
+        RECT cAutoBk = card(rxc, cJava.bottom + g, S(178), 15);
+        mv(g_hChkSchedBk, cAutoBk.left + p, cAutoBk.top + S(44), iw, S(28));
+        desc(cAutoBk.left + p, cAutoBk.top + S(76), iw, S(30), 8);
+        int by = cAutoBk.top + S(130);
         int bkSaveW = S(80), bkFieldsW = iw - bkSaveW - S(8);
         int bkW1 = (bkFieldsW - S(8)) / 2;
         int bkW2 = bkFieldsW - bkW1 - S(8);
@@ -7178,6 +7656,7 @@ static void ShowPage() {
     }
     if (prof) LoadProfilesListToUi();
     g_autoStartCache = IsAutoStart();
+    g_toggleAnim.clear();
 
     // If theme or off-page logs changed while away, rebuild console now that we returned to the dashboard
     if (pan && g_logThemeDirty) {
@@ -7207,7 +7686,8 @@ static void ShowPage() {
 static void RefreshMonitorHz() {
     if (g_hwnd) g_monitorHz = std::max(30, GetMonitorRefreshRate(g_hwnd));
 }
-// Shared display-paced frame waiter (prefers DWM vsync with sleep/locked-screen guard, falls back to high-res timer).
+// Display-paced frame waiter locked to the window's native monitor refresh rate (60–360Hz).
+// Automatically bypasses DwmFlush when Windows DWM runs slower than the monitor's native Hz (e.g. mixed-Hz / VRR).
 struct VSyncPacer {
     typedef HRESULT (WINAPI *PfnDwmFlush)(void);
     typedef HRESULT (WINAPI *PfnDwmIsCompositionEnabled)(BOOL*);
@@ -7218,6 +7698,9 @@ struct VSyncPacer {
     PfnDwmIsCompositionEnabled pDwmComp = NULL;
     HANDLE hHiTimer = NULL;
     LARGE_INTEGER qpcFreq = {};
+    LONGLONG nextDeadlineQpc = 0;
+    int dwmSlowStrikes = 0;
+    int lastHz = 0;
 
     VSyncPacer() = default;
     ~VSyncPacer() { Close(); }
@@ -7236,11 +7719,26 @@ struct VSyncPacer {
             ? reinterpret_cast<PfnCreateWaitableTimerExW>(reinterpret_cast<void*>(GetProcAddress(hK32, "CreateWaitableTimerExW")))
             : NULL;
         if (pCreateTimerEx) hHiTimer = pCreateTimerEx(NULL, NULL, 0x00000002, TIMER_ALL_ACCESS);
+        dwmSlowStrikes = 0;
+        nextDeadlineQpc = 0;
+        lastHz = 0;
     }
 
-    void WaitNextFrame(int fallbackHz) {
+    void ResetPacing() {
+        nextDeadlineQpc = 0;
+    }
+
+    void WaitNextFrame(int nativeHz) {
+        int hz = std::max(30, std::min(500, nativeHz));
+        if (hz != lastHz) {
+            lastHz = hz;
+            dwmSlowStrikes = 0;
+            nextDeadlineQpc = 0;
+        }
+        double targetMs = 1000.0 / (double)hz;
+        bool useDwm = (pDwmFlush != NULL && dwmSlowStrikes < 2);
         bool flushed = false;
-        if (pDwmFlush) {
+        if (useDwm) {
             BOOL compOn = TRUE;
             if (!pDwmComp || (SUCCEEDED(pDwmComp(&compOn)) && compOn)) {
                 LARGE_INTEGER t0 = {}, t1 = {};
@@ -7250,22 +7748,41 @@ struct VSyncPacer {
                     double elapsedMs = (qpcFreq.QuadPart > 0)
                         ? ((double)(t1.QuadPart - t0.QuadPart) * 1000.0 / (double)qpcFreq.QuadPart)
                         : 0.0;
-                    // Guard against immediate DwmFlush returns when display is asleep/locked/RDP
-                    if (elapsedMs >= 1.0) flushed = true;
+                    if (elapsedMs >= 1.0) {
+                        if (hz > 65 && elapsedMs > targetMs * 1.38) {
+                            ++dwmSlowStrikes; // DWM is pacing slower than this monitor's native Hz
+                        } else {
+                            dwmSlowStrikes = 0;
+                        }
+                        flushed = true;
+                        nextDeadlineQpc = t1.QuadPart;
+                    }
                 }
             }
         }
         if (!flushed) {
-            int hz = std::max(30, fallbackHz);
-            if (hHiTimer) {
-                LARGE_INTEGER li;
-                li.QuadPart = -10000000LL / (LONGLONG)hz;
-                if (SetWaitableTimer(hHiTimer, &li, 0, NULL, NULL, FALSE)) {
-                    WaitForSingleObject(hHiTimer, 50);
-                    return;
-                }
+            LARGE_INTEGER now = {};
+            QueryPerformanceCounter(&now);
+            LONGLONG stepQpc = (qpcFreq.QuadPart > 0) ? std::max<LONGLONG>(1, qpcFreq.QuadPart / (LONGLONG)hz) : 0;
+            if (nextDeadlineQpc <= now.QuadPart || nextDeadlineQpc - now.QuadPart > stepQpc * 2) {
+                nextDeadlineQpc = now.QuadPart + stepQpc;
+            } else {
+                nextDeadlineQpc += stepQpc;
             }
-            Sleep(std::max(1, 1000 / hz));
+            LONGLONG remQpc = nextDeadlineQpc - now.QuadPart;
+            if (remQpc > 0 && qpcFreq.QuadPart > 0) {
+                LONGLONG rem100ns = (remQpc * 10000000LL) / qpcFreq.QuadPart;
+                if (hHiTimer && rem100ns > 2000) {
+                    LARGE_INTEGER li;
+                    li.QuadPart = -rem100ns;
+                    if (SetWaitableTimer(hHiTimer, &li, 0, NULL, NULL, FALSE)) {
+                        WaitForSingleObject(hHiTimer, 50);
+                        return;
+                    }
+                }
+                DWORD ms = (DWORD)std::max<LONGLONG>(1, rem100ns / 10000LL);
+                Sleep(ms);
+            }
         }
     }
 
@@ -7285,6 +7802,7 @@ static DWORD WINAPI AnimVSyncThreadProc(LPVOID) {
         if (!g_animActive.load()) {
             if (g_hAnimWake) WaitForSingleObject(g_hAnimWake, INFINITE);
             else break;
+            pacer.ResetPacing();
             continue;
         }
         pacer.WaitNextFrame(g_monitorHz.load());
@@ -7331,25 +7849,37 @@ static void StepAnimations(HWND hwnd) {
     if (dt <= 0.0f) dt = 0.001f;
     if (dt > 0.05f) dt = 0.05f;
 
-    float alpha = 1.0f - expf(-24.0f * dt);
+    float alpha = 1.0f - expf(-28.0f * dt);
+    float hoverAlpha = 1.0f - expf(-24.0f * dt);
+    float toggleAlpha = 1.0f - expf(-30.0f * dt);
     bool anyActive = false;
-    bool headDirty = false;
+    bool railDirty = false;
     bool subDirty = false;
     bool pageDirty = false;
     bool finishPageNow = false;
 
     if (g_animatingTab) {
-        headDirty = true;
-        float dx = g_tabTargetX - g_tabCurX;
-        float dw = g_tabTargetW - g_tabCurW;
-        if (fabsf(dx) < 0.35f && fabsf(dw) < 0.35f) {
-            g_tabCurX = g_tabTargetX;
-            g_tabCurW = g_tabTargetW;
+        railDirty = true;
+        float dy = g_tabTargetY - g_tabCurY;
+        if (fabsf(dy) < 0.35f) {
+            g_tabCurY = g_tabTargetY;
             g_animatingTab = false;
         } else {
-            g_tabCurX += dx * alpha;
-            g_tabCurW += dw * alpha;
+            g_tabCurY += dy * alpha;
             anyActive = true;
+        }
+    }
+
+    for (int i = 0; i < PG_COUNT; i++) {
+        float target = (i == g_tabHover && i != g_page) ? 1.0f : 0.0f;
+        float diff = target - g_tabHoverAnim[i];
+        if (fabsf(diff) > 0.008f) {
+            g_tabHoverAnim[i] += diff * hoverAlpha;
+            railDirty = true;
+            anyActive = true;
+        } else if (g_tabHoverAnim[i] != target) {
+            g_tabHoverAnim[i] = target;
+            railDirty = true;
         }
     }
 
@@ -7370,12 +7900,49 @@ static void StepAnimations(HWND hwnd) {
 
     if (g_animatingPage) {
         pageDirty = true;
-        g_pageAnimT += dt / 0.18f;
+        g_pageAnimT += dt / 0.145f;
         if (g_pageAnimT >= 1.0f) {
             g_pageAnimT = 1.0f;
             finishPageNow = true;
         } else {
             anyActive = true;
+        }
+    }
+
+    // Smooth per-button hover fade (invalidates only the animated buttons, zero full-window repaint)
+    for (auto it = g_btnHoverAnim.begin(); it != g_btnHoverAnim.end(); ) {
+        HWND bh = it->first;
+        if (!IsWindow(bh)) { it = g_btnHoverAnim.erase(it); continue; }
+        float target = (bh == g_hHover && IsWindowEnabled(bh)) ? 1.0f : 0.0f;
+        float diff = target - it->second;
+        if (fabsf(diff) > 0.01f) {
+            it->second += diff * hoverAlpha;
+            if (IsWindowVisible(bh)) InvalidateRect(bh, NULL, FALSE);
+            anyActive = true;
+            ++it;
+        } else {
+            if (it->second != target) {
+                it->second = target;
+                if (IsWindowVisible(bh)) InvalidateRect(bh, NULL, FALSE);
+            }
+            if (target == 0.0f) it = g_btnHoverAnim.erase(it);
+            else ++it;
+        }
+    }
+
+    // Smooth animated pill toggle switches
+    for (auto& kv : g_toggleAnim) {
+        HWND th = kv.first;
+        if (!IsWindow(th)) continue;
+        float target = GetToggleState((int)GetDlgCtrlID(th)) ? 1.0f : 0.0f;
+        float diff = target - kv.second;
+        if (fabsf(diff) > 0.008f) {
+            kv.second += diff * toggleAlpha;
+            if (IsWindowVisible(th)) InvalidateRect(th, NULL, FALSE);
+            anyActive = true;
+        } else if (kv.second != target) {
+            kv.second = target;
+            if (IsWindowVisible(th)) InvalidateRect(th, NULL, FALSE);
         }
     }
 
@@ -7387,24 +7954,23 @@ static void StepAnimations(HWND hwnd) {
 
     RECT cr;
     GetClientRect(hwnd, &cr);
-    if (headDirty) {
-        RECT rHead = { 0, 0, cr.right, HeaderH() };
-        InvalidateRect(hwnd, &rHead, FALSE);
+    if (railDirty) {
+        RECT rRail = { 0, 0, RailW(), cr.bottom };
+        InvalidateRect(hwnd, &rRail, FALSE);
     }
     if (subDirty) {
-        RECT rSub = { std::min(g_rcSub[0].left, g_rcSub[1].left) - S(4), g_rcSub[0].top - S(4),
-                      std::max(g_rcSub[0].right, g_rcSub[1].right) + S(4), g_rcSub[1].bottom + S(4) };
+        RECT rSub = { RailW(), 0, cr.right, HeaderH() };
         InvalidateRect(hwnd, &rSub, FALSE);
     }
     if (finishPageNow) {
-        if (headDirty || subDirty) UpdateWindow(hwnd);
+        if (railDirty || subDirty) UpdateWindow(hwnd);
         FinishPageAnimation(hwnd);
     } else if (pageDirty) {
         int animTop = (g_pageAnimTop > HeaderH()) ? g_pageAnimTop : HeaderH();
-        RECT rBody = { 0, animTop, cr.right, cr.bottom };
+        RECT rBody = { RailW(), animTop, cr.right, cr.bottom };
         InvalidateRect(hwnd, &rBody, FALSE);
         UpdateWindow(hwnd);
-    } else if (headDirty || subDirty) {
+    } else if (railDirty || subDirty) {
         UpdateWindow(hwnd);
     }
 }
@@ -7413,22 +7979,21 @@ static void NavigateTo(int pg) {
     if (pg < 0 || pg >= PG_COUNT || pg == g_page) return;
     int oldPage = g_page;
     g_page = pg;
+    g_pageAnimDir = (pg > oldPage) ? 1 : -1;
 
-    g_tabTargetX = (float)g_rcTab[pg].left;
-    g_tabTargetW = (float)(g_rcTab[pg].right - g_rcTab[pg].left);
-
-    if (g_tabCurX < 0 && g_rcTab[oldPage].right > g_rcTab[oldPage].left) {
-        g_tabCurX = (float)g_rcTab[oldPage].left;
-        g_tabCurW = (float)(g_rcTab[oldPage].right - g_rcTab[oldPage].left);
+    g_tabTargetY = (float)g_rcTab[pg].top;
+    if (g_tabCurY < 0.0f && g_rcTab[oldPage].bottom > g_rcTab[oldPage].top) {
+        g_tabCurY = (float)g_rcTab[oldPage].top;
     }
 
     g_animatingSubTab = false;
     g_subCurX = -1.0f;
 
     g_animatingTab = true;
+    g_animPageValid = false;
     if (g_hwnd && IsWindowVisible(g_hwnd) && !IsIconic(g_hwnd)) {
         g_animatingPage = true;
-        g_pageAnimT = 0.06f; // small baseline avoids a 1-frame empty flash at 60Hz while preserving reveal
+        g_pageAnimT = 0.08f;
         g_pageAnimTop = HeaderH();
     } else {
         g_animatingPage = false;
@@ -7441,10 +8006,39 @@ static void NavigateTo(int pg) {
 // ----------------------------------------------------------------------------
 //  Window Creation & Menus
 // ----------------------------------------------------------------------------
+static int CALLBACK FontEnumProbeProc(const LOGFONTW*, const TEXTMETRICW*, DWORD, LPARAM lp) {
+    *(bool*)lp = true;
+    return 0;
+}
+
+static bool IsFontAvailable(const wchar_t* face) {
+    HDC dc = GetDC(NULL);
+    if (!dc) return false;
+    LOGFONTW lf = {};
+    lf.lfCharSet = DEFAULT_CHARSET;
+    lstrcpynW(lf.lfFaceName, face, LF_FACESIZE);
+    bool found = false;
+    EnumFontFamiliesExW(dc, &lf, FontEnumProbeProc, (LPARAM)&found, 0);
+    ReleaseDC(NULL, dc);
+    return found;
+}
+
 static HFONT MakeFont(int pt, int weight, const wchar_t* face) {
     return CreateFontW(-MulDiv(pt, g_dpi, 72), 0, 0, 0, weight, 0, 0, 0, DEFAULT_CHARSET,
                        OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY, DEFAULT_PITCH | FF_SWISS, face);
 }
+
+static void CreateAppFonts() {
+    g_fUI    = MakeFont(10, FW_NORMAL,   g_uiFontFace.c_str());
+    g_fSemi  = MakeFont(10, FW_SEMIBOLD, g_uiFontFace.c_str());
+    g_fCap   = MakeFont(8,  FW_SEMIBOLD, g_uiFontFace.c_str());
+    g_fVal   = MakeFont(14, FW_BOLD,     g_uiFontFace.c_str());
+    g_fMono  = MakeFont(9,  FW_NORMAL,   g_monoFontFace.c_str());
+    g_fTitle = MakeFont(14, FW_SEMIBOLD, g_uiFontFace.c_str());
+    g_fBrand = MakeFont(12, FW_BOLD,     g_uiFontFace.c_str());
+    g_fMicro = MakeFont(7,  FW_SEMIBOLD, g_uiFontFace.c_str());
+}
+
 static HWND MakeEdit(int id, DWORD extra = 0) {
     HWND h = CreateWindowExW(0, L"EDIT", L"", WS_CHILD | WS_VISIBLE | WS_TABSTOP | ES_AUTOHSCROLL | extra,
                              0, 0, 10, 10, g_hwnd, (HMENU)(INT_PTR)id, g_hInst, NULL);
@@ -7464,11 +8058,12 @@ static HWND MakeBtn(int id, const wchar_t* text) {
 
 static bool OnCreate(HWND hwnd) {
     g_hwnd = hwnd;
-    g_fUI   = MakeFont(10, FW_NORMAL, L"Segoe UI");
-    g_fSemi = MakeFont(10, FW_SEMIBOLD, L"Segoe UI");
-    g_fCap  = MakeFont(8, FW_SEMIBOLD, L"Segoe UI");
-    g_fVal  = MakeFont(13, FW_SEMIBOLD, L"Segoe UI");
-    g_fMono = MakeFont(9, FW_NORMAL, L"Consolas");
+    if (IsFontAvailable(L"Segoe UI Variable Text")) g_uiFontFace = L"Segoe UI Variable Text";
+    else g_uiFontFace = L"Segoe UI";
+    if (IsFontAvailable(L"Cascadia Mono")) g_monoFontFace = L"Cascadia Mono";
+    else g_monoFontFace = L"Consolas";
+
+    CreateAppFonts();
     g_bBg = CreateSolidBrush(P.bg); g_bField = CreateSolidBrush(P.field); g_bLog = CreateSolidBrush(P.logBg);
 
     HDC dc = GetDC(hwnd);
@@ -7884,8 +8479,9 @@ static void HandleServerEvent(SrvEvent* e) {
             g_mcVersion = e->text;
             {
                 RECT cr; GetClientRect(g_hwnd, &cr);
-                RECT rHead = { 0, S(46), cr.right, HeaderH() };
+                RECT rHead = { RailW(), 0, cr.right, HeaderH() };
                 InvalidateRect(g_hwnd, &rHead, FALSE);
+                InvalidateRect(g_hwnd, &g_rcRailStatus, FALSE);
             }
             if (g_state == SrvState::Stopping && !g_srvStopAck) WriteToConsole(L"stop");
             break;
@@ -7941,7 +8537,17 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         case WM_CREATE:
             return OnCreate(hwnd) ? 0 : -1;
 
+        case WM_MOVE: {
+            HMONITOR hm = MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST);
+            if (hm && hm != g_lastMonitor) {
+                g_lastMonitor = hm;
+                RefreshMonitorHz();
+            }
+            return 0;
+        }
+
         case WM_SIZE:
+            g_animPageValid = false;
             if (g_animatingPage) FinishPageAnimation(hwnd);
             if (wp != SIZE_MINIMIZED) {
                 Layout(LOWORD(lp), HIWORD(lp));
@@ -7951,7 +8557,7 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
 
         case WM_GETMINMAXINFO: {
             MINMAXINFO* mm = (MINMAXINFO*)lp;
-            RECT r = { 0, 0, S(980), S(648) + HeaderH() };
+            RECT r = { 0, 0, S(1040), S(660) };
             AdjustWindowRect(&r, WS_OVERLAPPEDWINDOW, FALSE);
             LONG minW = r.right - r.left;
             LONG minH = r.bottom - r.top;
@@ -7973,20 +8579,28 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
 #endif
         case WM_DPICHANGED: {
             if (g_animatingPage) FinishPageAnimation(hwnd);
+            g_animPageValid = false;
+            DestroyOffscreenBufs();
             int newDpi = (int)HIWORD(wp);
             if (newDpi > 0) g_dpi = newDpi;
 
-            HFONT oldF[5] = { g_fUI, g_fSemi, g_fCap, g_fVal, g_fMono };
-            HFONT nfUI   = MakeFont(10, FW_NORMAL, L"Segoe UI");
-            HFONT nfSemi = MakeFont(10, FW_SEMIBOLD, L"Segoe UI");
-            HFONT nfCap  = MakeFont(8, FW_SEMIBOLD, L"Segoe UI");
-            HFONT nfVal  = MakeFont(13, FW_SEMIBOLD, L"Segoe UI");
-            HFONT nfMono = MakeFont(9, FW_NORMAL, L"Consolas");
-            if (nfUI)   g_fUI   = nfUI;   else oldF[0] = NULL;
-            if (nfSemi) g_fSemi = nfSemi; else oldF[1] = NULL;
-            if (nfCap)  g_fCap  = nfCap;  else oldF[2] = NULL;
-            if (nfVal)  g_fVal  = nfVal;  else oldF[3] = NULL;
-            if (nfMono) g_fMono = nfMono; else oldF[4] = NULL;
+            HFONT oldF[8] = { g_fUI, g_fSemi, g_fCap, g_fVal, g_fMono, g_fTitle, g_fBrand, g_fMicro };
+            HFONT nfUI    = MakeFont(10, FW_NORMAL,   g_uiFontFace.c_str());
+            HFONT nfSemi  = MakeFont(10, FW_SEMIBOLD, g_uiFontFace.c_str());
+            HFONT nfCap   = MakeFont(8,  FW_SEMIBOLD, g_uiFontFace.c_str());
+            HFONT nfVal   = MakeFont(14, FW_BOLD,     g_uiFontFace.c_str());
+            HFONT nfMono  = MakeFont(9,  FW_NORMAL,   g_monoFontFace.c_str());
+            HFONT nfTitle = MakeFont(14, FW_SEMIBOLD, g_uiFontFace.c_str());
+            HFONT nfBrand = MakeFont(12, FW_BOLD,     g_uiFontFace.c_str());
+            HFONT nfMicro = MakeFont(7,  FW_SEMIBOLD, g_uiFontFace.c_str());
+            if (nfUI)    g_fUI    = nfUI;    else oldF[0] = NULL;
+            if (nfSemi)  g_fSemi  = nfSemi;  else oldF[1] = NULL;
+            if (nfCap)   g_fCap   = nfCap;   else oldF[2] = NULL;
+            if (nfVal)   g_fVal   = nfVal;   else oldF[3] = NULL;
+            if (nfMono)  g_fMono  = nfMono;  else oldF[4] = NULL;
+            if (nfTitle) g_fTitle = nfTitle; else oldF[5] = NULL;
+            if (nfBrand) g_fBrand = nfBrand; else oldF[6] = NULL;
+            if (nfMicro) g_fMicro = nfMicro; else oldF[7] = NULL;
 
             HDC dc = GetDC(hwnd);
             if (dc) {
@@ -8064,35 +8678,54 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             POINT pt = { (short)LOWORD(lp), (short)HIWORD(lp) };
             int hoverTab = -1;
             int hoverSub = -1;
-            if (pt.y < HeaderH()) {
+            bool hoverStatus = (g_page != PG_PANEL && PtInRect(&g_rcRailStatus, pt) != 0);
+            if (pt.x < RailW()) {
                 for (int i = 0; i < PG_COUNT; i++) {
                     if (PtInRect(&g_rcTab[i], pt)) { hoverTab = i; break; }
                 }
-            } else if (PageHasSubTabs(g_page) && pt.y < HeaderH() + S(46)) {
+            } else if (PageHasSubTabs(g_page) && pt.y < HeaderH()) {
                 for (int i = 0; i < 2; i++) {
                     if (PtInRect(&g_rcSub[i], pt)) { hoverSub = i; break; }
                 }
             }
-            bool changed = false;
-            if (hoverTab != g_tabHover) { g_tabHover = hoverTab; changed = true; }
-            if (hoverSub != g_subTabHover) { g_subTabHover = hoverSub; changed = true; }
-            if (changed) {
+            bool railChanged = (hoverTab != g_tabHover) || (hoverStatus != g_railStatusHover);
+            bool subChanged = (hoverSub != g_subTabHover);
+            if (hoverTab != g_tabHover) g_tabHover = hoverTab;
+            if (hoverSub != g_subTabHover) g_subTabHover = hoverSub;
+            if (hoverStatus != g_railStatusHover) g_railStatusHover = hoverStatus;
+            if (railChanged) {
                 RECT cr; GetClientRect(hwnd, &cr);
-                RECT rHead = { 0, 0, cr.right, HeaderH() + S(46) };
-                InvalidateRect(hwnd, &rHead, FALSE);
-                if (OverChrome(pt)) SetCursor(LoadCursor(NULL, IDC_HAND));
+                RECT rRail = { 0, 0, RailW(), cr.bottom };
+                InvalidateRect(hwnd, &rRail, FALSE);
+                StartUiAnimation();
             }
+            if (subChanged) {
+                RECT cr; GetClientRect(hwnd, &cr);
+                RECT rHead = { RailW(), 0, cr.right, HeaderH() };
+                InvalidateRect(hwnd, &rHead, FALSE);
+            }
+            if ((railChanged || subChanged) && OverChrome(pt)) SetCursor(LoadCursor(NULL, IDC_HAND));
             TRACKMOUSEEVENT tme = { sizeof(tme), TME_LEAVE, hwnd, 0 };
             TrackMouseEvent(&tme);
             break;
         }
         case WM_MOUSELEAVE: {
-            if (g_tabHover != -1 || g_subTabHover != -1) {
+            if (g_tabHover != -1 || g_subTabHover != -1 || g_railStatusHover) {
+                bool hadRail = (g_tabHover != -1 || g_railStatusHover);
+                bool hadSub = (g_subTabHover != -1);
                 g_tabHover = -1;
                 g_subTabHover = -1;
+                g_railStatusHover = false;
                 RECT cr; GetClientRect(hwnd, &cr);
-                RECT rHead = { 0, 0, cr.right, HeaderH() + S(46) };
-                InvalidateRect(hwnd, &rHead, FALSE);
+                if (hadRail) {
+                    RECT rRail = { 0, 0, RailW(), cr.bottom };
+                    InvalidateRect(hwnd, &rRail, FALSE);
+                    StartUiAnimation();
+                }
+                if (hadSub) {
+                    RECT rHead = { RailW(), 0, cr.right, HeaderH() };
+                    InvalidateRect(hwnd, &rHead, FALSE);
+                }
             }
             break;
         }
@@ -8100,21 +8733,23 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         case WM_LBUTTONDOWN: {
             POINT pt = { (short)LOWORD(lp), (short)HIWORD(lp) };
             for (int i = 0; i < PG_COUNT; i++) if (PtInRect(&g_rcTab[i], pt)) { NavigateTo(i); return 0; }
+            if (g_page != PG_PANEL && PtInRect(&g_rcRailStatus, pt)) { NavigateTo(PG_PANEL); return 0; }
             if (PageHasSubTabs(g_page))
                 for (int i = 0; i < 2; i++) if (PtInRect(&g_rcSub[i], pt)) {
                     int& curSub = CurSubTab();
                     if (curSub != i) {
-                        if (g_subCurX < 0 && g_rcSub[curSub].right > g_rcSub[curSub].left) {
+                        if (g_subCurX < 0.0f && g_rcSub[curSub].right > g_rcSub[curSub].left) {
                             g_subCurX = (float)g_rcSub[curSub].left;
                         }
+                        g_pageAnimDir = (i > curSub) ? 1 : -1;
                         curSub = i;
                         g_subTargetX = (float)g_rcSub[i].left;
                         g_animatingSubTab = true;
+                        g_animPageValid = false;
                         if (IsWindowVisible(hwnd) && !IsIconic(hwnd)) {
                             g_animatingPage = true;
-                            g_pageAnimT = 0.06f;
-                            int subBot = std::max(g_rcSub[0].bottom, g_rcSub[1].bottom);
-                            g_pageAnimTop = (subBot > HeaderH()) ? (subBot + S(4)) : (HeaderH() + S(50));
+                            g_pageAnimT = 0.08f;
+                            g_pageAnimTop = HeaderH();
                         }
                         ShowPage();
                         StartUiAnimation();
@@ -8244,7 +8879,7 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
                     ClearConsole();
                     break;
                 case ID_BTN_PROPSAVE: SaveServerPropertiesFromUi(); break;
-                case ID_BTN_PROPRELOAD: LoadServerPropertiesToUi(); break;
+                case ID_BTN_PROPRELOAD: LoadServerPropertiesToUi(); g_toggleAnim.clear(); break;
                 case ID_BTN_GM_SURV: case ID_BTN_GM_CREA: case ID_BTN_GM_ADV: case ID_BTN_GM_SPEC:
                     g_propGm = id - ID_BTN_GM_SURV;
                     for (HWND b : g_hBtnGm) if (b) InvalidateRect(b, NULL, FALSE);
@@ -8461,6 +9096,7 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
                     if (g_theme != Theme::Minecraft) { g_theme = Theme::Minecraft; ApplyTheme(); SaveSettings(); }
                     break;
             }
+            if (IsToggleControlId(id)) StartUiAnimation();
             return 0;
         }
 
@@ -8482,7 +9118,9 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
                     g_procExitedTicks = 0;
                 }
                 UpdateTelemetryStats();
+                if (g_state != SrvState::Stopped) g_pulsePhase += 1.05f;
                 if (g_page == PG_PANEL) InvalidateRect(hwnd, &g_rcStats, FALSE);
+                InvalidateRect(hwnd, &g_rcRailStatus, FALSE);
                 if (g_state != SrvState::Stopped) TrayUpdate();
 
                 // Automation: Scheduled Backups & Daily Restarts
@@ -8654,7 +9292,7 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             if (!jars.empty()) {
                 if (g_page == PG_PLUGINS) {
                     RECT cr; GetClientRect(hwnd, &cr);
-                    bool isPluginSide = (dropPt.x <= cr.right / 2);
+                    bool isPluginSide = (dropPt.x <= RailW() + (cr.right - RailW()) / 2);
                     ImportModFiles(isPluginSide, jars);
                 } else if (g_state == SrvState::Stopped) {
                     std::wstring low0 = ToLowerW(jars[0]);
@@ -8797,6 +9435,14 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             for (auto& kv : g_skinCache) if (kv.second) DeleteObject(kv.second);
             for (auto& kv : g_fallbackCache) if (kv.second) DeleteObject(kv.second);
             g_skinCache.clear(); g_fallbackCache.clear();
+            g_btnHoverAnim.clear(); g_toggleAnim.clear();
+            DestroyOffscreenBufs();
+            for (HFONT* fp : { &g_fUI, &g_fSemi, &g_fCap, &g_fVal, &g_fMono, &g_fTitle, &g_fBrand, &g_fMicro }) {
+                if (*fp) { DeleteObject(*fp); *fp = NULL; }
+            }
+            for (HBRUSH* bp : { &g_bBg, &g_bField, &g_bLog }) {
+                if (*bp) { DeleteObject(*bp); *bp = NULL; }
+            }
             PostQuitMessage(0);
             return 0;
         }
@@ -9210,7 +9856,7 @@ int WINAPI WinMain(HINSTANCE hInst, HINSTANCE, LPSTR, int nCmdShow) {
     RegisterClassExW(&wc);
 
     DWORD style = WS_OVERLAPPEDWINDOW | WS_CLIPCHILDREN;
-    RECT r = { 0, 0, S(1040), S(700) + HeaderH() };
+    RECT r = { 0, 0, S(1160), S(720) };
     AdjustWindowRect(&r, style, FALSE);
     RECT wa; SystemParametersInfoW(SPI_GETWORKAREA, 0, &wa, 0);
     int ww = r.right - r.left, wh = r.bottom - r.top;
@@ -9291,7 +9937,8 @@ int WINAPI WinMain(HINSTANCE hInst, HINSTANCE, LPSTR, int nCmdShow) {
         Sleep(10);
     }
 
-    for (HFONT f : { g_fUI, g_fSemi, g_fCap, g_fVal, g_fMono }) if (f) DeleteObject(f);
+    DestroyOffscreenBufs();
+    for (HFONT f : { g_fUI, g_fSemi, g_fCap, g_fVal, g_fMono, g_fTitle, g_fBrand, g_fMicro }) if (f) DeleteObject(f);
     for (HBRUSH b : { g_bBg, g_bField, g_bLog }) if (b) DeleteObject(b);
     if (g_gdiplusToken) Gdiplus::GdiplusShutdown(g_gdiplusToken);
     DeleteCriticalSection(&g_csUuid);
