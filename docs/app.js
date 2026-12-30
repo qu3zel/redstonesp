@@ -122,14 +122,14 @@ const i18n = {
     // Navbar
     navFeatures: "Özellikler",
     navProjects: "Diğer Projeler",
-    navDownload: "⬇️ İndir (.exe)",
+    navDownload: "İndir (.exe)",
 
     // Hero
     heroBadge: "Saf Win32 C++17 • 100% Yerel • Sıfır Bağımlılık • ~10 MB RAM",
     heroTitle: "Windows İçin Modern Minecraft Sunucu Yöneticisi",
     heroDesc: "Electron veya hantal arayüzler yok. Tek dosyada derlenen ultra hafif saf Win32 mimarisi, modern sekmeli arayüz, gerçek zamanlı renkli konsol ve otomatik yedekleme sistemi.",
-    heroBtnDownload: "⚡ Windows İçin İndir (.exe)",
-    heroBtnGithub: "⭐ GitHub'da İncele",
+    heroBtnDownload: "Windows İçin İndir (.exe)",
+    heroBtnGithub: "GitHub'da İncele",
     statStartup: "Saf Win32",
     statRam: "RAM Tüketimi",
     statThemes: "Özel Tema",
@@ -263,8 +263,8 @@ const i18n = {
     cardBackupCreate: "DÜNYA YEDEKLEME",
     descBackups: "Dünya klasörlerini (world, nether, end) .zip olarak sunucu klasöründeki 'backups' dizinine yedekler. Sunucu açıksa önce otomatik \"save-all\" gönderilir.",
     lblBackupTag: "İsteğe bağlı etiket (ör: nether-oncesi)",
-    btnNewBackup: "⚡ Dünyayı Yedekle (.zip)",
-    btnOpenBkFolder: "📁 Yedek Klasörünü Aç",
+    btnNewBackup: "Dünyayı Yedekle (.zip)",
+    btnOpenBkFolder: "Yedek Klasörünü Aç",
     cardBackups: "KAYITLI YEDEKLER (BACKUPS\\)",
     btnRestoreBackup: "Geri Yükle",
     btnDeleteBackup: "Yedeği Sil",
@@ -283,7 +283,7 @@ const i18n = {
     cardSaveProfile: "YENİ PROFİL KAYDET",
     descProfileNote: "Panel'deki .jar yolu, IP, port, RAM ve JVM argümanlarını bir profil olarak saklar. Farklı sunucular arasında tek tıkla geçiş yapabilirsiniz.",
     lblProfileName: "Profil Adı (ör: 1.21.4 Survival)",
-    btnSaveProfile: "💾 Yeni Profil Olarak Kaydet",
+    btnSaveProfile: "Yeni Profil Olarak Kaydet",
     cardProfiles: "KAYITLI SUNUCU PROFİLLERİ",
     btnLoadProfile: "Seçili Profili Yükle",
     btnDeleteProfile: "Profili Sil",
@@ -313,7 +313,7 @@ const i18n = {
     descDailyRestart: "Her gün belirtilen saatte (SS:DD) oyunculara 5 ve 1 dakika kala duyuru yaparak sunucuyu güvenle yeniden başlatır.",
     btnSave: "Kaydet",
     cardLogs: "LOGLAR",
-    btnOpenLogs: "📁 Log Klasörünü Aç",
+    btnOpenLogs: "Log Klasörünü Aç",
     descLogs: "Konsol çıktısı console.log dosyasına kaydedilir.",
     cardJvm: "JVM ARGÜMANLARI",
     descJvm: "Sunucu başlatılırken kullanılacak ek Java argümanları. Değişiklik bir sonraki başlatmada geçerli olur.",
@@ -408,14 +408,14 @@ const i18n = {
     // Navbar
     navFeatures: "Features",
     navProjects: "Other Projects",
-    navDownload: "⬇️ Download (.exe)",
+    navDownload: "Download (.exe)",
 
     // Hero
     heroBadge: "Pure Native Win32 C++17 • 100% Native • Zero Dependencies • ~10 MB RAM",
     heroTitle: "Modern Minecraft Server Manager for Windows",
     heroDesc: "No Electron, no webview bloat. Single-file ultra-lightweight native Win32 architecture, modern tabbed interface, real-time colorized console, and automated backups.",
-    heroBtnDownload: "⚡ Download for Windows (.exe)",
-    heroBtnGithub: "⭐ View on GitHub",
+    heroBtnDownload: "Download for Windows (.exe)",
+    heroBtnGithub: "View on GitHub",
     statStartup: "Pure Win32",
     statRam: "RAM Usage",
     statThemes: "Custom Themes",
@@ -549,8 +549,8 @@ const i18n = {
     cardBackupCreate: "WORLD BACKUPS",
     descBackups: "Compresses world folders (world, nether, end) into .zip inside 'backups' directory. Automatically sends 'save-all' beforehand if server is running.",
     lblBackupTag: "Optional tag (e.g. pre-nether)",
-    btnNewBackup: "⚡ Backup World (.zip)",
-    btnOpenBkFolder: "📁 Open Backups Folder",
+    btnNewBackup: "Backup World (.zip)",
+    btnOpenBkFolder: "Open Backups Folder",
     cardBackups: "SAVED BACKUPS (BACKUPS\\)",
     btnRestoreBackup: "Restore",
     btnDeleteBackup: "Delete Backup",
@@ -569,7 +569,7 @@ const i18n = {
     cardSaveProfile: "SAVE NEW PROFILE",
     descProfileNote: "Saves current .jar path, IP, port, RAM, and JVM arguments as a named profile for instant switching.",
     lblProfileName: "Profile Name (e.g. 1.21.4 Survival)",
-    btnSaveProfile: "💾 Save as New Profile",
+    btnSaveProfile: "Save as New Profile",
     cardProfiles: "SAVED SERVER PROFILES",
     btnLoadProfile: "Load Selected Profile",
     btnDeleteProfile: "Delete Profile",
@@ -599,7 +599,7 @@ const i18n = {
     descDailyRestart: "Safely restarts the server daily at the specified time (HH:MM), broadcasting in-game 5m and 1m warnings.",
     btnSave: "Save",
     cardLogs: "LOGS",
-    btnOpenLogs: "📁 Open Logs Folder",
+    btnOpenLogs: "Open Logs Folder",
     descLogs: "Console output is automatically saved to console.log.",
     cardJvm: "JVM ARGUMENTS",
     descJvm: "Additional Java arguments used when starting the server. Applied on next server launch.",
@@ -2854,7 +2854,7 @@ function syncChkBox(rowId, checked) {
   const box = row ? row.querySelector('.chk-box') : null;
   if (!box) return;
   box.classList.toggle('checked', !!checked);
-  box.textContent = checked ? '✓' : '';
+  box.textContent = '';
 }
 
 function isChkRowChecked(rowId) {
@@ -2979,7 +2979,7 @@ document.querySelectorAll('.chk-row').forEach(row => {
     if (!box) return;
     const nextChecked = !box.classList.contains('checked');
     box.classList.toggle('checked', nextChecked);
-    box.textContent = nextChecked ? '✓' : '';
+    box.textContent = '';
 
     if (row.id === 'chkAutoStartRow') state.appSettings.autoStart = nextChecked;
     else if (row.id === 'chkSplashRow') state.appSettings.splashAnim = nextChecked;
@@ -2999,6 +2999,22 @@ document.querySelectorAll('.tab-page:not(#page-panel) .player-list').forEach(lis
     }
   });
 });
+
+function makeListIcon(kind) {
+  const wrap = document.createElement('span');
+  wrap.className = 'list-item-icon';
+  wrap.setAttribute('aria-hidden', 'true');
+  if (kind === 'backup') {
+    wrap.innerHTML = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2.8" width="12" height="2.8" rx="0.8"/><path d="M3 5.6v6.8a1.2 1.2 0 0 0 1.2 1.2h7.6a1.2 1.2 0 0 0 1.2-1.2V5.6"/><line x1="6.5" y1="8.8" x2="9.5" y2="8.8"/></svg>';
+  } else if (kind === 'plugin') {
+    wrap.innerHTML = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="8,2 13.5,5 13.5,11 8,14 2.5,11 2.5,5"/><polyline points="2.5,5 8,8 13.5,5"/><line x1="8" y1="8" x2="8" y2="14"/></svg>';
+  } else if (kind === 'mod') {
+    wrap.innerHTML = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="10" height="10" rx="2"/><circle cx="8" cy="8" r="2"/></svg>';
+  } else {
+    wrap.innerHTML = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="8,2.2 13.8,5.4 8,8.6 2.2,5.4"/><polyline points="2.2,8.4 8,11.6 13.8,8.4"/><polyline points="2.2,11.2 8,14.2 13.8,11.2"/></svg>';
+  }
+  return wrap;
+}
 
 // Backup creation, restore, delete & folder simulator
 document.querySelectorAll('[data-i18n="btnNewBackup"]').forEach(btn => {
@@ -3020,7 +3036,11 @@ document.querySelectorAll('[data-i18n="btnNewBackup"]').forEach(btn => {
     if (list) {
       const item = document.createElement('div');
       item.className = 'player-item';
-      item.textContent = `📦 ${fname}   •   142 MB`;
+      item.appendChild(makeListIcon('backup'));
+      const lbl = document.createElement('span');
+      lbl.className = 'item-name';
+      lbl.textContent = `${fname}   •   142 MB`;
+      item.appendChild(lbl);
       list.prepend(item);
       selectListItem(list, item);
     }
@@ -3090,8 +3110,9 @@ document.querySelectorAll('[data-i18n="btnAddItem"]').forEach(btn => {
     const pool = isPlugin ? sampleAddons.plugins : sampleAddons.mods;
     const existingSet = new Set(
       Array.from(list.querySelectorAll('.player-item')).map(el => {
-        const raw = el.firstChild ? el.firstChild.textContent : el.textContent;
-        return raw.replace(/^[^\w.-]+\s*/, '').replace(/\.disabled\b/gi, '').trim().toLowerCase();
+        const nameEl = el.querySelector('.item-name');
+        const raw = nameEl ? nameEl.textContent : el.textContent;
+        return raw.replace(/\.disabled\b/gi, '').trim().toLowerCase();
       })
     );
     const name = pool.find(n => !existingSet.has(n.toLowerCase()));
@@ -3102,8 +3123,11 @@ document.querySelectorAll('[data-i18n="btnAddItem"]').forEach(btn => {
 
     const item = document.createElement('div');
     item.className = 'player-item';
-    const icon = isPlugin ? '🧩 ' : '⚙️ ';
-    item.appendChild(document.createTextNode(`${icon}${name} `));
+    item.appendChild(makeListIcon(isPlugin ? 'plugin' : 'mod'));
+    const lbl = document.createElement('span');
+    lbl.className = 'item-name';
+    lbl.textContent = name;
+    item.appendChild(lbl);
     const badge = document.createElement('span');
     badge.style.marginLeft = 'auto';
     badge.style.color = 'var(--w-green)';
@@ -3129,7 +3153,8 @@ document.querySelectorAll('[data-i18n="btnDelItem"]').forEach(btn => {
       showToast(t.errEmptyList);
       return;
     }
-    const label = sel.firstChild ? sel.firstChild.textContent.trim() : 'item.jar';
+    const nameEl = sel.querySelector('.item-name');
+    const label = nameEl ? nameEl.textContent.trim() : 'item.jar';
     sel.remove();
     const next = list.querySelector('.player-item');
     if (next) next.classList.add('selected');
@@ -3179,7 +3204,12 @@ document.querySelectorAll('[data-i18n="btnSaveProfile"]').forEach(btn => {
       item.dataset.port = portVal;
       item.dataset.ram = ramVal;
       item.dataset.jvm = jvmVal;
-      item.textContent = `📂 ${name}   •   ${ramVal}   •   :${portVal}`;
+      item.innerHTML = '';
+      item.appendChild(makeListIcon('profile'));
+      const lbl = document.createElement('span');
+      lbl.className = 'item-name';
+      lbl.textContent = `${name}   •   ${ramVal}   •   :${portVal}`;
+      item.appendChild(lbl);
       selectListItem(list, item);
     }
     if (input) input.value = '';
@@ -3202,7 +3232,8 @@ document.querySelectorAll('[data-i18n="btnLoadProfile"]').forEach(btn => {
       showToast(t.errEmptyList);
       return;
     }
-    const profileName = sel.dataset.name || sel.textContent.replace(/^📂\s*/, '').split('•')[0].trim();
+    const nameEl = sel.querySelector('.item-name');
+    const profileName = sel.dataset.name || (nameEl ? nameEl.textContent : sel.textContent).split('•')[0].trim();
     if (sel.dataset.jar && inputJar) inputJar.value = sel.dataset.jar;
     if (inputIp) inputIp.value = sel.dataset.ip !== undefined ? sel.dataset.ip : '';
     if (sel.dataset.ram && inputRam) inputRam.value = sel.dataset.ram;
@@ -3400,13 +3431,13 @@ document.querySelectorAll('[data-i18n="btnTogglePlugin"]').forEach(btn => {
     const badge = selected.querySelector('span[class^="badge-status-"]');
     if (!badge) return;
     const isNowActive = badge.classList.contains('badge-status-disabled');
-    const textNode = selected.firstChild;
-    if (textNode && textNode.nodeType === Node.TEXT_NODE) {
-      const raw = textNode.nodeValue;
+    const nameEl = selected.querySelector('.item-name');
+    if (nameEl) {
+      const raw = nameEl.textContent.trim();
       if (isNowActive) {
-        textNode.nodeValue = raw.replace(/\.disabled\b/i, '');
+        nameEl.textContent = raw.replace(/\.disabled\b/i, '');
       } else if (!/\.disabled\b/i.test(raw)) {
-        textNode.nodeValue = raw.trimEnd() + '.disabled ';
+        nameEl.textContent = raw + '.disabled';
       }
     }
     if (isNowActive) {
