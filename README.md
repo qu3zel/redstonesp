@@ -1,8 +1,10 @@
-# Redstone Server Panel
+# RedstoneSP (Redstone Server Panel) — Lightweight Windows Minecraft Server Manager
+
+**RedstoneSP (Redstone Server Panel)** is a fast, open-source **Minecraft server manager** and native **control panel** built as a single-file **lightweight Windows app** in pure **C++** and **Win32** API (GDI/GDI+). Designed without Electron or heavy webview runtimes, it uses ~10 MB RAM while providing real-time console filtering, live RAM/CPU telemetry, `server.properties` editing, player access control, plugins/mods toggles, multi-server profiles, and automated `.zip` world backups. Try the interactive desktop simulator and full overview on the official website: **[RedstoneSP Live Web Demo](https://qu3zel.github.io/redstonesp/)**.
 
 <p align="center">
   <a href="https://qu3zel.github.io/redstonesp/">
-    <img src="assets/preview.png" alt="Redstone Server Panel Preview" width="800">
+    <img src="assets/preview.png" alt="RedstoneSP - Lightweight Win32 C++ Minecraft Server Manager and Control Panel for Windows" width="800">
   </a>
 </p>
 
@@ -14,11 +16,9 @@
   <a href="https://github.com/qu3zel"><img src="assets/btn_developer.svg" alt="Developer / Geliştirici (@qu3zel)" height="54"></a>
 </p>
 
-**Redstone Server Panel** is a modern, lightweight, single-file, zero-dependency Minecraft Java Edition Server Manager for Windows, built with pure Win32 API and GDI/GDI+.
-
 ---
 
-## Features / Özellikler
+## Features — Minecraft Server Control Panel / Özellikler
 
 ### English
 - **Pure Native Win32**: Single C++17 source file (`redstonesp.cpp`), zero external dependencies, tiny memory footprint (~8-12 MB RAM), high-DPI aware.
@@ -118,7 +118,7 @@
 
 ---
 
-## Build / Derleme
+## Build from Source (C++17 / Win32) / Derleme
 
 ### MinGW-w64 (GCC)
 ```bat
