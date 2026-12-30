@@ -26,9 +26,12 @@
     <a href="#top" class="brand" aria-label="Redstone Server Panel">
       <img src="logo.png" alt="Redstone Server Panel Logo" class="brand-icon">
       <span class="brand-name">RedstoneSP</span>
+      <span class="brand-ver">v1.4.0</span>
     </a>
     <div class="nav-links">
       <a href="#features" class="nav-link" data-i18n="navFeatures">Özellikler</a>
+      <a href="#architecture" class="nav-link" data-i18n="navArch">Mimari</a>
+      <a href="#build" class="nav-link" data-i18n="navBuild">Derleme</a>
       <a href="#projects" class="nav-link" data-i18n="navProjects">Diğer Projeler</a>
       <a href="https://github.com/qu3zel/redstonesp" target="_blank" rel="noopener noreferrer" class="nav-link nav-link-ext">
         <span>GitHub</span>
@@ -1040,6 +1043,288 @@
         <p class="feat-desc" data-i18n="feat6Desc">
           4K ve yüksek ölçeklendirmeli monitörlerde bulanıklaşmaz. Arka planda çalışırken sistem tepsisine (Tray) küçülür ve durum balonu gösterir.
         </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7-Module App Architecture Section -->
+  <section class="arch-section" id="architecture">
+    <div class="section-head">
+      <div class="section-tag" data-i18n="archTag">Uygulama Şeması</div>
+      <h2 class="section-title" data-i18n="archMainTitle">Tek Dosyada 7 Modüllü Kontrol Mimarisi</h2>
+      <p class="section-lead" data-i18n="archLead">
+        RedstoneSP tüm sunucu yönetim akışını tek bir saf Win32 penceresinde toplar. Her modül ilgili Minecraft yapılandırma dosyasıyla doğrudan ve güvenli biçimde senkronize çalışır.
+      </p>
+    </div>
+
+    <div class="arch-layout">
+      <!-- Left Sticky Architecture Blueprint -->
+      <aside class="arch-blueprint">
+        <div class="blueprint-head">
+          <span class="blueprint-dot" aria-hidden="true"></span>
+          <span class="blueprint-title">RedstoneSP.exe</span>
+          <span class="blueprint-meta">C++17 · Win32 · GDI+</span>
+        </div>
+        <div class="blueprint-tree" aria-label="Application file architecture">
+          <div class="bp-group">
+            <div class="bp-group-label" data-i18n="bpUiLayer">Arayüz &amp; Çekirdek</div>
+            <div class="bp-node"><code>redstonesp.cpp</code><span data-i18n="bpSingleSrc">Tek kaynak dosya</span></div>
+            <div class="bp-node"><code>settings.ini</code><span data-i18n="bpProfiles">Tema, dil, profiller</span></div>
+            <div class="bp-node"><code>console.log</code><span data-i18n="bpLogs">Kalıcı konsol kaydı</span></div>
+          </div>
+          <div class="bp-group">
+            <div class="bp-group-label" data-i18n="bpSrvLayer">Sunucu Dosyaları</div>
+            <div class="bp-node"><code>server.properties</code><span data-i18n="bpProps">13 anahtar + dünya ayarları</span></div>
+            <div class="bp-node"><code>whitelist / ops / bans</code><span data-i18n="bpJson">JSON + canlı komut</span></div>
+            <div class="bp-node"><code>plugins\ &amp; mods\</code><span data-i18n="bpAddons">.jar ↔ .disabled</span></div>
+            <div class="bp-node"><code>backups\*.zip</code><span data-i18n="bpBackups">Yerel tar.exe + save-all</span></div>
+          </div>
+          <div class="bp-group">
+            <div class="bp-group-label" data-i18n="bpRuntimeLayer">Çalışma Zamanı</div>
+            <div class="bp-node"><code>java.exe (8–26+)</code><span data-i18n="bpJava">Otomatik algılama &amp; ön kontrol</span></div>
+            <div class="bp-node"><code>Native Hz Pacer</code><span data-i18n="bpHz">60–240Hz+ akıcı arayüz</span></div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right 7-Module Interactive Breakdown -->
+      <div class="arch-modules">
+        <article class="arch-row">
+          <div class="arch-row-top">
+            <div class="arch-row-title-wrap">
+              <span class="arch-num">01</span>
+              <h3 class="arch-row-title" data-i18n="mod1Title">Panel (Canlı Kontrol &amp; Konsol)</h3>
+            </div>
+            <button type="button" class="arch-jump-btn" onclick="openDemoTab('panel')">
+              <span data-i18n="btnOpenInDemo">Demoda Aç</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <p class="arch-row-desc" data-i18n="mod1Desc">
+            JAR, IP, port ve RAM yapılandırması, başlatma öncesi Java sürüm uyumluluk kontrolü, tek tıkla başlat/durdur/yeniden başlat, oyuncu kafa ikonlarıyla kick/ban/unban, 4 KPI kartı + canlı RAM/CPU spline grafikleri ve Ctrl+F aramalı renkli konsol.
+          </p>
+          <div class="arch-tags">
+            <span class="arch-tag">RichEdit</span>
+            <span class="arch-tag">Ctrl+F</span>
+            <span class="arch-tag">Tab Autocomplete</span>
+            <span class="arch-tag">RAM / CPU Spline</span>
+          </div>
+        </article>
+
+        <article class="arch-row">
+          <div class="arch-row-top">
+            <div class="arch-row-title-wrap">
+              <span class="arch-num">02</span>
+              <h3 class="arch-row-title" data-i18n="mod2Title">Özellikler (Görsel server.properties)</h3>
+            </div>
+            <button type="button" class="arch-jump-btn" onclick="openDemoTab('props')">
+              <span data-i18n="btnOpenInDemo">Demoda Aç</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <p class="arch-row-desc" data-i18n="mod2Desc">
+            MOTD, max-players, view/simulation distance, spawn-protection, level-name ve seed alanları; gamemode, difficulty ve level-type seçici grupları ile online-mode, PvP, whitelist, Nether ve canlı doğumları için 13 modern anahtar.
+          </p>
+          <div class="arch-tags">
+            <span class="arch-tag">server.properties</span>
+            <span class="arch-tag">13 Toggles</span>
+            <span class="arch-tag">Gamemode &amp; World</span>
+          </div>
+        </article>
+
+        <article class="arch-row">
+          <div class="arch-row-top">
+            <div class="arch-row-title-wrap">
+              <span class="arch-num">03</span>
+              <h3 class="arch-row-title" data-i18n="mod3Title">Yetkiler (Whitelist, OP &amp; Ban Yönetimi)</h3>
+            </div>
+            <button type="button" class="arch-jump-btn" onclick="openDemoTab('access')">
+              <span data-i18n="btnOpenInDemo">Demoda Aç</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <p class="arch-row-desc" data-i18n="mod3Desc">
+            Segmentli Whitelist &amp; OP ve Banlı Oyuncular alt sekmeleri, gerçek oyuncu kafa ikonları, ban sebepleri ve sunucu çalışırken canlı komutlarla senkronize ekleme, çıkarma ve ban kaldırma işlemleri.
+          </p>
+          <div class="arch-tags">
+            <span class="arch-tag">whitelist.json</span>
+            <span class="arch-tag">ops.json</span>
+            <span class="arch-tag">banned-players.json</span>
+          </div>
+        </article>
+
+        <article class="arch-row">
+          <div class="arch-row-top">
+            <div class="arch-row-title-wrap">
+              <span class="arch-num">04</span>
+              <h3 class="arch-row-title" data-i18n="mod4Title">Yedekler (Yerel .zip Dünya Arşivi)</h3>
+            </div>
+            <button type="button" class="arch-jump-btn" onclick="openDemoTab('backups')">
+              <span data-i18n="btnOpenInDemo">Demoda Aç</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <p class="arch-row-desc" data-i18n="mod4Desc">
+            Harici sıkıştırma aracı gerektirmeden Windows tar.exe ile world, nether ve end klasörlerini arşivler. Sunucu açıksa önce otomatik save-all flush gönderir; özel etiket, geri yükleme ve 0–50 oto. yedek saklama sınırı sunar.
+          </p>
+          <div class="arch-tags">
+            <span class="arch-tag">tar.exe .zip</span>
+            <span class="arch-tag">save-all flush</span>
+            <span class="arch-tag">Retention 0–50</span>
+          </div>
+        </article>
+
+        <article class="arch-row">
+          <div class="arch-row-top">
+            <div class="arch-row-title-wrap">
+              <span class="arch-num">05</span>
+              <h3 class="arch-row-title" data-i18n="mod5Title">Eklenti &amp; Mod (İkili Paket Yöneticisi)</h3>
+            </div>
+            <button type="button" class="arch-jump-btn" onclick="openDemoTab('plugins')">
+              <span data-i18n="btnOpenInDemo">Demoda Aç</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <p class="arch-row-desc" data-i18n="mod5Desc">
+            Spigot/Paper eklentileri (plugins\) ve Fabric/Forge modları (mods\) için yan yana yönetim. Dosya silmeden tek tıkla .jar ↔ .jar.disabled geçişi, yeni dosya ekleme ve klasör kısayolu.
+          </p>
+          <div class="arch-tags">
+            <span class="arch-tag">plugins\</span>
+            <span class="arch-tag">mods\</span>
+            <span class="arch-tag">.jar ↔ .disabled</span>
+          </div>
+        </article>
+
+        <article class="arch-row">
+          <div class="arch-row-top">
+            <div class="arch-row-title-wrap">
+              <span class="arch-num">06</span>
+              <h3 class="arch-row-title" data-i18n="mod6Title">Profiller (Çoklu Sunucu Yapılandırması)</h3>
+            </div>
+            <button type="button" class="arch-jump-btn" onclick="openDemoTab('profiles')">
+              <span data-i18n="btnOpenInDemo">Demoda Aç</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <p class="arch-row-desc" data-i18n="mod6Desc">
+            Farklı Minecraft sürümleri veya modlu paketler için .jar yolu, IP, port, RAM ve özel JVM argümanlarını isimli profil olarak settings.ini içinde saklar; tek tıkla panele yükler.
+          </p>
+          <div class="arch-tags">
+            <span class="arch-tag">settings.ini</span>
+            <span class="arch-tag">1-Click Switch</span>
+            <span class="arch-tag">Per-Profile JVM</span>
+          </div>
+        </article>
+
+        <article class="arch-row">
+          <div class="arch-row-top">
+            <div class="arch-row-title-wrap">
+              <span class="arch-num">07</span>
+              <h3 class="arch-row-title" data-i18n="mod7Title">Ayarlar &amp; Otomasyon (Java, Tema &amp; Koruma)</h3>
+            </div>
+            <button type="button" class="arch-jump-btn" onclick="openDemoTab('settings')">
+              <span data-i18n="btnOpenInDemo">Demoda Aç</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <p class="arch-row-desc" data-i18n="mod7Desc">
+            Windows ile başlatma, sistem tepsisi davranışı, TR/EN dil ve 4 tema kontrolü; arka planda özel java.exe seçici (Java 8–26+), 10 sn çökme koruması, zamanlanmış yedekleme ve 5 dk / 1 dk oyun içi uyarılı günlük yeniden başlatma.
+          </p>
+          <div class="arch-tags">
+            <span class="arch-tag">Java 8–26+</span>
+            <span class="arch-tag">Crash Guard</span>
+            <span class="arch-tag">Daily Restart</span>
+            <span class="arch-tag">System Tray</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Footprint & Build from Source Section -->
+  <section class="build-section" id="build">
+    <div class="section-head">
+      <div class="section-tag" data-i18n="buildTag">Mühendislik &amp; Derleme</div>
+      <h2 class="section-title" data-i18n="buildMainTitle">Neden Saf Win32 ve Kaynaktan Nasıl Derlenir?</h2>
+    </div>
+
+    <div class="build-grid">
+      <!-- Left: Technical Footprint Comparison -->
+      <div class="spec-card">
+        <div class="spec-card-head">
+          <h3 class="spec-card-title" data-i18n="cmpTitle">Mimari Karşılaştırma</h3>
+          <span class="spec-badge">Win32 vs Electron</span>
+        </div>
+        <div class="spec-table" role="table">
+          <div class="spec-row spec-row-head" role="row">
+            <span role="columnheader" data-i18n="cmpMetric">Ölçüt</span>
+            <span role="columnheader">RedstoneSP</span>
+            <span role="columnheader" data-i18n="cmpWebBased">Electron / WebView</span>
+          </div>
+          <div class="spec-row" role="row">
+            <span class="spec-k" data-i18n="cmpRam">Bellek Tüketimi</span>
+            <span class="spec-v spec-v-good">~8–12 MB</span>
+            <span class="spec-v spec-v-muted">180–350+ MB</span>
+          </div>
+          <div class="spec-row" role="row">
+            <span class="spec-k" data-i18n="cmpSize">Yürütülebilir Boyut</span>
+            <span class="spec-v spec-v-good">~1.3 MB (.exe)</span>
+            <span class="spec-v spec-v-muted">80–150+ MB</span>
+          </div>
+          <div class="spec-row" role="row">
+            <span class="spec-k" data-i18n="cmpDeps">Harici Bağımlılık</span>
+            <span class="spec-v spec-v-good" data-i18n="cmpDepsZero">Sıfır (Saf C++17)</span>
+            <span class="spec-v spec-v-muted">Chromium + Node</span>
+          </div>
+          <div class="spec-row" role="row">
+            <span class="spec-k" data-i18n="cmpHz">Arayüz Akıcılığı</span>
+            <span class="spec-v spec-v-good" data-i18n="cmpHzNative">60–240Hz+ (Yerel)</span>
+            <span class="spec-v spec-v-muted" data-i18n="cmpHzWeb">Tarayıcı motoru</span>
+          </div>
+          <div class="spec-row" role="row">
+            <span class="spec-k" data-i18n="cmpBk">Dünya Yedekleme</span>
+            <span class="spec-v spec-v-good" data-i18n="cmpBkTar">Dahili tar.exe</span>
+            <span class="spec-v spec-v-muted" data-i18n="cmpBkExt">Ek paket / servis</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Build from Source Card -->
+      <div class="spec-card build-code-card">
+        <div class="spec-card-head">
+          <h3 class="spec-card-title" data-i18n="buildCodeTitle">Kaynaktan Derle (C++17)</h3>
+          <div class="build-tabs" role="tablist">
+            <button type="button" class="build-tab active" data-compiler="mingw" onclick="setBuildTab('mingw')">MinGW-w64</button>
+            <button type="button" class="build-tab" data-compiler="msvc" onclick="setBuildTab('msvc')">MSVC</button>
+          </div>
+        </div>
+
+        <div class="code-shell">
+          <div class="code-shell-bar">
+            <span class="code-shell-file" id="buildCodeLabel">build.bat / g++ (GCC)</span>
+            <button type="button" class="code-copy-btn" id="btnCopyBuild" onclick="copyBuildCommand()">
+              <svg class="ui-icon ui-icon-xs" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5.5" y="5.5" width="8" height="8" rx="1.4"/>
+                <path d="M10.5 5.5V3.9A1.4 1.4 0 0 0 9.1 2.5H3.9A1.4 1.4 0 0 0 2.5 3.9v5.2a1.4 1.4 0 0 0 1.4 1.4h1.6"/>
+              </svg>
+              <span id="copyBuildLabel" data-i18n="btnCopy">Kopyala</span>
+            </button>
+          </div>
+          <pre class="code-block" id="buildCodeBlock"><code>windres resource.rc -O coff -o resource.o
+g++ -O2 -s -std=c++17 redstonesp.cpp resource.o -o RedstoneSP.exe \
+    -mwindows -static -lcomdlg32 -lpsapi -lshell32 -ladvapi32 -lgdi32 \
+    -luser32 -lwinhttp -lgdiplus -lshlwapi</code></pre>
+        </div>
+
+        <div class="release-strip">
+          <div class="release-strip-info">
+            <span class="release-strip-ver">v1.4.0</span>
+            <span class="release-strip-meta" data-i18n="releaseMeta">Windows 10 / 11 (x64) · Tek Dosya · MIT</span>
+          </div>
+          <a href="https://github.com/qu3zel/redstonesp/releases/latest" target="_blank" rel="noopener noreferrer" class="release-strip-btn" data-i18n="btnDownloadExe">
+            RedstoneSP.exe İndir
+          </a>
+        </div>
       </div>
     </div>
   </section>

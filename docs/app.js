@@ -121,6 +121,8 @@ const i18n = {
   tr: {
     // Navbar
     navFeatures: "Özellikler",
+    navArch: "Mimari",
+    navBuild: "Derleme",
     navProjects: "Diğer Projeler",
     navDownload: "İndir (.exe)",
 
@@ -386,6 +388,60 @@ const i18n = {
     feat6Title: "Yüksek DPI & Sistem Tepsisi",
     feat6Desc: "4K ve yüksek ölçeklendirmeli monitörlerde bulanıklaşmaz. Arka planda çalışırken sistem tepsisine (Tray) küçülür ve durum balonu gösterir.",
 
+    // Architecture Section
+    archTag: "Uygulama Şeması",
+    archMainTitle: "Tek Dosyada 7 Modüllü Kontrol Mimarisi",
+    archLead: "RedstoneSP tüm sunucu yönetim akışını tek bir saf Win32 penceresinde toplar. Her modül ilgili Minecraft yapılandırma dosyasıyla doğrudan ve güvenli biçimde senkronize çalışır.",
+    bpUiLayer: "Arayüz & Çekirdek",
+    bpSingleSrc: "Tek kaynak dosya",
+    bpProfiles: "Tema, dil, profiller",
+    bpLogs: "Kalıcı konsol kaydı",
+    bpSrvLayer: "Sunucu Dosyaları",
+    bpProps: "13 anahtar + dünya ayarları",
+    bpJson: "JSON + canlı komut",
+    bpAddons: ".jar ↔ .disabled",
+    bpBackups: "Yerel tar.exe + save-all",
+    bpRuntimeLayer: "Çalışma Zamanı",
+    bpJava: "Otomatik algılama & ön kontrol",
+    bpHz: "60–240Hz+ akıcı arayüz",
+    btnOpenInDemo: "Demoda Aç",
+    mod1Title: "Panel (Canlı Kontrol & Konsol)",
+    mod1Desc: "JAR, IP, port ve RAM yapılandırması, başlatma öncesi Java sürüm uyumluluk kontrolü, tek tıkla başlat/durdur/yeniden başlat, oyuncu kafa ikonlarıyla kick/ban/unban, 4 KPI kartı + canlı RAM/CPU spline grafikleri ve Ctrl+F aramalı renkli konsol.",
+    mod2Title: "Özellikler (Görsel server.properties)",
+    mod2Desc: "MOTD, max-players, view/simulation distance, spawn-protection, level-name ve seed alanları; gamemode, difficulty ve level-type seçici grupları ile online-mode, PvP, whitelist, Nether ve canlı doğumları için 13 modern anahtar.",
+    mod3Title: "Yetkiler (Whitelist, OP & Ban Yönetimi)",
+    mod3Desc: "Segmentli Whitelist & OP ve Banlı Oyuncular alt sekmeleri, gerçek oyuncu kafa ikonları, ban sebepleri ve sunucu çalışırken canlı komutlarla senkronize ekleme, çıkarma ve ban kaldırma işlemleri.",
+    mod4Title: "Yedekler (Yerel .zip Dünya Arşivi)",
+    mod4Desc: "Harici sıkıştırma aracı gerektirmeden Windows tar.exe ile world, nether ve end klasörlerini arşivler. Sunucu açıksa önce otomatik save-all flush gönderir; özel etiket, geri yükleme ve 0–50 oto. yedek saklama sınırı sunar.",
+    mod5Title: "Eklenti & Mod (İkili Paket Yöneticisi)",
+    mod5Desc: "Spigot/Paper eklentileri (plugins\\) ve Fabric/Forge modları (mods\\) için yan yana yönetim. Dosya silmeden tek tıkla .jar ↔ .jar.disabled geçişi, yeni dosya ekleme ve klasör kısayolu.",
+    mod6Title: "Profiller (Çoklu Sunucu Yapılandırması)",
+    mod6Desc: "Farklı Minecraft sürümleri veya modlu paketler için .jar yolu, IP, port, RAM ve özel JVM argümanlarını isimli profil olarak settings.ini içinde saklar; tek tıkla panele yükler.",
+    mod7Title: "Ayarlar & Otomasyon (Java, Tema & Koruma)",
+    mod7Desc: "Windows ile başlatma, sistem tepsisi davranışı, TR/EN dil ve 4 tema kontrolü; arka planda özel java.exe seçici (Java 8–26+), 10 sn çökme koruması, zamanlanmış yedekleme ve 5 dk / 1 dk oyun içi uyarılı günlük yeniden başlatma.",
+
+    // Build & Technical Footprint Section
+    buildTag: "Mühendislik & Derleme",
+    buildMainTitle: "Neden Saf Win32 ve Kaynaktan Nasıl Derlenir?",
+    cmpTitle: "Mimari Karşılaştırma",
+    cmpMetric: "Ölçüt",
+    cmpWebBased: "Electron / WebView",
+    cmpRam: "Bellek Tüketimi",
+    cmpSize: "Yürütülebilir Boyut",
+    cmpDeps: "Harici Bağımlılık",
+    cmpDepsZero: "Sıfır (Saf C++17)",
+    cmpHz: "Arayüz Akıcılığı",
+    cmpHzNative: "60–240Hz+ (Yerel)",
+    cmpHzWeb: "Tarayıcı motoru",
+    cmpBk: "Dünya Yedekleme",
+    cmpBkTar: "Dahili tar.exe",
+    cmpBkExt: "Ek paket / servis",
+    buildCodeTitle: "Kaynaktan Derle (C++17)",
+    btnCopy: "Kopyala",
+    btnCopied: "Kopyalandı",
+    releaseMeta: "Windows 10 / 11 (x64) · Tek Dosya · MIT",
+    btnDownloadExe: "RedstoneSP.exe İndir",
+
     // Other Projects Section
     projTag: "Geliştiriciden Diğer Projeler",
     projMainTitle: "@qu3zel Tarafından Geliştirilen Diğer Araçlar",
@@ -407,6 +463,8 @@ const i18n = {
   en: {
     // Navbar
     navFeatures: "Features",
+    navArch: "Architecture",
+    navBuild: "Build",
     navProjects: "Other Projects",
     navDownload: "Download (.exe)",
 
@@ -671,6 +729,60 @@ const i18n = {
     feat5Desc: "Restarts automatically within 10 seconds if crashed. Scheduled daily restarts broadcast in-game 5-minute and 1-minute countdowns.",
     feat6Title: "High-DPI & System Tray",
     feat6Desc: "Pixel-crisp on 4K and scaled monitors. Minimizes quietly to the system tray with live status notifications.",
+
+    // Architecture Section
+    archTag: "App Architecture",
+    archMainTitle: "7-Module Control Architecture in One File",
+    archLead: "RedstoneSP unifies the entire server workflow inside a single native Win32 window. Every module maps cleanly to its underlying Minecraft configuration files and live server commands.",
+    bpUiLayer: "Interface & Core",
+    bpSingleSrc: "Single source file",
+    bpProfiles: "Themes, lang, profiles",
+    bpLogs: "Persistent console log",
+    bpSrvLayer: "Server Files",
+    bpProps: "13 toggles + world config",
+    bpJson: "JSON + live commands",
+    bpAddons: ".jar ↔ .disabled",
+    bpBackups: "Native tar.exe + save-all",
+    bpRuntimeLayer: "Runtime",
+    bpJava: "Auto-detect & pre-check",
+    bpHz: "60–240Hz+ fluid motion",
+    btnOpenInDemo: "Open in Demo",
+    mod1Title: "Dashboard (Live Control & Console)",
+    mod1Desc: "JAR, IP, port, and RAM setup, pre-launch Java version compatibility check, one-click start/stop/restart, player skin heads with kick/ban/unban, 4 KPI tiles + live RAM/CPU spline charts, and a Ctrl+F searchable colored console.",
+    mod2Title: "Properties (Visual server.properties)",
+    mod2Desc: "Visual fields for MOTD, max-players, view/simulation distance, spawn-protection, level-name, and seed; selector groups for gamemode, difficulty, and level-type; plus 13 toggles for online-mode, PvP, whitelist, Nether, and mob spawning.",
+    mod3Title: "Access (Whitelist, OP & Ban Control)",
+    mod3Desc: "Segmented Whitelist & OP and Banned Players sub-tabs with authentic player skin heads, ban reasons, and add/remove/unban actions synchronized with live server commands.",
+    mod4Title: "Backups (Native .zip World Archives)",
+    mod4Desc: "Archives world, nether, and end folders using built-in Windows tar.exe with zero external tools. Sends automatic save-all flush when live; supports custom tags, restore, and 0–50 auto-backup retention.",
+    mod5Title: "Plugins & Mods (Dual Addon Manager)",
+    mod5Desc: "Side-by-side management for Spigot/Paper plugins (plugins\\) and Fabric/Forge mods (mods\\). One-click .jar ↔ .jar.disabled toggling without deleting files, plus import and folder shortcuts.",
+    mod6Title: "Profiles (Multi-Server Configurations)",
+    mod6Desc: "Saves JAR path, IP, port, RAM, and custom JVM arguments for different Minecraft versions or modpacks as named profiles inside settings.ini for instant one-click switching.",
+    mod7Title: "Settings & Automation (Java, Themes & Guard)",
+    mod7Desc: "Windows autostart, system tray behavior, TR/EN language, and 4 flat matte themes; paired with custom java.exe runtime detection (Java 8–26+), 10s crash guard, scheduled backups, and daily restarts with 5m/1m in-game warnings.",
+
+    // Build & Technical Footprint Section
+    buildTag: "Engineering & Build",
+    buildMainTitle: "Why Pure Win32 & How to Build from Source",
+    cmpTitle: "Architecture Comparison",
+    cmpMetric: "Metric",
+    cmpWebBased: "Electron / WebView",
+    cmpRam: "Memory Footprint",
+    cmpSize: "Executable Size",
+    cmpDeps: "External Dependencies",
+    cmpDepsZero: "Zero (Pure C++17)",
+    cmpHz: "UI Motion Rate",
+    cmpHzNative: "60–240Hz+ (Native)",
+    cmpHzWeb: "Browser engine",
+    cmpBk: "World Backups",
+    cmpBkTar: "Built-in tar.exe",
+    cmpBkExt: "Extra package / tool",
+    buildCodeTitle: "Build from Source (C++17)",
+    btnCopy: "Copy",
+    btnCopied: "Copied",
+    releaseMeta: "Windows 10 / 11 (x64) · Single File · MIT",
+    btnDownloadExe: "Download RedstoneSP.exe",
 
     // Other Projects Section
     projTag: "More Projects by Developer",
@@ -3580,8 +3692,12 @@ function initScrollEffects() {
   const navbar = document.getElementById('navbar');
   const scrollTopBtn = document.getElementById('scrollTopBtn');
   const navFeatures = document.querySelector('.nav-link[href="#features"]');
+  const navArch = document.querySelector('.nav-link[href="#architecture"]');
+  const navBuild = document.querySelector('.nav-link[href="#build"]');
   const navProjects = document.querySelector('.nav-link[href="#projects"]');
   const secFeatures = document.getElementById('features');
+  const secArch = document.getElementById('architecture');
+  const secBuild = document.getElementById('build');
   const secProjects = document.getElementById('projects');
 
   let scrollTicking = false;
@@ -3607,10 +3723,16 @@ function initScrollEffects() {
     let activeTarget = '';
     if (secProjects && probeY >= secProjects.offsetTop) {
       activeTarget = '#projects';
+    } else if (secBuild && probeY >= secBuild.offsetTop) {
+      activeTarget = '#build';
+    } else if (secArch && probeY >= secArch.offsetTop) {
+      activeTarget = '#architecture';
     } else if (secFeatures && probeY >= secFeatures.offsetTop) {
       activeTarget = '#features';
     }
     if (navFeatures) navFeatures.classList.toggle('active-section', activeTarget === '#features');
+    if (navArch) navArch.classList.toggle('active-section', activeTarget === '#architecture');
+    if (navBuild) navBuild.classList.toggle('active-section', activeTarget === '#build');
     if (navProjects) navProjects.classList.toggle('active-section', activeTarget === '#projects');
   }
 
@@ -3630,6 +3752,9 @@ function initRevealAndSpotlight() {
   const groups = [
     document.querySelectorAll('.section-head'),
     document.querySelectorAll('.feat-card'),
+    document.querySelectorAll('.arch-blueprint'),
+    document.querySelectorAll('.arch-row'),
+    document.querySelectorAll('.spec-card'),
     document.querySelectorAll('.proj-card'),
     document.querySelectorAll('.footer')
   ];
@@ -3676,6 +3801,73 @@ function initRevealAndSpotlight() {
     });
   });
 }
+
+// Jump from Architecture module row directly into the Live Simulator tab
+function openDemoTab(pageName) {
+  setPage(pageName);
+  const simEl = document.getElementById('simulator');
+  if (simEl && window.innerWidth <= 1180) {
+    const navbar = document.getElementById('navbar');
+    const navH = navbar ? navbar.offsetHeight : 64;
+    const destY = simEl.getBoundingClientRect().top + (window.scrollY || window.pageYOffset) - navH - 16;
+    animateScrollToY(destY, 640);
+  } else {
+    animateScrollToY(0, 640);
+  }
+}
+window.openDemoTab = openDemoTab;
+
+// Build from Source compiler switcher & copy button
+const BUILD_SNIPPETS = {
+  mingw: {
+    label: 'build.bat / g++ (GCC)',
+    code: `windres resource.rc -O coff -o resource.o\ng++ -O2 -s -std=c++17 redstonesp.cpp resource.o -o RedstoneSP.exe \\\n    -mwindows -static -lcomdlg32 -lpsapi -lshell32 -ladvapi32 -lgdi32 \\\n    -luser32 -lwinhttp -lgdiplus -lshlwapi`
+  },
+  msvc: {
+    label: 'Developer Command Prompt (MSVC)',
+    code: `rc resource.rc\ncl /nologo /std:c++17 /utf-8 /EHsc /O2 redstonesp.cpp resource.res /Fe:RedstoneSP.exe ^\n   /link /SUBSYSTEM:WINDOWS user32.lib gdi32.lib comdlg32.lib shell32.lib ^\n   advapi32.lib psapi.lib winhttp.lib gdiplus.lib shlwapi.lib`
+  }
+};
+let activeBuildCompiler = 'mingw';
+let copyResetTimer = null;
+
+function setBuildTab(compiler) {
+  const spec = BUILD_SNIPPETS[compiler] || BUILD_SNIPPETS.mingw;
+  activeBuildCompiler = compiler;
+  document.querySelectorAll('.build-tab').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.compiler === compiler);
+  });
+  const lbl = document.getElementById('buildCodeLabel');
+  const blk = document.getElementById('buildCodeBlock');
+  if (lbl) lbl.textContent = spec.label;
+  if (blk) {
+    const codeEl = blk.querySelector('code');
+    if (codeEl) codeEl.textContent = spec.code;
+  }
+}
+window.setBuildTab = setBuildTab;
+
+function copyBuildCommand() {
+  const spec = BUILD_SNIPPETS[activeBuildCompiler] || BUILD_SNIPPETS.mingw;
+  const btn = document.getElementById('btnCopyBuild');
+  const lbl = document.getElementById('copyBuildLabel');
+  const t = i18n[state.lang];
+  const markCopied = () => {
+    if (btn) btn.classList.add('copied');
+    if (lbl) lbl.textContent = t.btnCopied;
+    if (copyResetTimer) clearTimeout(copyResetTimer);
+    copyResetTimer = setTimeout(() => {
+      if (btn) btn.classList.remove('copied');
+      if (lbl) lbl.textContent = i18n[state.lang].btnCopy;
+    }, 1800);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(spec.code).then(markCopied).catch(markCopied);
+  } else {
+    markCopied();
+  }
+}
+window.copyBuildCommand = copyBuildCommand;
 
 // Initial state
 renderPropertiesFromState();
