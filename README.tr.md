@@ -7,8 +7,8 @@
 <h1 align="center">RedstoneSP</h1>
 
 <p align="center">
-  Windows için saf C++17 ve Win32 API ile geliştirilmiş hafif Minecraft sunucu yöneticisi ve kontrol paneli.<br>
-  Tek dosyalık yürütülebilir, ~10 MB RAM tüketimi, canlı telemetri, renkli konsol ve otomatik dünya yedekleme.
+  Windows için saf C++17 ve Win32 tabanlı hafif Minecraft sunucu yöneticisi ve kontrol paneli.<br>
+  Canlı telemetri, renkli konsol, görsel ayar düzenleyici ve otomatik dünya yedekleme tek uygulamada.
 </p>
 
 <p align="center">
@@ -38,33 +38,19 @@
 
 ---
 
-**RedstoneSP (Redstone Server Panel)**, Windows için saf **C++17** ve **Win32** API (GDI/GDI+) ile geliştirilmiş açık kaynaklı, tek dosyalık hafif bir **Minecraft sunucu yöneticisi** ve kontrol panelidir. Electron, Node.js veya WebView2 gibi ağır çalışma zamanları içermez; yalnızca ~1.3 MB boyutundaki tek `.exe` dosyasıyla ~10 MB RAM tüketerek monitör yenileme hızına uyumlu akıcı arayüz, canlı telemetri ve otomatik dünya yedekleme sunar.
-
-Uygulamayı indirmeden doğrudan tarayıcıda denemek için resmi web sitesini ziyaret et: **[RedstoneSP Canlı Web Demosu](https://qu3zel.github.io/redstonesp/)**.
-
-<p align="center">
-  <a href="https://qu3zel.github.io/redstonesp/"><img src="assets/btn_demo.svg" alt="Canlı Web Demosu" height="52"></a>
-  &nbsp;
-  <a href="https://github.com/qu3zel/redstonesp/releases/latest"><img src="assets/btn_download.svg" alt="RedstoneSP.exe İndir" height="52"></a>
-  &nbsp;
-  <a href="https://github.com/qu3zel"><img src="assets/btn_developer.svg" alt="Geliştirici (@qu3zel)" height="52"></a>
-</p>
+**Electron yok, Node.js yok, WebView2 yok.** RedstoneSP tek bir C++17 kaynak dosyasından ~1.3 MB boyutunda tek `.exe` olarak derlenir ve ~10 MB RAM tüketerek tüm belleği Minecraft sunucuna bırakır. İndirmeden önce arayüzü denemek için **[canlı etkileşimli web demosunu](https://qu3zel.github.io/redstonesp/)** tarayıcında açabilirsin.
 
 <a id="ozellikler"></a>
 ## Neler yapar
 
-| Özellik | Sunduğu deneyim |
+| Öne çıkan | Sunduğu deneyim |
 |---|---|
-| **Saf Win32 performansı** | Tek bir C++17 kaynak dosyasından (`redstonesp.cpp`) harici bağımlılık olmadan derlenir; ~8–12 MB RAM tüketir ve yüksek DPI monitörlerde bulanıklaşmaz. |
-| **Native Hz akıcı arayüz** | Kalıcı offscreen tamponlar, kısmi ekran yenileme ve yüksek çözünürlüklü zamanlayıcı ile 60Hz–240Hz+ monitörlerde akıcı geçişler sunar. |
-| **Canlı telemetri & grafikler** | Durum, çalışma süresi, çevrim içi oyuncu sayısı, oyun içi saat ve yumuşak RAM/CPU spline grafikleri hem panelde hem sol alt kapsülde canlı güncellenir. |
-| **Renkli RichEdit konsol** | `Tümü / Uyarı / Sohbet` filtreleri, satır içi `Ctrl+F` arama, Minecraft tarzı `Tab` otomatik tamamlama, komut geçmişi ve kalıcı `console.log` kaydı. |
-| **Görsel `server.properties`** | MOTD, oyuncu sınırı, görüş/simülasyon mesafesi, dünya tohumu, oyun modu, zorluk, dünya tipi ve 13 anahtar ayarı metin dosyasına dokunmadan düzenlenir. |
-| **Senkronize yetki yönetimi** | `whitelist.json`, `ops.json` ve `banned-players.json` dosyaları gerçek oyuncu kafaları ve ban sebepleriyle yönetilir; sunucu çalışırken canlı komutlarla senkronize edilir. |
-| **Yerel `.zip` dünya yedekleme** | Harici araç gerektirmeden Windows'un dahili `tar.exe` aracıyla dünyayı arşivler; sunucu açıksa veri kaybını önlemek için önce `save-all flush` gönderir. |
-| **Eklenti & Mod yöneticisi** | `plugins\` ve `mods\` klasörleri yan yana yönetilir; tek tıkla `.jar` ↔ `.jar.disabled` geçişi ile yapılandırma silmeden test yapılabilir. |
-| **Çoklu sunucu profilleri** | `.jar` yolu, IP, port, RAM, JVM argümanları ve Java yolu `settings.ini` içinde profil olarak saklanır ve tek tıkla sunucular arası geçiş yapılır. |
-| **Otomasyon & sistem tepsisi** | Çökme koruması, saklama limitli (`0–50`) zamanlanmış yedekleme, oyun içi geri sayımlı günlük yeniden başlatma, Windows ile başlatma ve 4 mat tema (`Koyu`, `Açık`, `Redstone`, `Minecraft`). |
+| **Sıfır hantallık Win32 çekirdek** | Tek dosyalık C++17 derleme (`~1.3 MB`), `~8–12 MB` RAM kullanımı, yüksek DPI desteği ve sıfır harici çalışma zamanı bağımlılığı. |
+| **Native Hz akıcı arayüz** | Kalıcı offscreen tamponlar, kısmi yenileme ve yüksek çözünürlüklü zamanlayıcı ile 60Hz–240Hz+ monitörlerde akıcı geçişler. |
+| **Canlı telemetri & konsol** | Anlık durum, çalışma süresi, oyuncu sayısı, oyun içi saat, RAM/CPU spline grafikleri ile filtreli, `Ctrl+F` aramalı ve `Tab` tamamlamalı renkli RichEdit konsol. |
+| **Görsel sunucu yapılandırması** | `server.properties`, `whitelist.json`, `ops.json`, `banned-players.json`, `plugins\` ve `mods\` dosyalarını sade mat ekranlardan doğrudan yönet. |
+| **Güvenilir otomasyon** | Dahili Windows `tar.exe` ile `.zip` yedekleme (`save-all flush` + `0–50` saklama sınırı), çökme koruması ve oyun içi geri sayımlı günlük yeniden başlatma. |
+| **Çoklu profil & sistem tepsisi** | `settings.ini` içinde sınırsız sunucu profili sakla, 4 düz mat tema (`Koyu`, `Açık`, `Redstone`, `Minecraft`) arasında geçiş yap ve tepside sessizce çalıştır. |
 
 ### Neden saf Win32?
 

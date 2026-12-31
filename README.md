@@ -7,8 +7,8 @@
 <h1 align="center">RedstoneSP</h1>
 
 <p align="center">
-  A lightweight native C++17 &amp; Win32 Minecraft server manager and control panel for Windows.<br>
-  Single-file executable, ~10 MB RAM footprint, live telemetry, colored console, and automated world backups.
+  Native C++17 &amp; Win32 Minecraft server manager and control panel for Windows.<br>
+  Live telemetry, colored console, visual config editor, and automated world backups in one lightweight app.
 </p>
 
 <p align="center">
@@ -38,33 +38,19 @@
 
 ---
 
-**RedstoneSP (Redstone Server Panel)** is a fast, open-source **Minecraft server manager** and native **control panel** built as a single-file **lightweight Windows app** in pure **C++17** and **Win32** API (GDI/GDI+). There is no Electron, no Node.js, and no WebView2 runtime—just one ~1.3 MB executable that stays around ~10 MB RAM while running your Java Edition server with native monitor-Hz animations, live telemetry, and automated backups.
-
-Try the interactive desktop simulator right in your browser on the official website: **[RedstoneSP Live Web Demo](https://qu3zel.github.io/redstonesp/)**.
-
-<p align="center">
-  <a href="https://qu3zel.github.io/redstonesp/"><img src="assets/btn_demo.svg" alt="Live Interactive Web Demo" height="52"></a>
-  &nbsp;
-  <a href="https://github.com/qu3zel/redstonesp/releases/latest"><img src="assets/btn_download.svg" alt="Download RedstoneSP.exe" height="52"></a>
-  &nbsp;
-  <a href="https://github.com/qu3zel"><img src="assets/btn_developer.svg" alt="Developer (@qu3zel)" height="52"></a>
-</p>
+**No Electron, no Node.js, no WebView2.** RedstoneSP compiles from a single C++17 source file into one ~1.3 MB Windows executable that stays around ~10 MB RAM, keeping every extra megabyte free for your Minecraft server. Want to explore the UI first? Open the **[interactive web simulator](https://qu3zel.github.io/redstonesp/)** right in your browser.
 
 <a id="features"></a>
 ## What it does
 
-| Feature | What you get |
+| Highlight | What you get |
 |---|---|
-| **Pure native Win32** | Compiled from a single C++17 source file (`redstonesp.cpp`) with zero external dependencies, ~8–12 MB RAM footprint, and per-monitor High-DPI rendering. |
-| **Native-Hz fluid UI** | Persistent offscreen backbuffers, dirty-rect clipping, and a high-resolution pacer keep transitions smooth on 60Hz–240Hz+ monitors. |
-| **Live telemetry & splines** | Real-time status, uptime, online players, in-game world clock, and smooth RAM & CPU spline charts directly on the dashboard and left rail capsule. |
-| **Colorized RichEdit console** | Live stdout/stderr streaming with `All / Warn / Chat` filters, inline `Ctrl+F` search, Minecraft-style `Tab` autocomplete, command history, and persistent `console.log`. |
-| **Visual `server.properties`** | Edit MOTD, player limits, view/simulation distance, world seed, gamemode, difficulty, level type, and 13 boolean switches without touching raw text files. |
-| **Synchronized player access** | Manage `whitelist.json`, `ops.json`, and `banned-players.json` with player skin heads and ban reasons—automatically synced with live server commands when running. |
-| **Native `.zip` world backups** | Compresses `world`, `world_nether`, and `world_the_end` via Windows built-in `tar.exe`, sending `save-all flush` beforehand to keep chunks consistent. |
-| **Plugins & Mods manager** | Side-by-side lists for `plugins\` and `mods\` with one-click `.jar` ↔ `.jar.disabled` toggling so you can test addons without deleting configs. |
-| **Multi-server profiles** | Save `.jar` path, IP, port, RAM, JVM flags, and Java path as named profiles in `settings.ini` and switch servers in one click. |
-| **Automation & tray control** | Crash auto-restart guard, scheduled hourly backups with retention (`0–50`), daily scheduled restarts with in-game countdowns, Windows autostart, and 4 matte themes (`Dark`, `Light`, `Redstone`, `Minecraft`). |
+| **Zero-bloat Win32 core** | Single-file C++17 binary (`~1.3 MB`), `~8–12 MB` RAM usage, per-monitor High-DPI rendering, and zero external runtime dependencies. |
+| **Native-Hz fluid motion** | Offscreen double-buffering, dirty-rect clipping, and a high-resolution pacer keep transitions smooth on 60Hz–240Hz+ displays. |
+| **Live telemetry & console** | Real-time status, uptime, player count, in-game clock, RAM/CPU spline charts, and a colorized RichEdit console with filters, `Ctrl+F`, and `Tab` autocomplete. |
+| **Visual server configs** | Edit `server.properties`, `whitelist.json`, `ops.json`, `banned-players.json`, `plugins\`, and `mods\` directly from clean flat matte views. |
+| **Unattended reliability** | Native Windows `tar.exe` `.zip` backups (`save-all flush` + retention `0–50`), crash auto-restart guard, and daily scheduled restarts with in-game warnings. |
+| **Multi-server & tray ready** | Save unlimited server profiles in `settings.ini`, switch between 4 flat matte themes (`Dark`, `Light`, `Redstone`, `Minecraft`), and minimize quietly to the Windows tray. |
 
 ### Why pure Win32?
 
