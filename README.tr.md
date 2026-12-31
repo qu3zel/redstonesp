@@ -27,6 +27,7 @@
 
 <p align="center">
   <a href="#ozellikler">Neler yapar</a> &nbsp;·&nbsp;
+  <a href="#nasil">Nasıl çalışır</a> &nbsp;·&nbsp;
   <a href="#moduller">Modüller</a> &nbsp;·&nbsp;
   <a href="#baslangic">Hızlı başlangıç</a> &nbsp;·&nbsp;
   <a href="#kisayollar">Kısayollar</a> &nbsp;·&nbsp;
@@ -61,6 +62,15 @@
 | Harici bağımlılık | Sıfır (yerel Windows API) | Chromium + Node.js |
 | Arayüz akıcılığı | Monitör native Hz (`60–240Hz+`) | Tarayıcı motoru yükü |
 | Dünya sıkıştırma | Dahili Windows `tar.exe` | Ek paket / servis |
+
+<a id="nasil"></a>
+## Nasıl çalışır
+
+<p align="center">
+  <img src="assets/arch_tr.png" alt="Mimari şema: RedstoneSP.exe, Win32 boru hatları ile java.exe sürecine bağlanır, server.properties/JSON/eklenti/mod dosyalarını doğrudan diskte senkronize eder ve .zip yedekler için Windows dahili tar.exe aracını kullanır." width="100%">
+</p>
+
+RedstoneSP, `java.exe` sürecini doğrudan yerel Win32 `stdin` / `stdout` boru hatları (anonymous pipes) üzerinden alt süreç olarak başlatır; bu sayede konsol akışı, oyuncu giriş/çıkış ayrıştırması, oyun saati sorguları ve komut gönderimi aracı bir web sunucusu veya betik katmanı olmadan bellekte gerçekleşir. Yapılandırma düzenlemeleri (`server.properties`, `whitelist.json`, `ops.json`, `banned-players.json`, `plugins\`, `mods\`) ve `.zip` yedekleme (`tar.exe`) işlemleri doğrudan yerel sunucu klasöründe çalışır.
 
 <a id="moduller"></a>
 ## 7 Modüllü Arayüz

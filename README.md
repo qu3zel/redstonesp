@@ -27,6 +27,7 @@
 
 <p align="center">
   <a href="#features">What it does</a> &nbsp;·&nbsp;
+  <a href="#how">How it works</a> &nbsp;·&nbsp;
   <a href="#modules">Modules</a> &nbsp;·&nbsp;
   <a href="#start">Quick start</a> &nbsp;·&nbsp;
   <a href="#shortcuts">Shortcuts</a> &nbsp;·&nbsp;
@@ -61,6 +62,15 @@
 | Runtime dependencies | None (native Windows APIs) | Chromium + Node.js |
 | UI motion rate | Native monitor Hz (`60–240Hz+`) | Browser compositor overhead |
 | World compression | Built-in Windows `tar.exe` | Extra library / service |
+
+<a id="how"></a>
+## How it works
+
+<p align="center">
+  <img src="assets/arch_en.png" alt="Architecture diagram: RedstoneSP.exe connects to java.exe via Win32 anonymous pipes, syncs server.properties/JSON/plugins/mods directly on disk, and invokes Windows built-in tar.exe for .zip world backups." width="100%">
+</p>
+
+RedstoneSP launches `java.exe` as a child process connected through native Win32 anonymous `stdin` / `stdout` pipes—so console streaming, player join/leave parsing, world time queries, and command execution happen in memory with zero intermediate web server or wrapper scripts. Configuration edits (`server.properties`, `whitelist.json`, `ops.json`, `banned-players.json`, `plugins\`, `mods\`) and `.zip` backups (`tar.exe`) operate directly on your local server folder.
 
 <a id="modules"></a>
 ## 7-Module Interface
